@@ -70,6 +70,7 @@
 }
 
 /* ── Base ─────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; }
 html { scroll-padding-top: calc(var(--mc-header-h) + 16px); }
 :focus-visible { outline: 3px solid var(--mc-focus); outline-offset: 3px; border-radius: 2px; }
 .mc-sr { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
@@ -414,3 +415,6 @@ header.mc-header nav.mc-nav { display: none; margin-inline: auto; }
   .mc-tiles { gap: 12px; }
 }
 @media (max-width: 339px) { .mc-tile-item { width: 100%; } }
+
+/* Full width menu on phones: no edge line, matching left and right margins */
+@media (max-width: 480px) { .mc-menu-panel { border-left: 0; } }
