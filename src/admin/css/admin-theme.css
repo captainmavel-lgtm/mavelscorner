@@ -172,6 +172,7 @@ body [class*="MediaLibrary"] {
   font-weight: 700;
   border-radius: var(--mc-radius-pill);
 }
+#nc-root [class*="AppHeaderQuickNewButton"] { display: inline-flex; align-items: center; justify-content: center; line-height: 1.2; }
 #nc-root [class*="AppHeaderQuickNewButton"]:hover { background: #d8b95c; }
 
 /* ---------- Page and sidebar ---------- */
