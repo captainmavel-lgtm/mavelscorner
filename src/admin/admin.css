@@ -1,0 +1,27 @@
+/* Mavel's Corner CMS theme: cream, navy, teal and gold.
+   Decap CMS builds its class names at build time, so this file leans on
+   fonts, colours and a few stable selectors. If a Decap update renames
+   something, the CMS still works and only the polish is lost. */
+:root{--mc-navy:#0D1B2A;--mc-teal:#2A9D8F;--mc-gold:#C9A84C;--mc-cream:#F5F0E8;--mc-line:#e0d8c8}
+body{font-family:'Lato',system-ui,sans-serif;background:var(--mc-cream)!important;color:var(--mc-navy)}
+h1,h2,h3,h4,[class*="ListCardTitle"],[class*="EditorToolbar"] h2{font-family:'Playfair Display',Georgia,serif!important;color:var(--mc-navy)}
+a{color:var(--mc-teal)}
+/* top app bar */
+header,[class*="AppHeader"]{background:var(--mc-navy)!important;border-bottom:3px solid var(--mc-gold)!important;box-shadow:none!important}
+[class*="AppHeader"] a,[class*="AppHeader"] button{color:var(--mc-cream)!important}
+/* cards and inputs */
+[class*="ListCard"],[class*="GridCard"],[class*="CardWrapper"]{border-radius:16px!important;border:1px solid var(--mc-line)!important;box-shadow:0 2px 10px #0d1b2a14!important}
+input,textarea,select,[class*="ControlContainer"]{border-radius:12px!important}
+input:focus,textarea:focus,select:focus{border-color:var(--mc-teal)!important;box-shadow:0 0 0 3px #2a9d8f33!important;outline:none}
+/* buttons */
+button{border-radius:12px!important}
+[class*="PublishButton"],[class*="PublishedButton"],[class*="NewPostButton"],[class*="LoginButton"]{background:var(--mc-teal)!important;color:#fff!important}
+/* comfortable tap targets on a phone */
+button,[role="button"],select{min-height:44px}
+@media (max-width:600px){
+  [class*="EditorToolbar"]{flex-wrap:wrap}
+  [class*="ControlContainer"]{font-size:16px} /* stops iOS style zoom on focus */
+}
+/* login screen */
+[class*="AuthenticationPage"]{background:radial-gradient(circle at 50% 0,#2a9d8f33,transparent 60%),var(--mc-navy)!important}
+[class*="AuthenticationPage"] h1,[class*="AuthenticationPage"] h2{color:var(--mc-cream)!important}
