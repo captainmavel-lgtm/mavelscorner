@@ -26,7 +26,7 @@
     void el.offsetWidth;
     el.classList.add('is-open');
     setExpanded(el, true);
-    var first = el.querySelector('.mc-icon-btn, a, button');
+    var first = el.querySelector('.mc-close, a, button');
     if (first) first.focus();
   }
   function closePanel(skipFocus) {

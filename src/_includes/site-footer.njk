@@ -1,25 +1,29 @@
-{# Shared footer. Edit links in _data/navigation.json, _data/platforms.json and _data/social.json. #}
+{# Shared footer. Links: _data/navigation.json, _data/social.json #}
+{%- macro ic(d, cls) -%}<svg class="mc-icon {{ cls }}" viewBox="0 0 24 24" aria-hidden="true" focusable="false">{{ d | safe }}</svg>{%- endmacro -%}
 <footer class="mc-footer">
+  <div class="mc-footer-glow" aria-hidden="true"></div>
   <div class="mc-footer-inner">
     <div class="mc-footer-brand">
       <a class="mc-footer-logo" href="/" aria-label="Mavel's Corner, home">
-        <img src="/images/brand/mavels-corner-horizontal.png" alt="Mavel's Corner. Faith. Hope. Second Chances." width="1000" height="235" loading="lazy">
+        <img src="/images/brand/mavels-corner-horizontal-dark.png" alt="Mavel's Corner. Faith. Hope. Second Chances." width="1000" height="235" loading="lazy">
       </a>
       <p class="mc-footer-statement">Faith. Hope. Second Chances.</p>
-      <p class="mc-footer-note">A Christian blog and podcast for young adults and millennials.</p>
+      <p class="mc-footer-note">Mavel's Corner is a Christian blog and podcast for young adults and millennials, a place to pause, hear from God and begin again.</p>
     </div>
+
+    <button type="button" class="mc-footer-listen" data-listen-open aria-haspopup="dialog" aria-controls="mcListen">
+      <img src="/images/brand/podcast-cover-480.jpg" alt="" width="480" height="480" loading="lazy">
+      <span class="mc-footer-listen-text">
+        <span class="mc-eyebrow mc-eyebrow-gold">The podcast</span>
+        <span class="mc-footer-listen-title">Listen to Mavel's Corner</span>
+        <span class="mc-footer-listen-cta">Choose your app {{ ic(icons.chevron, "mc-icon-sm") }}</span>
+      </span>
+    </button>
 
     <nav class="mc-footer-col" aria-labelledby="mcFootExplore">
       <h2 class="mc-footer-h" id="mcFootExplore">Explore</h2>
       <ul>
         {%- for l in navigation.explore %}<li><a href="{{ l.url }}">{{ l.label }}</a></li>{%- endfor %}
-      </ul>
-    </nav>
-
-    <nav class="mc-footer-col" aria-labelledby="mcFootListen">
-      <h2 class="mc-footer-h" id="mcFootListen">Listen</h2>
-      <ul>
-        {%- for p in platforms %}<li><a href="{{ p.url }}" target="_blank" rel="noopener noreferrer">{{ p.name }}<span class="mc-sr"> (opens in a new tab)</span></a></li>{%- endfor %}
       </ul>
     </nav>
 
@@ -29,9 +33,7 @@
         {%- for l in navigation.connect %}<li><a href="{{ l.url }}"{% if l.url.indexOf('http') == 0 %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ l.label }}{% if l.url.indexOf('http') == 0 %}<span class="mc-sr"> (opens in a new tab)</span>{% endif %}</a></li>{%- endfor %}
       </ul>
       <ul class="mc-social" aria-label="Social media">
-        {%- for s in social %}
-        <li><a href="{{ s.url }}" target="_blank" rel="noopener noreferrer" aria-label="{{ s.name }} (opens in a new tab)">{{ s.icon | safe }}</a></li>
-        {%- endfor %}
+        {%- for s in social %}<li><a href="{{ s.url }}" target="_blank" rel="noopener noreferrer" aria-label="{{ s.name }} (opens in a new tab)">{{ s.icon | safe }}</a></li>{%- endfor %}
       </ul>
     </div>
   </div>

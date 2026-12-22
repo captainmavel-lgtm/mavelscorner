@@ -52,6 +52,15 @@ Fluid sizes use `clamp()`: hero `--mc-fs-hero` (34px to 76px), page heading `--m
 
 Scale: 4, 8, 12, 16, 20, 24, 32, 40, 48, 64, 80, 96, 120 (`--mc-space-1` to `--mc-space-30`). Content width 1320px. Gutter is fluid from 20px to 48px. Corners are rounded only on buttons, menus and images. Hierarchy comes from type, whitespace and thin rules, not boxes. Motion 150 to 300ms and switched off by `prefers-reduced-motion`.
 
+## Phase 1 round two: header, menu, listening sheet, footer
+
+- **Header:** deep navy (#0D2B30) with a thin gold rule, the horizontal logo in a dark background version (`mavels-corner-horizontal-dark.png`, navy lettering recoloured ivory, gold untouched), ivory links with a gold active state, a gold headphones chip with a translucent fill and fine gold border, and a matching white hamburger chip.
+- **Menu:** branded top bar, gold ringed close button, navy to deep teal gradient with fine grain, line icons, gold active row with a dot, a podcast card, social icons and the tagline in Cormorant Garamond.
+- **Listening sheet:** navy artwork section (podcast cover) over an ivory area of white platform tiles. Mobile is a bottom sheet with two columns, tablet a centred dialogue with three, desktop a split dialogue with artwork left and two columns right. The last tile is centred. It scrolls inside when short on height.
+- **Platform artwork:** the official badge pack has not arrived. Tiles use each platform's mark from `platforms.json` with one name label, sized per platform in CSS. To switch a platform to an official badge, add `"badge": "/images/brand/platforms/name.png"` and optional `"badgeHeight": 34` to its entry. The name label is then dropped.
+- **Footer:** logo, statement, ministry introduction, podcast card that opens the listening sheet, Explore and Connect links, social icons, copyright. No newsletter (removed at Emmanuel's request) and no legal links, as no such pages exist.
+- **Newsletter:** removed everywhere for now. `.mc-form` styles remain unused.
+
 ## Responsive behaviour
 
 One site, one set of components. Mobile is under 768px, tablet 768 to 1023px, desktop 1024px and up.
