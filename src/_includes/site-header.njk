@@ -89,9 +89,9 @@
       <ul class="mc-tiles">
         {%- for p in platforms %}
         <li class="mc-tile-item">
-          <a class="mc-tile" href="{{ p.url }}" target="_blank" rel="noopener noreferrer" data-platform="{{ p.name | lower | replace(' ', '-') }}">
+          <a class="mc-tile{% if p.tone == 'dark' %} mc-tile-dark{% endif %}" href="{{ p.url }}" target="_blank" rel="noopener noreferrer" data-platform="{{ p.name | lower | replace(' ', '-') }}">
             {%- if p.badge %}
-            <img class="mc-tile-badge" src="{{ p.badge }}" alt="{{ p.name }}" style="height:{{ p.badgeHeight or 34 }}px">
+            <img class="mc-tile-badge" src="{{ p.badge }}" alt="{{ p.name }}" loading="lazy" decoding="async">
             {%- else %}
             <span class="mc-tile-mark">{{ p.icon | safe }}</span><span class="mc-tile-name">{{ p.name }}</span>
             {%- endif %}

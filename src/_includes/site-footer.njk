@@ -32,7 +32,11 @@
       <ul aria-labelledby="mcFootConnect">
         {%- for l in navigation.connect %}<li><a href="{{ l.url }}"{% if l.url.indexOf('http') == 0 %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ l.label }}{% if l.url.indexOf('http') == 0 %}<span class="mc-sr"> (opens in a new tab)</span>{% endif %}</a></li>{%- endfor %}
       </ul>
-      <ul class="mc-social" aria-label="Social media">
+    </div>
+
+    <div class="mc-footer-follow">
+      <h2 class="mc-footer-h" id="mcFootFollow">Follow along</h2>
+      <ul class="mc-social" aria-labelledby="mcFootFollow">
         {%- for s in social %}<li><a href="{{ s.url }}" target="_blank" rel="noopener noreferrer" aria-label="{{ s.name }} (opens in a new tab)">{{ s.icon | safe }}</a></li>{%- endfor %}
       </ul>
     </div>
