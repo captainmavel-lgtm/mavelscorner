@@ -4,12 +4,15 @@ backend:
 
 publish_mode: editorial_workflow
 
+logo_url: "/admin/assets/mavels-corner-logo.png"
+
 media_folder: "src/images/uploads"
 public_folder: "/images/uploads"
 
 collections:
   - name: "blog"
-    label: "Blog Posts"
+    label: "Blog posts"
+    label_singular: "New post"
     folder: "src/_posts"
     create: true
     slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
@@ -22,11 +25,32 @@ collections:
         name: "subtitle"
         widget: "string"
         required: false
-        hint: "Optional — a short italic line shown below the title"
+        hint: "Optional. A short italic line shown below the title."
 
-      - label: "Publication Date"
-        name: "date"
-        widget: "date"
+      - label: "Scripture reference"
+        name: "scripture"
+        widget: "string"
+        hint: "For example, Jeremiah 29:11"
+
+      - label: "Scripture text"
+        name: "scripture_text"
+        widget: "string"
+        hint: "Enter the full Bible verse for this post."
+
+      - label: "Featured image"
+        name: "featured_image"
+        widget: "image"
+        required: false
+
+      - label: "Post excerpt"
+        name: "excerpt"
+        widget: "string"
+        pattern: ['.{0,200}', "Keep to 200 characters or fewer"]
+        hint: "Write a short introduction of up to 200 characters."
+
+      - label: "Post body"
+        name: "body"
+        widget: "markdown"
 
       - label: "Category"
         name: "category"
@@ -35,40 +59,21 @@ collections:
           - "Faith and Discipleship"
           - "Christian Living and Lifestyle"
 
-      - label: "Scripture Reference"
-        name: "scripture"
-        widget: "string"
-        hint: "e.g. Jeremiah 29:11"
-
-      - label: "Scripture Text"
-        name: "scripture_text"
-        widget: "string"
-        hint: "The verse text shown as a preview — e.g. For I know the plans I have for you"
-
-      - label: "Featured Image"
-        name: "featured_image"
-        widget: "image"
-        required: false
-
-      - label: "Post Excerpt"
-        name: "excerpt"
-        widget: "string"
-        pattern: ['.{0,200}', "Keep to 200 characters or fewer"]
-        hint: "A short summary shown on the blog listing page (max 200 characters)"
-
-      - label: "Post Body"
-        name: "body"
-        widget: "markdown"
-
       - label: "Tags"
         name: "tags"
         widget: "list"
         required: false
         default: ["post"]
-        hint: "Add tags separated by pressing Enter — e.g. faith, grace, prayer"
+        hint: "Type a tag and press Enter. For example, faith, grace, prayer."
+
+      - label: "Publication date"
+        name: "date"
+        widget: "datetime"
+        time_format: false
 
   - name: "events"
     label: "Events"
+    label_singular: "New event"
     folder: "src/_events"
     create: true
     slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
@@ -77,27 +82,29 @@ collections:
         name: "title"
         widget: "string"
 
-      - label: "Event Date"
+      - label: "Event date"
         name: "event_date"
-        widget: "date"
+        widget: "datetime"
+        time_format: false
         hint: "The day the event starts"
 
-      - label: "End Date"
+      - label: "End date"
         name: "end_date"
-        widget: "date"
+        widget: "datetime"
+        time_format: false
         required: false
         hint: "Only needed for multi-day events or conferences"
 
-      - label: "Start Time"
+      - label: "Start time"
         name: "start_time"
         widget: "string"
-        hint: "e.g. 6:00 PM"
+        hint: "For example, 6:00 PM"
 
-      - label: "End Time"
+      - label: "End time"
         name: "end_time"
         widget: "string"
         required: false
-        hint: "e.g. 8:00 PM"
+        hint: "For example, 8:00 PM"
 
       - label: "Location"
         name: "location"
@@ -105,13 +112,13 @@ collections:
         required: false
         hint: "Physical address, if applicable"
 
-      - label: "Online/Virtual Link"
+      - label: "Online/Virtual link"
         name: "virtual_link"
         widget: "string"
         required: false
         hint: "Zoom, YouTube, or livestream link, if applicable"
 
-      - label: "Event Type"
+      - label: "Event type"
         name: "event_type"
         widget: "select"
         options:
@@ -126,17 +133,17 @@ collections:
         name: "body"
         widget: "markdown"
 
-      - label: "Featured Image"
+      - label: "Featured image"
         name: "featured_image"
         widget: "image"
         required: false
 
-      - label: "Registration/RSVP Link"
+      - label: "Registration/RSVP link"
         name: "registration_link"
         widget: "string"
         required: false
 
-      - label: "Cost Type"
+      - label: "Cost type"
         name: "cost_type"
         widget: "select"
         options:
@@ -144,26 +151,27 @@ collections:
           - "Paid"
         default: "Free"
 
-      - label: "Cost Amount"
+      - label: "Cost amount"
         name: "cost_amount"
         widget: "string"
         required: false
-        hint: "Only fill in if Cost Type is Paid"
+        hint: "Only fill in if cost type is Paid"
 
-      - label: "Contact Info"
+      - label: "Contact info"
         name: "contact_info"
         widget: "string"
         required: false
         hint: "Email or phone number for inquiries"
 
-      - label: "Featured Event"
+      - label: "Featured event"
         name: "featured"
         widget: "boolean"
         default: false
         hint: "Turn on to highlight this event at the top of the Events list"
 
   - name: "ebooks"
-    label: "E-books"
+    label: "Ebooks"
+    label_singular: "New ebook"
     folder: "src/_ebooks"
     create: true
     slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
@@ -176,23 +184,24 @@ collections:
         name: "author"
         widget: "string"
 
-      - label: "Cover Image"
+      - label: "Cover image"
         name: "cover_image"
         widget: "image"
 
       - label: "Description"
         name: "body"
         widget: "markdown"
-        hint: "Summary of the e-book"
+        hint: "A short summary of the ebook"
 
-      - label: "E-book File (PDF)"
+      - label: "Ebook file (PDF)"
         name: "ebook_file"
         widget: "file"
-        hint: "Upload the PDF file for this e-book"
+        hint: "Upload the PDF file for this ebook"
 
-      - label: "Publish Date"
+      - label: "Publish date"
         name: "date"
-        widget: "date"
+        widget: "datetime"
+        time_format: false
 
       - label: "Category"
         name: "category"
@@ -204,7 +213,7 @@ collections:
           - "Christian Living"
           - "Other"
 
-      - label: "Price Type"
+      - label: "Price type"
         name: "price_type"
         widget: "select"
         options:
@@ -212,45 +221,46 @@ collections:
           - "Paid"
         default: "Free"
 
-      - label: "Price Amount"
+      - label: "Price amount"
         name: "price_amount"
         widget: "string"
         required: false
-        hint: "Only fill in if Price Type is Paid"
+        hint: "Only fill in if price type is Paid"
 
-      - label: "Page Count"
+      - label: "Page count"
         name: "page_count"
         widget: "number"
         required: false
 
-      - label: "Featured E-book"
+      - label: "Featured ebook"
         name: "featured"
         widget: "boolean"
         default: false
-        hint: "Turn on to highlight this e-book at the top of the E-books list"
+        hint: "Turn on to highlight this ebook at the top of the Ebooks list"
 
       - label: "Tags"
         name: "tags"
         widget: "list"
         required: false
-        hint: "Add tags separated by pressing Enter — e.g. grief, healing, marriage"
+        hint: "Type a tag and press Enter. For example, grief, healing, marriage."
 
   - name: "quotes"
-    label: "Christian Quotes"
+    label: "Christian quotes"
+    label_singular: "New quote"
     folder: "src/_quotes"
     create: true
     slug: "{{year}}-{{month}}-{{day}}-{{fields.author}}"
     identifier_field: "author"
     fields:
-      - label: "Quote Text"
+      - label: "Quote text"
         name: "quote_text"
         widget: "text"
         hint: "The full quote, exactly as it should appear"
 
-      - label: "Author / Source"
+      - label: "Author / source"
         name: "author"
         widget: "string"
-        hint: "e.g. C.S. Lewis, or 'Unknown' if not known"
+        hint: "For example, C.S. Lewis, or 'Unknown' if not known"
 
       - label: "Category"
         name: "category"
@@ -264,11 +274,12 @@ collections:
           - "Other"
         required: false
 
-      - label: "Date Added"
+      - label: "Date added"
         name: "date"
-        widget: "date"
+        widget: "datetime"
+        time_format: false
 
-      - label: "Featured Quote"
+      - label: "Featured quote"
         name: "featured"
         widget: "boolean"
         default: false
@@ -276,6 +287,7 @@ collections:
 
   - name: "devotionals"
     label: "Devotionals"
+    label_singular: "New devotional"
     folder: "src/_devotionals"
     create: true
     slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
@@ -284,12 +296,12 @@ collections:
         name: "title"
         widget: "string"
 
-      - label: "Scripture Reference"
+      - label: "Scripture reference"
         name: "scripture"
         widget: "string"
-        hint: "e.g. Philippians 4:13"
+        hint: "For example, Philippians 4:13"
 
-      - label: "Scripture Text"
+      - label: "Scripture text"
         name: "scripture_text"
         widget: "text"
         hint: "The full verse text this devotional is built around"
@@ -301,15 +313,17 @@ collections:
 
       - label: "Date"
         name: "date"
-        widget: "date"
+        widget: "datetime"
+        time_format: false
 
-      - label: "Featured Image"
+      - label: "Featured image"
         name: "featured_image"
         widget: "image"
         required: false
 
   - name: "testimonies"
     label: "Testimonies"
+    label_singular: "New testimony"
     folder: "src/_testimonies"
     create: true
     slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
@@ -318,10 +332,10 @@ collections:
         name: "title"
         widget: "string"
 
-      - label: "Person's Name"
+      - label: "Person's name"
         name: "person_name"
         widget: "string"
-        hint: "Whose testimony this is, e.g. Sarah M."
+        hint: "Whose testimony this is, For example, Sarah M."
 
       - label: "Body"
         name: "body"
@@ -330,9 +344,10 @@ collections:
 
       - label: "Date"
         name: "date"
-        widget: "date"
+        widget: "datetime"
+        time_format: false
 
-      - label: "Featured Image"
+      - label: "Featured image"
         name: "featured_image"
         widget: "image"
         required: false
