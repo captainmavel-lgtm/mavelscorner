@@ -100,6 +100,10 @@ module.exports = function(eleventyConfig) {
   // Netlify Image CDN address for smaller copies of uploaded photographs.
   eleventyConfig.addFilter("imgw", (p, w) => "/.netlify/images?url=" + encodeURIComponent(p) + "&w=" + w + "&fm=webp&q=80");
 
+  // Lighter copies for the image's plain address (browsers that ignore srcset) and for social sharing previews (JPEG, about 1200 wide).
+  eleventyConfig.addFilter("imgsrc", (p) => "/.netlify/images?url=" + encodeURIComponent(p) + "&w=1000&fm=webp&q=80");
+  eleventyConfig.addFilter("ogimg", (p) => "https://mavelscorner.blog/.netlify/images?url=" + encodeURIComponent(p) + "&w=1200&fm=jpg&q=80");
+
   // Show a Scripture reference without a leading dash (display only; the article is untouched).
   eleventyConfig.addFilter("ref", (s) => (s || "").replace(/^[\u2014\u2013-]\s*/, ""));
 

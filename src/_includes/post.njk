@@ -10,7 +10,7 @@ permalink: false
 {%- set pageDesc = excerpt -%}
 {%- set pageUrl = page.url -%}
 {%- set ogType = "article" -%}
-{%- set ogImage = ("https://mavelscorner.blog" + featured_image) if hasPhoto else "https://mavelscorner.blog/og-image.png" -%}
+{%- set ogImage = (featured_image | ogimg) if hasPhoto else "https://mavelscorner.blog/og-image.png" -%}
 {%- set relatedPosts = me | related(all, journeys, 3) -%}
 <!DOCTYPE html>
 <html lang="en">
@@ -40,7 +40,7 @@ permalink: false
   </div>
   {% if hasPhoto %}
   <figure class="ed-article-photo">
-    <div class="ed-photo-frame"><img src="{{ featured_image }}" srcset="{{ featured_image | imgw(640) }} 640w, {{ featured_image | imgw(1000) }} 1000w, {{ featured_image | imgw(1400) }} 1400w" sizes="(min-width: 1024px) 1000px, 100vw" alt="" width="1254" height="1254" fetchpriority="high" decoding="async"></div>
+    <div class="ed-photo-frame"><img src="{{ featured_image | imgsrc }}" srcset="{{ featured_image | imgw(640) }} 640w, {{ featured_image | imgw(1000) }} 1000w, {{ featured_image | imgw(1400) }} 1400w" sizes="(min-width: 1024px) 1000px, 100vw" alt="" width="1254" height="1254" fetchpriority="high" decoding="async"></div>
   </figure>
   {% endif %}
 </header>

@@ -4,7 +4,7 @@
 {%- macro art(post, size, eager) -%}
   {%- set img = post.data.featured_image -%}
   {%- if img | imageOk -%}
-    <img src="{{ img }}" srcset="{{ img | imgw(480) }} 480w, {{ img | imgw(800) }} 800w, {{ img | imgw(1200) }} 1200w" sizes="{{ size or '(min-width: 1024px) 40vw, 100vw' }}" alt="" width="1254" height="1254" {% if eager %}fetchpriority="high"{% else %}loading="lazy"{% endif %} decoding="async">
+    <img src="{{ img | imgsrc }}" srcset="{{ img | imgw(480) }} 480w, {{ img | imgw(800) }} 800w, {{ img | imgw(1200) }} 1200w" sizes="{{ size or '(min-width: 1024px) 40vw, 100vw' }}" alt="" width="1254" height="1254" {% if eager %}fetchpriority="high"{% else %}loading="lazy"{% endif %} decoding="async">
   {%- else -%}
     <span class="ed-type-art" aria-hidden="true">
       <span class="ed-type-art-text">{{ post.data.scripture_text }}</span>
