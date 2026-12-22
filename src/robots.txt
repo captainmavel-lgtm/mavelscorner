@@ -1,6 +1,5 @@
 User-agent: *
 Allow: /
 Disallow: /admin/
-Disallow: /.netlify/
 
 Sitemap: https://mavelscorner.blog/sitemap.xml
