@@ -144,3 +144,12 @@ Featured message (CMS pick, else latest article), Scripture of the moment, Words
 - Phase 3: Podcast page, integrated player in `#audio-slot`, About and Prayer pages rebuilt on `ed-head.njk` and `editorial.css`.
 - Phase 4: CMS article preview must follow the article layout. Only 1 of 42 articles has a working featured image; more photographs will lift the homepage and blog considerably.
 - A newsletter form can be added to the article end and homepage once a service is chosen. `.mc-form` is ready.
+
+### Platform buttons (pill shape)
+
+The seven podcast platform buttons in the listening menu are fully rounded pills, the same shape as the homepage "Listen to this message" and "Choose a podcast app" buttons. Rules for the Phase 3 podcast page as well:
+
+- Fully rounded ends (`border-radius: 999px`), white surface, thin border, official logo from `platforms.json` centred.
+- One height for every platform: 64px on phones, 68px from 768px. Logos are sized per platform with `--lw` and `--lh` so they stay inside the rounded ends.
+- Two columns on phone, tablet and desktop, the last pill centred. One column under 340px.
+- The small arrow in the corner was removed. The whole pill is the link and opens in a new tab.

@@ -390,3 +390,27 @@ header.mc-header nav.mc-nav { display: none; margin-inline: auto; }
 
 /* Android: no grey flash on tap for custom controls */
 .mc-chip-btn, .mc-tile, .mc-menu-link, .mc-menu-listen, .mc-footer-listen, .mc-nav-link, .mc-social a { -webkit-tap-highlight-color: transparent; }
+
+/* ── Listening menu pills (Phase 2) ───────────────────
+   Platform tiles share the fully rounded shape of the homepage listening buttons.
+   Same height for every platform, white surface, logo kept clear of the rounded ends. */
+.mc-tile { border-radius: 999px; height: 64px; min-height: 64px; padding: 0 28px; gap: 0; flex-direction: row; }
+.mc-tile-item { width: calc(50% - 6px); }
+.mc-tiles { width: 100%; }
+.mc-tile-go { display: none; }
+.mc-tile-badge { max-width: 100%; }
+.mc-tile[data-platform="spotify"] { --lw: 74%; --lh: 32px; }
+.mc-tile[data-platform="audible"] { --lw: 66%; --lh: 30px; }
+.mc-tile[data-platform="apple-podcasts"] { --lw: 80%; --lh: 42px; }
+.mc-tile[data-platform="youtube-music"] { --lw: 84%; --lh: 40px; }
+.mc-tile[data-platform="iheartradio"] { --lw: 66%; --lh: 24px; }
+.mc-tile[data-platform="deezer"] { --lw: 66%; --lh: 30px; }
+.mc-tile[data-platform="amazon-music"] { --lw: 72%; --lh: 26px; }
+@media (min-width: 768px) {
+  .mc-tile { height: 68px; min-height: 68px; }
+}
+@media (min-width: 1024px) {
+  .mc-tile { height: 68px; min-height: 68px; padding: 0 28px; }
+  .mc-tiles { gap: 12px; }
+}
+@media (max-width: 339px) { .mc-tile-item { width: 100%; } }
