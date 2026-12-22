@@ -95,3 +95,10 @@ Eleventy build and URLs, `/blog/` and post paths, `/about/`, `/prayer-request/`,
 4. Old inline styles for the previous header and footer are now unused. Remove them when each page is rebuilt.
 5. Small turquoise text on light surfaces on existing pages (labels, tags) is below AA contrast. Use `--mc-teal-dark` there.
 6. The article page has its own floating Listen button for article audio. Phase 2 should reconcile it with the site Listen menu. The CMS article preview must follow the redesigned article page.
+
+### Listening menu logos and Listen button (round two, later changes)
+
+- The seven official platform logos live in `src/images/brand/platforms/` and are set per platform in `src/_data/platforms.json` through the `badge` field. All tiles are white. The Apple Podcasts and YouTube Music files were recoloured so the lettering is dark and the dark badge shape is removed.
+- Tile logo sizes are set per platform in `design-system.css` with `--lw` (width) and `--lh` (height).
+- The Listen button in the header uses the microphone image `src/images/brand/mic.png` in place of the headphones icon.
+- The five social icons sit in one row (no wrapping) in the footer and the menu.
