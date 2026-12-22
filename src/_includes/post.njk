@@ -54,7 +54,7 @@ permalink: false
   {% if scripture and scripture_text %}
   <figure class="ed-article-verse" style="margin-inline:0">
     <p>{{ scripture_text }}</p>
-    <cite>{{ scripture }}</cite>
+    <cite>{{ scripture | ref }}</cite>
   </figure>
   {% endif %}
 

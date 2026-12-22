@@ -168,7 +168,7 @@ permalink: /index.html
           <summary><span>{{ j.name }}</span><span class="ed-journey-count">{{ j.items.length }} {{ "message" if j.items.length == 1 else "messages" }}</span></summary>
           <ul>
             {%- for p in j.items %}
-            <li><a href="{{ p.url }}"><strong>{{ p.data.title }}</strong><span>{{ p.data.scripture }}</span></a></li>
+            <li><a href="{{ p.url }}"><strong>{{ p.data.title }}</strong><span>{{ p.data.scripture | ref }}</span></a></li>
             {%- endfor %}
           </ul>
         </details>
@@ -193,7 +193,7 @@ permalink: /index.html
         {%- for p in picks %}
         <li class="ed-pick"><a href="{{ p.url }}">
           <span class="ed-pick-no" aria-hidden="true">{{ loop.index0 + 1 if loop.index > 9 else "0" + loop.index }}</span>
-          <span class="ed-pick-main"><span class="ed-pick-title">{{ p.data.title }}</span><span class="ed-pick-ref">{{ p.data.scripture }}</span></span>
+          <span class="ed-pick-main"><span class="ed-pick-title">{{ p.data.title }}</span><span class="ed-pick-ref">{{ p.data.scripture | ref }}</span></span>
           <span class="ed-pick-go" aria-hidden="true">&rarr;</span>
         </a></li>
         {%- endfor %}

@@ -74,8 +74,11 @@ module.exports = function(eleventyConfig) {
   // Netlify Image CDN address for smaller copies of uploaded photographs.
   eleventyConfig.addFilter("imgw", (p, w) => "/.netlify/images?url=" + encodeURIComponent(p) + "&w=" + w + "&fm=webp&q=80");
 
+  // Show a Scripture reference without a leading dash (display only; the article is untouched).
+  eleventyConfig.addFilter("ref", (s) => (s || "").replace(/^[\u2014\u2013-]\s*/, ""));
+
   // Scripture list for the weekly rotation on the homepage.
-  eleventyConfig.addFilter("verseData", (arr) => arr.filter((p) => p.data.scripture_text && p.data.scripture_text.length <= 230).map((p) => ({ t: p.data.scripture_text, r: p.data.scripture, u: p.url })));
+  eleventyConfig.addFilter("verseData", (arr) => arr.filter((p) => p.data.scripture_text && p.data.scripture_text.length <= 230).map((p) => ({ t: p.data.scripture_text, r: (p.data.scripture || "").replace(/^[\u2014\u2013-]\s*/, ""), u: p.url })));
   eleventyConfig.addFilter("jsonSafe", (v) => JSON.stringify(v).replace(/</g, "\\u003c"));
   eleventyConfig.addFilter("head", (arr, n) => arr.slice(0, n));
   eleventyConfig.addFilter("concat", (a, b) => a.concat(b));
