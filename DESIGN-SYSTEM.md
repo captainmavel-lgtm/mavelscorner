@@ -1,0 +1,88 @@
+# Mavel's Corner design system
+
+Phase 1 of 4 of the public website redesign. Creative direction: **A place to pause.** A premium Christian editorial publication with the warmth of a devotional journal. Faith. Hope. Second Chances.
+
+## Where things live
+
+| What | File |
+| --- | --- |
+| Colours, spacing, type scale, buttons, header, menus, footer, states | `src/assets/css/design-system.css` |
+| Font families and sizes for existing pages | `src/assets/css/typography.css` |
+| Shared header, mobile menu and listening menu | `src/_includes/site-header.njk` |
+| Shared footer | `src/_includes/site-footer.njk` |
+| Menu behaviour (focus, scroll lock, active page) | `src/assets/js/site-nav.js` |
+| Navigation links | `src/_data/navigation.json` |
+| Podcast platform links (one source for the menu and footer) | `src/_data/platforms.json` |
+| Social accounts | `src/_data/social.json` |
+| Footer year | `src/_data/site.js` |
+
+Every page links `typography.css`, then `design-system.css`, and loads `site-nav.js`. Old per page variable names (`--navy`, `--gold`, `--teal`, `--cream`) now read from the `--mc-` tokens.
+
+## Approved colours
+
+| Token | Value | Use |
+| --- | --- | --- |
+| `--mc-navy` | #0D2B30 | Text, immersive sections |
+| `--mc-navy-deep` | #081E22 | Footer, menu panel |
+| `--mc-navy-soft` | #173C41 | Raised dark surfaces |
+| `--mc-turquoise` | #1B9AAA | Accents and decoration on dark. Not for small text on light (3.2:1) |
+| `--mc-teal-dark` | #126F66 | Buttons, links, small interactive text (6:1 on ivory) |
+| `--mc-teal-hover` | #0D5D55 | Hover state |
+| `--mc-teal-light` | #E6F4F3 | Tinted backgrounds |
+| `--mc-gold` | #C8973A | Editorial accents, Scripture details. Sparing |
+| `--mc-gold-dark` | #805A16 | Gold text on light surfaces |
+| `--mc-gold-light` | #F8EED9 | Scripture tint |
+| `--mc-ivory` | #FAF8F4 | Primary reading surface |
+| `--mc-cream` | #F5F0E8 | Secondary surface |
+| `--mc-white` | #FFFFFF | Selected content surfaces |
+| `--mc-text-secondary` | #526567 | Secondary text |
+| `--mc-border` | #E7E1D7 | Dividers |
+
+Also defined: `--mc-on-navy` (#F3EFE7) and `--mc-on-navy-muted` (#B5C3C4) for text on navy, and focus colours.
+
+These match the colours the live site already used. The older #0D1B2A navy and #C9A84C gold belong to the mobile app and to the CMS theme from PR 87. That mismatch is for Phase 4 to decide, and nothing was changed in the CMS.
+
+## Typography
+
+Plus Jakarta Sans for everything except Scripture, quotations, pull quotes and devotional highlights, which use Cormorant Garamond. No Playfair Display or Lato.
+
+Fluid sizes use `clamp()`: hero `--mc-fs-hero` (34px to 76px), page heading `--mc-fs-page`, section heading `--mc-fs-section`, article body `--mc-fs-body-article` (17px to 20px), Scripture `--mc-fs-scripture` (23px to 36px). Article line height 1.75, measure about 68 characters (`--mc-read`).
+
+## Spacing, width, shape
+
+Scale: 4, 8, 12, 16, 20, 24, 32, 40, 48, 64, 80, 96, 120 (`--mc-space-1` to `--mc-space-30`). Content width 1320px. Gutter is fluid from 20px to 48px. Corners are rounded only on buttons, menus and images. Hierarchy comes from type, whitespace and thin rules, not boxes. Motion 150 to 300ms and switched off by `prefers-reduced-motion`.
+
+## Responsive behaviour
+
+One site, one set of components. Mobile is under 768px, tablet 768 to 1023px, desktop 1024px and up.
+
+- **Mobile:** logo left, headphones button and menu button right (both 44px). The menu is a full height navy panel. The listening menu is a bottom sheet.
+- **Tablet:** same compact header, with the Listen button showing its label from 640px. The listening menu is a popover under the header. The footer is two columns.
+- **Desktop:** logo left, six links in the centre, Listen button right. Four column footer.
+
+## Components in `design-system.css`
+
+Buttons (`.mc-btn-primary`, `.mc-btn-secondary`), text link (`.mc-link`), editorial label (`.mc-eyebrow`), section heading, Scripture block (`.mc-scripture`), category indicator, breadcrumbs, image container, divider, article preview and featured article, form fields, empty, loading and error states, header, mobile menu, listening menu, footer. Podcast controls for Phase 3 will build on the listening menu rows. The form and article styles are ready but no page uses them yet.
+
+## Navigation decisions
+
+- Order: Home, Blog, Podcast, Prayer, About, Contact, with a Listen button on the right.
+- The seven platform icons were removed from the desktop navigation and from under the mobile header. All seven URLs are kept, in `platforms.json`, and open from the listening menu and the footer.
+- **Podcast** has no page and the home page has no podcast section, so it opens the listening menu instead of leading nowhere. Phase 3 should make it a real page.
+- **Subscribe** was replaced by **Listen**, because there is no newsletter service. A newsletter form can be added to the footer once one is chosen.
+- **Contact** points to `/contact/`, which the site serves from the home page contact section through the catch all redirect. It is not a standalone page.
+- Menus are dialogs: focus moves in, is trapped, returns to the button on close, Escape closes, the page behind is inert and scroll is locked.
+- Logo: the header uses the supplied horizontal logo (transparent background). The footer uses the same horizontal logo on a white tile, because the navy lettering needs a light background. The artwork was not redrawn. Files are in `src/images/brand/`.
+
+## Existing functionality to preserve
+
+Eleventy build and URLs, `/blog/` and post paths, `/about/`, `/prayer-request/`, the Formspree prayer form, Netlify Identity widget, the audio player on articles, the podcast feed function `podcast-feed.js`, Decap CMS at `/admin/`, the `_redirects` file, and all content. The home page is still a single page app, so `/about`, `/prayer-request` and `/contact` render inside it when reached by its own links.
+
+## Known gaps and decisions for later phases
+
+1. No legal pages exist, so the footer has copyright only. Privacy and terms pages are needed before any newsletter or tracking.
+2. No sitemap, robots file or blog RSS feed. Structured data exists on the home page only. The podcast feed is separate and untouched.
+3. The home page duplicates About, Prayer, Blog and two articles as hidden sections. Phase 2 should retire these in favour of the real pages.
+4. Old inline styles for the previous header and footer are now unused. Remove them when each page is rebuilt.
+5. Small turquoise text on light surfaces on existing pages (labels, tags) is below AA contrast. Use `--mc-teal-dark` there.
+6. The article page has its own floating Listen button for article audio. Phase 2 should reconcile it with the site Listen menu. The CMS article preview must follow the redesigned article page.
