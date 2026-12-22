@@ -732,3 +732,16 @@
   height: 14px;
   fill: rgba(255,255,255,0.55);
 }
+
+/* Menus sit above everything: while the main menu or the listening menu is open, the floating
+   Listen button and the read aloud player step aside. Hidden, not stopped, so audio keeps playing
+   and the player is exactly as it was when the menu closes. */
+body.mc-locked #mc-audio-trigger,
+body.mc-locked #mc-audio-player {
+  visibility: hidden;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Keep the end of the page clear of the floating button (footer icons, copyright). */
+body.has-fab .mc-footer { padding-bottom: calc(var(--mc-space-6) + 88px); }

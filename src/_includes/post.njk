@@ -21,7 +21,7 @@ permalink: false
 {{ { "@context": "https://schema.org", "@type": "BlogPosting", "headline": title, "description": excerpt, "datePublished": date.toISOString(), "image": ogImage, "mainEntityOfPage": "https://mavelscorner.blog" + page.url, "author": { "@type": "Person", "name": "Emmanuel Avleshie" }, "publisher": { "@type": "Organization", "name": "Mavel's Corner", "logo": { "@type": "ImageObject", "url": "https://mavelscorner.blog/android-chrome-512x512.png" } } } | jsonSafe | safe }}
 </script>
 </head>
-<body class="ed">
+<body class="ed has-fab">
 {% include "site-header.njk" %}
 <main id="mc-content" class="ed-main">
 
