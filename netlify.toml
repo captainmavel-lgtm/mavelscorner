@@ -17,3 +17,15 @@
   [headers.values]
     Access-Control-Allow-Origin  = "*"
     Access-Control-Allow-Headers = "Content-Type"
+
+# Speed: long browser caching for images and fonts (file names rarely change),
+# a short cache with revalidation for the shared CSS and JS.
+[[headers]]
+  for = "/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=2592000, stale-while-revalidate=86400"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600, stale-while-revalidate=86400"
