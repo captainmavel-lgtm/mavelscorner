@@ -114,7 +114,6 @@ body.mc-locked { overflow: hidden; }
 .mc-scripture { font: italic 500 var(--mc-fs-scripture)/1.35 var(--mc-font-serif); color: var(--mc-navy); border-left: 3px solid var(--mc-gold); padding: var(--mc-space-2) 0 var(--mc-space-2) var(--mc-space-6); margin: var(--mc-space-8) 0; max-width: 40ch; }
 .mc-scripture cite { display: block; margin-top: var(--mc-space-3); font: 700 var(--mc-fs-label)/1.2 var(--mc-font); letter-spacing: 0.14em; text-transform: uppercase; color: var(--mc-gold-dark); font-style: normal; }
 .mc-category { display: inline-flex; align-items: center; gap: var(--mc-space-2); font: 700 var(--mc-fs-label)/1 var(--mc-font); letter-spacing: 0.14em; text-transform: uppercase; color: var(--mc-teal-dark); }
-.mc-category::before { content: ""; width: 18px; height: 2px; background: var(--mc-gold); }
 .mc-breadcrumbs ol { display: flex; flex-wrap: wrap; gap: var(--mc-space-2); list-style: none; margin: 0; padding: 0; font-size: var(--mc-fs-small); color: var(--mc-text-secondary); }
 .mc-breadcrumbs li + li::before { content: "/"; margin-right: var(--mc-space-2); color: var(--mc-border); }
 .mc-breadcrumbs a { color: var(--mc-teal-dark); }
@@ -219,7 +218,7 @@ header.mc-header nav.mc-nav { display: none; margin-inline: auto; }
 .mc-menu-panel::before { content: ""; position: absolute; inset: 0; background: var(--mc-grain); opacity: .045; pointer-events: none; mix-blend-mode: overlay; }
 .mc-menu.is-open .mc-menu-backdrop, .mc-listen.is-open .mc-listen-backdrop { opacity: 1; }
 .mc-menu.is-open .mc-menu-panel { transform: none; }
-.mc-menu-top { position: relative; display: flex; align-items: center; justify-content: space-between; min-height: var(--mc-header-h); padding-bottom: 0; margin-bottom: var(--mc-space-4); border-bottom: 1px solid var(--mc-gold-line); flex: none; }
+.mc-menu-top { position: relative; display: flex; align-items: center; justify-content: space-between; min-height: var(--mc-header-h); padding-bottom: 0; margin-bottom: var(--mc-space-4); flex: none; }
 .mc-menu-logo img { display: block; height: 44px; width: auto; }
 .mc-menu-list { position: relative; list-style: none; margin: 0; padding: 0; }
 .mc-menu-list li { border-bottom: 1px solid rgba(255,255,255,.07); opacity: 0; transform: translateY(8px); transition: opacity var(--mc-t-slow) var(--mc-ease), transform var(--mc-t-slow) var(--mc-ease); }
@@ -244,7 +243,7 @@ header.mc-header nav.mc-nav { display: none; margin-inline: auto; }
 .mc-menu-listen-play { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; background: var(--mc-gold); color: var(--mc-navy-deep); flex: none; }
 .mc-menu-listen-play .mc-icon { width: 18px; height: 18px; fill: currentColor; stroke: none; margin-left: 2px; }
 .mc-menu-foot { position: relative; margin-top: auto; padding-top: var(--mc-space-8); display: grid; gap: var(--mc-space-5); justify-items: center; text-align: center; }
-.mc-menu-tagline { position: relative; margin: 0; padding-top: var(--mc-space-5); width: 100%; font: italic 500 1.625rem/1.2 var(--mc-font-serif); color: var(--mc-gold); border-top: 1px solid var(--mc-gold-line); }
+.mc-menu-tagline { position: relative; margin: 0; padding-top: var(--mc-space-5); width: 100%; font: italic 500 1.625rem/1.2 var(--mc-font-serif); color: var(--mc-gold); }
 @media (min-width: 1024px) { .mc-menu { display: none !important; } }
 @media (max-height: 700px) { .mc-menu-link { min-height: 52px; } .mc-menu-listen { margin-top: var(--mc-space-4); } }
 
@@ -342,7 +341,6 @@ header.mc-header nav.mc-nav { display: none; margin-inline: auto; }
   position: relative; overflow: hidden; border: 0; color: var(--mc-on-navy-muted); font-size: var(--mc-fs-small); padding: var(--mc-space-16) var(--mc-gutter) var(--mc-space-6);
   background: radial-gradient(70% 55% at 85% 0%, rgba(27,154,170,.16), transparent 65%), radial-gradient(60% 50% at 0% 100%, rgba(200,151,58,.07), transparent 70%), linear-gradient(180deg, #0D2B30 0%, #081E22 60%, #061A1D 100%);
 }
-.mc-footer::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 1px; background: linear-gradient(90deg, transparent, var(--mc-gold) 50%, transparent); opacity: .7; }
 .mc-footer::after { content: ""; position: absolute; inset: 0; background: var(--mc-grain); opacity: .04; mix-blend-mode: overlay; pointer-events: none; }
 .mc-footer-inner, .mc-footer-bottom { position: relative; z-index: 1; max-width: calc(var(--mc-max) - 2 * var(--mc-gutter)); margin: 0 auto; }
 .mc-footer-inner { display: grid; grid-template-columns: 1fr 1fr; gap: var(--mc-space-10) var(--mc-space-6); padding-bottom: var(--mc-space-10); border-bottom: 1px solid rgba(255,255,255,.1); }
@@ -392,3 +390,27 @@ header.mc-header nav.mc-nav { display: none; margin-inline: auto; }
 
 /* Android: no grey flash on tap for custom controls */
 .mc-chip-btn, .mc-tile, .mc-menu-link, .mc-menu-listen, .mc-footer-listen, .mc-nav-link, .mc-social a { -webkit-tap-highlight-color: transparent; }
+
+/* ── Listening menu pills (Phase 2) ───────────────────
+   Platform tiles share the fully rounded shape of the homepage listening buttons.
+   Same height for every platform, white surface, logo kept clear of the rounded ends. */
+.mc-tile { border-radius: 999px; height: 64px; min-height: 64px; padding: 0 28px; gap: 0; flex-direction: row; }
+.mc-tile-item { width: calc(50% - 6px); }
+.mc-tiles { width: 100%; }
+.mc-tile-go { display: none; }
+.mc-tile-badge { max-width: 100%; }
+.mc-tile[data-platform="spotify"] { --lw: 74%; --lh: 32px; }
+.mc-tile[data-platform="audible"] { --lw: 66%; --lh: 30px; }
+.mc-tile[data-platform="apple-podcasts"] { --lw: 80%; --lh: 42px; }
+.mc-tile[data-platform="youtube-music"] { --lw: 84%; --lh: 40px; }
+.mc-tile[data-platform="iheartradio"] { --lw: 66%; --lh: 24px; }
+.mc-tile[data-platform="deezer"] { --lw: 66%; --lh: 30px; }
+.mc-tile[data-platform="amazon-music"] { --lw: 72%; --lh: 26px; }
+@media (min-width: 768px) {
+  .mc-tile { height: 68px; min-height: 68px; }
+}
+@media (min-width: 1024px) {
+  .mc-tile { height: 68px; min-height: 68px; padding: 0 28px; }
+  .mc-tiles { gap: 12px; }
+}
+@media (max-width: 339px) { .mc-tile-item { width: 100%; } }

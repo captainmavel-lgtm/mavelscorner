@@ -2,6 +2,9 @@
 /blog/      /blog/index.html  200
 /blog/*     /blog/:splat      200
 
+/still-waiting-so-was-abraham       /blog/still-waiting-so-was-abraham/ 301
+/he-is-a-mountain-moving-god        /blog/he-is-a-mountain-moving-god/ 301
+
 /admin      /admin/index.html 200
 /admin/     /admin/index.html 200
 

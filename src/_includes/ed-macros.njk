@@ -1,0 +1,45 @@
+{# Editorial building blocks shared by the homepage, blog and article pages. Styles: assets/css/editorial.css #}
+
+{# Image, or a typographic panel built from the article's own Scripture when no photograph exists. #}
+{%- macro art(post, size, eager) -%}
+  {%- set img = post.data.featured_image -%}
+  {%- if img | imageOk -%}
+    <img src="{{ img }}" srcset="{{ img | imgw(480) }} 480w, {{ img | imgw(800) }} 800w, {{ img | imgw(1200) }} 1200w" sizes="{{ size or '(min-width: 1024px) 40vw, 100vw' }}" alt="" width="1254" height="1254" {% if eager %}fetchpriority="high"{% else %}loading="lazy"{% endif %} decoding="async">
+  {%- else -%}
+    <span class="ed-type-art" aria-hidden="true">
+      <span class="ed-type-art-text">{{ post.data.scripture_text }}</span>
+      <span class="ed-type-art-ref">{{ post.data.scripture | ref }}</span>
+    </span>
+  {%- endif -%}
+{%- endmacro -%}
+
+{%- macro meta(post, withAudio) -%}
+  <p class="ed-meta">
+    <time datetime="{{ post.date.toISOString() }}">{{ post.data.date | readableDate }}</time>
+    <span aria-hidden="true">·</span>
+    <span>{{ post | readingTime }} min read</span>
+    {%- if withAudio %}<span aria-hidden="true">·</span><span class="ed-audio-flag"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 14v-2a8 8 0 0 1 16 0v2M4 14h3v5H5a1 1 0 0 1-1-1v-4zm16 0h-3v5h2a1 1 0 0 0 1-1v-4z"/></svg>Audio</span>{% endif -%}
+  </p>
+{%- endmacro -%}
+
+{# Large card: image, category, title, excerpt, meta. #}
+{%- macro card(post, size) -%}
+  <article class="ed-card" data-cat="{{ post.data.category }}" data-q="{{ (post.data.title + ' ' + post.data.scripture + ' ' + (post.data.subtitle or '') + ' ' + post.data.excerpt) | lower }}">
+    <a class="ed-card-art" href="{{ post.url }}" tabindex="-1" aria-hidden="true">{{ art(post, size) }}</a>
+    <div class="ed-card-body">
+      <p class="mc-category">{{ post.data.category }}</p>
+      <h3 class="ed-card-title"><a href="{{ post.url }}">{{ post.data.title }}</a></h3>
+      <p class="ed-excerpt">{{ post.data.excerpt }}</p>
+      {{ meta(post, true) }}
+    </div>
+  </article>
+{%- endmacro -%}
+
+{# Compact row: used on mobile lists and the homepage side column. #}
+{%- macro row(post) -%}
+  <article class="ed-row">
+    <p class="mc-category">{{ post.data.category }}</p>
+    <h3 class="ed-row-title"><a href="{{ post.url }}">{{ post.data.title }}</a></h3>
+    {{ meta(post, true) }}
+  </article>
+{%- endmacro -%}

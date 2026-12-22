@@ -1,342 +1,116 @@
 ---
 permalink: /blog/index.html
 ---
+{%- from "ed-macros.njk" import art, meta, card -%}
+{%- set all = collections.post | newestFirst -%}
+{%- set lead = all[0] -%}
+{%- set rest = all | without([lead]) -%}
+{%- set pageTitle = "Words for the Journey | Mavel's Corner: Faith. Hope. Second Chances." -%}
+{%- set pageDesc = "Scripture-rooted words for the broken, the waiting, and the searching. A Christian blog for young adults and millennials navigating faith, doubt, purpose, and second chances." -%}
+{%- set pageUrl = "/blog/" -%}
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>The Blog | Mavel's Corner: Faith. Hope. Second Chances.</title>
-  <meta name="description" content="Scripture-rooted words for the broken, the waiting, and the searching. A Christian blog for young adults and millennials navigating faith, doubt, purpose, and second chances."/>
-  <meta name="keywords" content="Christian blog for young adults, faith and second chances, Christian encouragement for millennials, Bible devotionals for young adults, Christian blog about waiting on God, Mavel's Corner"/>
-  <meta property="og:title" content="The Blog | Mavel's Corner: Faith. Hope. Second Chances."/>
-  <meta property="og:description" content="Scripture-rooted words for the broken, the waiting, and the searching."/>
-  <meta property="og:image" content="https://mavelscorner.blog/og-image.png"/>
-  <meta property="og:url" content="https://mavelscorner.blog/blog/"/>
-  <meta property="og:type" content="website"/>
-  <meta property="og:site_name" content="Mavel's Corner"/>
-  <meta name="twitter:card" content="summary_large_image"/>
-  <meta name="twitter:title" content="The Blog | Mavel's Corner: Faith. Hope. Second Chances."/>
-  <meta name="twitter:description" content="Scripture-rooted words for the broken, the waiting, and the searching."/>
-  <meta name="twitter:image" content="https://mavelscorner.blog/twitter-image.png"/>
-  <link rel="canonical" href="https://mavelscorner.blog/blog/"/>
-  <link rel="icon" type="image/x-icon" href="/favicon.ico"/>
-  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png"/>
-  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"/>
-  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"/>
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"/>
-  <link rel="manifest" href="/site.webmanifest"/>
-  <meta name="theme-color" content="#1B2A4A">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600;1,700;1,800&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&display=swap" rel="stylesheet">
-  <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
-  <style>
-    :root {
-      --teal:#1B9AAA; --teal-light:#22b8cc; --teal-dark:#157a87;
-      --white:#FFFFFF; --navy:#0D2B30; --navy-light:#163b42;
-      --gold:#C8973A; --gold-light:#d9ac55; --cream:#FBF8F3;
-      --text-dark:#1a1a2e; --text-mid:#3d4f52; --text-light:#6b7c7f;
-      --border:rgba(27,154,170,0.15);
-      --shadow-sm:0 2px 12px rgba(13,43,48,0.08);
-      --shadow-md:0 8px 32px rgba(13,43,48,0.12);
-    }
-    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-    html{scroll-behavior:smooth;font-size:16px}
-    body{font-family:var(--font-primary);color:var(--text-dark);background:var(--cream);line-height:1.7}
-    h1,h2,h3,h4{font-family:var(--font-primary);line-height:1.25}
-
-    /* ── NAV ── */
-    nav{position:fixed;top:0;left:0;right:0;z-index:999;background:rgba(13,43,48,0.97);backdrop-filter:blur(12px);border-bottom:1px solid rgba(200,151,58,0.2);padding:0 2rem;display:flex;align-items:center;justify-content:space-between;height:68px}
-    .nav-brand{font-family:var(--font-primary);font-size:1.25rem;font-weight:700;color:var(--white);text-decoration:none;letter-spacing:0.01em}
-    .nav-brand span{color:var(--gold)}
-    .nav-links{display:flex;align-items:center;gap:0.25rem;list-style:none}
-    .nav-links a{display:block;padding:0.45rem 0.85rem;color:rgba(255,255,255,0.75);text-decoration:none;font-size:0.875rem;font-weight:400;letter-spacing:0.04em;text-transform:uppercase;border-radius:4px;transition:color 0.2s,background 0.2s}
-    .nav-links a:hover{color:var(--white);background:rgba(255,255,255,0.08)}
-    .nav-links a.active{color:var(--gold);background:rgba(200,151,58,0.12)}
-    .hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px;background:none;border:none}
-    .hamburger span{display:block;width:24px;height:2px;background:var(--white);border-radius:2px}
-    .mobile-menu{display:none;position:fixed;top:68px;left:0;right:0;background:var(--navy);padding:1.5rem 2rem;z-index:998;border-bottom:2px solid var(--gold);flex-direction:column;gap:0.5rem}
-    .mobile-menu.open{display:flex}
-    .mobile-menu a{color:rgba(255,255,255,0.8);text-decoration:none;font-size:1rem;letter-spacing:0.05em;text-transform:uppercase;padding:0.75rem 0;border-bottom:1px solid rgba(255,255,255,0.08);transition:color 0.2s}
-    .mobile-menu a:hover,.mobile-menu a.active{color:var(--gold)}
-    .nav-podcast-strip{display:none;width:100%;justify-content:center;align-items:center;gap:1.25rem;padding:0.5rem 0 0.6rem;border-top:1px solid rgba(200,151,58,0.15)}
-    .nav-podcast-strip a{display:flex;align-items:center;justify-content:center;opacity:0.75;transition:opacity 0.2s,transform 0.2s;text-decoration:none}
-    .nav-podcast-strip a svg{width:22px;height:22px;border-radius:5px}
-    .podcast-icons{display:flex;align-items:center;gap:0.6rem;margin:0 0.75rem}
-    .podcast-icons a{display:flex;align-items:center;justify-content:center;width:28px;height:28px;opacity:0.6;transition:opacity 0.2s,transform 0.2s;position:relative;text-decoration:none}
-    .podcast-icons a:hover{opacity:1;transform:translateY(-2px)}
-    .podcast-icons a svg{width:30px;height:30px;border-radius:6px}
-    .podcast-icons a::after{content:attr(data-label);position:absolute;bottom:-28px;left:50%;transform:translateX(-50%);background:rgba(13,43,48,0.95);color:#fff;font-size:0.65rem;letter-spacing:0.05em;white-space:nowrap;padding:3px 7px;border-radius:3px;opacity:0;pointer-events:none;transition:opacity 0.2s;border:1px solid rgba(200,151,58,0.3)}
-    .podcast-icons a:hover::after{opacity:1}
-    .footer-social{display:flex;align-items:center;justify-content:center;gap:0.75rem;padding:1.5rem 0;border-top:1px solid rgba(255,255,255,0.08);margin-top:1.5rem}
-    .footer-social-btn{display:flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,0.08);transition:background 0.2s,transform 0.2s;text-decoration:none}
-    .footer-social-btn:hover{background:rgba(27,154,170,0.3);transform:translateY(-2px)}
-    .footer-social-btn svg{width:16px;height:16px;fill:rgba(255,255,255,0.8)}
-    .footer-social-btn:hover svg{fill:#fff}
-    @media(max-width:700px){.nav-links{display:none}.hamburger{display:flex}.podcast-icons{display:none}.nav-podcast-strip{display:flex}}
-
-    /* ── HERO ── */
-    .blog-hero{background:var(--navy);padding:7rem 2rem 4rem;text-align:center;position:relative;overflow:hidden}
-    .blog-hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 50% 100%,rgba(27,154,170,0.12) 0%,transparent 60%)}
-    .section-label{display:inline-block;font-family:var(--font-primary);font-size:1.2rem;font-weight:800;letter-spacing:0.15em;text-transform:uppercase;color:var(--teal-light);margin-bottom:1rem;position:relative}
-    .blog-hero h1{font-size:clamp(2rem,5vw,3.5rem);color:var(--white);margin:1rem 0;position:relative}
-    .blog-hero p{color:rgba(255,255,255,0.6);max-width:540px;margin:0 auto;font-size:1rem;line-height:1.8;position:relative}
-
-    /* ── FILTERS ── */
-    .blog-filters{padding:1.75rem 2rem;background:var(--white);border-bottom:1px solid var(--border)}
-    .blog-filters-inner{max-width:1100px;margin:0 auto;display:flex;gap:0.75rem;flex-wrap:wrap}
-    .filter-btn{padding:0.45rem 1rem;border-radius:40px;border:1.5px solid var(--border);background:transparent;font-family:var(--font-primary);font-size:0.8rem;font-weight:700;letter-spacing:0.06em;color:var(--text-mid);cursor:pointer;transition:all 0.2s}
-    .filter-btn.active,.filter-btn:hover{background:var(--teal);border-color:var(--teal);color:var(--white)}
-
-    /* ── GRID ── */
-    .blog-grid-section{padding:4rem 2rem 6rem;background:var(--cream)}
-    .blog-grid-inner{max-width:1100px;margin:0 auto}
-
-    /* Featured post */
-    .featured-wrap{margin-bottom:3.5rem}
-    .featured-label{font-size:0.7rem;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem;display:block}
-    .featured-card{background:var(--white);border-radius:10px;overflow:hidden;box-shadow:var(--shadow-md);border:1px solid rgba(200,151,58,0.2);display:grid;grid-template-columns:1fr 1fr;transition:transform 0.3s,box-shadow 0.3s}
-    .featured-card:hover{transform:translateY(-4px);box-shadow:0 16px 48px rgba(13,43,48,0.18)}
-    @media(max-width:768px){.featured-card{grid-template-columns:1fr}}
-    .featured-accent{background:linear-gradient(135deg,var(--navy) 0%,var(--navy-light) 100%);min-height:300px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
-    .featured-accent::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 80% 80% at 30% 50%,rgba(27,154,170,0.25) 0%,transparent 65%)}
-    .featured-accent-symbol{font-family:var(--font-editorial);font-size:6rem;color:rgba(200,151,58,0.15);position:absolute;right:2rem;bottom:-1rem;line-height:1;user-select:none}
-    .featured-accent-cross{font-size:3.5rem;color:rgba(200,151,58,0.4);position:relative;z-index:1}
-    .featured-body{padding:2.5rem}
-    .post-category-badge{display:inline-block;font-size:0.65rem;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;color:var(--teal);background:rgba(27,154,170,0.1);padding:0.25rem 0.65rem;border-radius:2px;margin-bottom:0.85rem}
-    .featured-body h2{font-size:clamp(1.5rem,3vw,2rem);color:var(--navy);margin-bottom:0.5rem;font-weight:700;line-height:1.25}
-    .featured-body .post-subtitle{font-style:italic;color:var(--text-light);font-family:var(--font-primary);font-size:0.95rem;margin-bottom:1rem}
-    .post-scripture-line{font-size:0.82rem;color:var(--gold);font-style:italic;margin-bottom:1rem;font-family:var(--font-primary)}
-    .post-excerpt{font-size:0.92rem;color:var(--text-mid);line-height:1.75;margin-bottom:1.5rem}
-    .post-meta-row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.75rem}
-    .post-date{font-size:0.75rem;color:var(--text-light);letter-spacing:0.05em}
-    .read-more-btn{display:inline-flex;align-items:center;gap:0.4rem;font-size:0.8rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--teal);text-decoration:none;transition:gap 0.2s}
-    .read-more-btn:hover{gap:0.7rem}
-
-    /* Post grid */
-    .posts-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.75rem}
-    .post-card{background:var(--white);border-radius:8px;overflow:hidden;box-shadow:var(--shadow-sm);border:1px solid var(--border);transition:transform 0.3s,box-shadow 0.3s;display:flex;flex-direction:column}
-    .post-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-md)}
-    .card-accent{height:5px;background:linear-gradient(90deg,var(--teal),var(--gold))}
-    .card-image{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
-    .card-body{padding:1.75rem;flex:1;display:flex;flex-direction:column}
-    .card-body h3{font-size:1.15rem;color:var(--navy);margin-bottom:0.5rem;font-weight:600;line-height:1.4}
-    .card-body .post-excerpt{font-size:0.88rem;flex:1;margin-bottom:1.25rem}
-    .card-footer{display:flex;align-items:center;justify-content:space-between;padding-top:1rem;border-top:1px solid var(--border)}
-
-    /* Tags */
-    .tag-chip{display:inline-block;font-size:0.65rem;background:rgba(27,154,170,0.08);color:var(--teal);border:1px solid rgba(27,154,170,0.2);padding:0.15rem 0.5rem;border-radius:2px;margin-right:0.3rem;margin-bottom:0.3rem}
-
-    /* Empty state */
-    .empty-state{text-align:center;padding:5rem 2rem;color:var(--text-light)}
-    .empty-state h3{font-family:var(--font-primary);font-size:1.8rem;color:var(--navy);margin:1rem 0 0.5rem}
-
-    /* ── FOOTER ── */
-    footer{background:#070f11;padding:3.5rem 2rem 2rem;color:rgba(255,255,255,0.5);font-size:0.875rem}
-    .footer-inner{max-width:1100px;margin:0 auto}
-    .footer-top{display:grid;grid-template-columns:1.5fr repeat(3,1fr);gap:2.5rem;margin-bottom:3rem;padding-bottom:3rem;border-bottom:1px solid rgba(255,255,255,0.07)}
-    @media(max-width:900px){.footer-top{grid-template-columns:1fr 1fr}}
-    @media(max-width:600px){.footer-top{grid-template-columns:1fr}}
-    .footer-brand h3{font-family:var(--font-primary);color:var(--white);font-size:1.2rem;margin-bottom:0.75rem}
-    .footer-brand h3 span{color:var(--gold)}
-    .footer-brand p{font-style:italic;color:rgba(255,255,255,0.4);font-size:0.85rem;line-height:1.8;margin-bottom:1.25rem}
-    .footer-teal-line{width:40px;height:2px;background:var(--teal)}
-    .footer-col h4{font-family:var(--font-primary);font-size:0.7rem;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;color:rgba(255,255,255,0.6);margin-bottom:1.25rem}
-    .footer-col ul{list-style:none}
-    .footer-col ul li{margin-bottom:0.6rem}
-    .footer-col ul li a{color:rgba(255,255,255,0.4);text-decoration:none;font-size:0.875rem;transition:color 0.2s;cursor:pointer}
-    .footer-col ul li a:hover{color:var(--teal-light)}
-    .footer-bottom{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;font-size:0.8rem}
-
-    @keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
-    .fade-in{animation:fadeUp 0.7s ease forwards}
-    @media(max-width:1024px){.start-here-grid{grid-template-columns:repeat(2,1fr)!important}}
-    @media(max-width:600px){.start-here-grid{grid-template-columns:1fr!important}}
-  </style>
-<link rel="stylesheet" href="/assets/css/typography.css">
-<link rel="stylesheet" href="/assets/css/design-system.css">
+{% include "ed-head.njk" %}
+<meta name="keywords" content="Christian blog for young adults, faith and second chances, Christian encouragement for millennials, Bible devotionals for young adults, Mavel's Corner">
 </head>
-<body>
-
-{% set navActive = "blog" %}
+<body class="ed">
 {% include "site-header.njk" %}
+<main id="mc-content" class="ed-main">
 
-<!-- HERO -->
-<section class="blog-hero">
-  <span class="section-label">Words for the Journey</span>
-  <h1>The Blog</h1>
-  <p>Honest, Scripture-rooted words for the broken, the waiting, and the searching. Written for you, in love.</p>
+<header class="ed-page-head">
+  <div class="ed-wrap ed-reveal">
+    <p class="mc-eyebrow">The blog</p>
+    <h1>Words for the journey</h1>
+    <p>Honest, Scripture-rooted words for the broken, the waiting, and the searching. Written for you, in love.</p>
+  </div>
+</header>
+
+<section class="ed-wrap" aria-label="Latest article">
+  <article class="ed-feature">
+    <a class="ed-feat-art" href="{{ lead.url }}" tabindex="-1" aria-hidden="true">{{ art(lead, "(min-width: 900px) 55vw, 100vw", true) }}</a>
+    <div class="ed-feat-body">
+      <p class="mc-eyebrow mc-eyebrow-gold" style="color:var(--mc-gold-dark)">Latest message</p>
+      <p class="mc-category" style="margin:0">{{ lead.data.category }}</p>
+      <h2 class="ed-feat-title"><a href="{{ lead.url }}">{{ lead.data.title }}</a></h2>
+      {% if lead.data.subtitle %}<p class="ed-feat-sub">{{ lead.data.subtitle }}</p>{% endif %}
+      <p class="ed-excerpt">{{ lead.data.excerpt }}</p>
+      {{ meta(lead, true) }}
+      <a class="ed-more" href="{{ lead.url }}">Read the message</a>
+    </div>
+  </article>
 </section>
 
-<!-- START HERE -->
-<section style="background:var(--navy);padding:4rem 2rem;">
-  <div style="max-width:1100px;margin:0 auto;">
-    <div style="margin-bottom:2.5rem;">
-      <p style="font-family:var(--font-primary);font-size:0.75rem;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold);margin-bottom:0.5rem;">Start Here</p>
-      <h2 style="font-family:var(--font-primary);font-size:clamp(1.5rem,3vw,2.25rem);color:#FBF8F3;font-weight:400;max-width:600px;">Seven messages we believe everyone should read.</h2>
-    </div>
-    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1.25rem;" class="start-here-grid">
-
-      <a href="/blog/the-egyptians-you-see-today-you-shall-see-no-more/" style="display:flex;flex-direction:column;gap:0.6rem;background:rgba(255,255,255,0.04);border:1px solid rgba(200,151,58,0.2);border-radius:6px;padding:1.5rem;text-decoration:none;transition:background 0.2s,border-color 0.2s;" onmouseover="this.style.background='rgba(255,255,255,0.08)';this.style.borderColor='rgba(200,151,58,0.5)'" onmouseout="this.style.background='rgba(255,255,255,0.04)';this.style.borderColor='rgba(200,151,58,0.2)'">
-        <div style="display:flex;align-items:center;gap:0.75rem;"><span style="font-family:var(--font-primary);font-size:1.5rem;color:var(--gold);opacity:0.45;line-height:1;">01</span><span style="font-family:var(--font-primary);font-size:0.7rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--teal);">Faith &amp; Discipleship</span></div>
-        <h3 style="font-family:var(--font-primary);font-size:1rem;line-height:1.4;color:#FBF8F3;">The Egyptians You See Today, You Shall See No More</h3>
-        <p style="font-family:var(--font-primary);font-size:0.75rem;color:var(--gold);font-style:italic;opacity:0.8;margin:0;">Exodus 14:13–14 (NKJV)</p>
-        <span style="font-family:var(--font-primary);font-size:0.8rem;font-weight:700;color:var(--teal);margin-top:auto;">Read</span>
-      </a>
-
-      <a href="/blog/knowing-gods-voice/" style="display:flex;flex-direction:column;gap:0.6rem;background:rgba(255,255,255,0.04);border:1px solid rgba(200,151,58,0.2);border-radius:6px;padding:1.5rem;text-decoration:none;transition:background 0.2s,border-color 0.2s;" onmouseover="this.style.background='rgba(255,255,255,0.08)';this.style.borderColor='rgba(200,151,58,0.5)'" onmouseout="this.style.background='rgba(255,255,255,0.04)';this.style.borderColor='rgba(200,151,58,0.2)'">
-        <div style="display:flex;align-items:center;gap:0.75rem;"><span style="font-family:var(--font-primary);font-size:1.5rem;color:var(--gold);opacity:0.45;line-height:1;">02</span><span style="font-family:var(--font-primary);font-size:0.7rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--teal);">Faith &amp; Discipleship</span></div>
-        <h3 style="font-family:var(--font-primary);font-size:1rem;line-height:1.4;color:#FBF8F3;">Knowing God's Voice</h3>
-        <p style="font-family:var(--font-primary);font-size:0.75rem;color:var(--gold);font-style:italic;opacity:0.8;margin:0;">John 10:1–5 (NKJV)</p>
-        <span style="font-family:var(--font-primary);font-size:0.8rem;font-weight:700;color:var(--teal);margin-top:auto;">Read</span>
-      </a>
-
-      <a href="/blog/the-man-who-forgot-you-was-never-the-door/" style="display:flex;flex-direction:column;gap:0.6rem;background:rgba(255,255,255,0.04);border:1px solid rgba(200,151,58,0.2);border-radius:6px;padding:1.5rem;text-decoration:none;transition:background 0.2s,border-color 0.2s;" onmouseover="this.style.background='rgba(255,255,255,0.08)';this.style.borderColor='rgba(200,151,58,0.5)'" onmouseout="this.style.background='rgba(255,255,255,0.04)';this.style.borderColor='rgba(200,151,58,0.2)'">
-        <div style="display:flex;align-items:center;gap:0.75rem;"><span style="font-family:var(--font-primary);font-size:1.5rem;color:var(--gold);opacity:0.45;line-height:1;">03</span><span style="font-family:var(--font-primary);font-size:0.7rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--teal);">Faith &amp; Discipleship</span></div>
-        <h3 style="font-family:var(--font-primary);font-size:1rem;line-height:1.4;color:#FBF8F3;">The Man Who Forgot You Was Never The Door</h3>
-        <p style="font-family:var(--font-primary);font-size:0.75rem;color:var(--gold);font-style:italic;opacity:0.8;margin:0;">Genesis 40:14 (NKJV)</p>
-        <span style="font-family:var(--font-primary);font-size:0.8rem;font-weight:700;color:var(--teal);margin-top:auto;">Read</span>
-      </a>
-
-      <a href="/blog/from-the-prison-floor-to-the-palace-throne-in-one-day/" style="display:flex;flex-direction:column;gap:0.6rem;background:rgba(255,255,255,0.04);border:1px solid rgba(200,151,58,0.2);border-radius:6px;padding:1.5rem;text-decoration:none;transition:background 0.2s,border-color 0.2s;" onmouseover="this.style.background='rgba(255,255,255,0.08)';this.style.borderColor='rgba(200,151,58,0.5)'" onmouseout="this.style.background='rgba(255,255,255,0.04)';this.style.borderColor='rgba(200,151,58,0.2)'">
-        <div style="display:flex;align-items:center;gap:0.75rem;"><span style="font-family:var(--font-primary);font-size:1.5rem;color:var(--gold);opacity:0.45;line-height:1;">04</span><span style="font-family:var(--font-primary);font-size:0.7rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--teal);">Christian Living</span></div>
-        <h3 style="font-family:var(--font-primary);font-size:1rem;line-height:1.4;color:#FBF8F3;">From The Prison Floor To The Palace Throne In One Day</h3>
-        <p style="font-family:var(--font-primary);font-size:0.75rem;color:var(--gold);font-style:italic;opacity:0.8;margin:0;">Genesis 41:14 (NKJV)</p>
-        <span style="font-family:var(--font-primary);font-size:0.8rem;font-weight:700;color:var(--teal);margin-top:auto;">Read</span>
-      </a>
-
-      <a href="/blog/god-will-not-abandon-you-in-the-desert/" style="display:flex;flex-direction:column;gap:0.6rem;background:rgba(255,255,255,0.04);border:1px solid rgba(200,151,58,0.2);border-radius:6px;padding:1.5rem;text-decoration:none;transition:background 0.2s,border-color 0.2s;" onmouseover="this.style.background='rgba(255,255,255,0.08)';this.style.borderColor='rgba(200,151,58,0.5)'" onmouseout="this.style.background='rgba(255,255,255,0.04)';this.style.borderColor='rgba(200,151,58,0.2)'">
-        <div style="display:flex;align-items:center;gap:0.75rem;"><span style="font-family:var(--font-primary);font-size:1.5rem;color:var(--gold);opacity:0.45;line-height:1;">05</span><span style="font-family:var(--font-primary);font-size:0.7rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--teal);">Faith &amp; Discipleship</span></div>
-        <h3 style="font-family:var(--font-primary);font-size:1rem;line-height:1.4;color:#FBF8F3;">God Will Not Abandon You In The Desert</h3>
-        <p style="font-family:var(--font-primary);font-size:0.75rem;color:var(--gold);font-style:italic;opacity:0.8;margin:0;">Deuteronomy 2:7 (NKJV)</p>
-        <span style="font-family:var(--font-primary);font-size:0.8rem;font-weight:700;color:var(--teal);margin-top:auto;">Read</span>
-      </a>
-
-      <a href="/blog/nobody-believed-in-josephs-dream-but-joseph-believe-in-yours-too/" style="display:flex;flex-direction:column;gap:0.6rem;background:rgba(255,255,255,0.04);border:1px solid rgba(200,151,58,0.2);border-radius:6px;padding:1.5rem;text-decoration:none;transition:background 0.2s,border-color 0.2s;" onmouseover="this.style.background='rgba(255,255,255,0.08)';this.style.borderColor='rgba(200,151,58,0.5)'" onmouseout="this.style.background='rgba(255,255,255,0.04)';this.style.borderColor='rgba(200,151,58,0.2)'">
-        <div style="display:flex;align-items:center;gap:0.75rem;"><span style="font-family:var(--font-primary);font-size:1.5rem;color:var(--gold);opacity:0.45;line-height:1;">06</span><span style="font-family:var(--font-primary);font-size:0.7rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--teal);">Christian Living</span></div>
-        <h3 style="font-family:var(--font-primary);font-size:1rem;line-height:1.4;color:#FBF8F3;">Nobody Believed in Joseph's Dream But Joseph. Believe In Yours Too.</h3>
-        <p style="font-family:var(--font-primary);font-size:0.75rem;color:var(--gold);font-style:italic;opacity:0.8;margin:0;">Genesis 39:2 (NKJV)</p>
-        <span style="font-family:var(--font-primary);font-size:0.8rem;font-weight:700;color:var(--teal);margin-top:auto;">Read</span>
-      </a>
-
-      <a href="/blog/you-are-not-in-that-fire-alone/" style="display:flex;flex-direction:column;gap:0.6rem;background:rgba(255,255,255,0.04);border:1px solid rgba(200,151,58,0.2);border-radius:6px;padding:1.5rem;text-decoration:none;transition:background 0.2s,border-color 0.2s;" onmouseover="this.style.background='rgba(255,255,255,0.08)';this.style.borderColor='rgba(200,151,58,0.5)'" onmouseout="this.style.background='rgba(255,255,255,0.04)';this.style.borderColor='rgba(200,151,58,0.2)'">
-        <div style="display:flex;align-items:center;gap:0.75rem;"><span style="font-family:var(--font-primary);font-size:1.5rem;color:var(--gold);opacity:0.45;line-height:1;">07</span><span style="font-family:var(--font-primary);font-size:0.7rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--teal);">Christian Living</span></div>
-        <h3 style="font-family:var(--font-primary);font-size:1rem;line-height:1.4;color:#FBF8F3;">You Are Not in That Fire Alone</h3>
-        <p style="font-family:var(--font-primary);font-size:0.75rem;color:var(--gold);font-style:italic;opacity:0.8;margin:0;">Daniel 3:17–18 (NKJV)</p>
-        <span style="font-family:var(--font-primary);font-size:0.8rem;font-weight:700;color:var(--teal);margin-top:auto;">Read</span>
-      </a>
-
-    </div>
-  </div>
-</section>
-
-<!-- FILTERS -->
-<div class="blog-filters">
-  <div class="blog-filters-inner">
-    <button class="filter-btn active" onclick="filterPosts('all',this)">All Posts</button>
-    <button class="filter-btn" onclick="filterPosts('Faith and Discipleship',this)">Faith &amp; Discipleship</button>
-    <button class="filter-btn" onclick="filterPosts('Christian Living and Lifestyle',this)">Christian Living &amp; Lifestyle</button>
-  </div>
-</div>
-
-<!-- LATEST POSTS -->
-<div style="padding:2.5rem 2rem 0;background:var(--cream);max-width:1100px;margin:0 auto;">
-  <p style="font-family:var(--font-primary);font-size:0.75rem;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;color:var(--teal);margin-bottom:0.4rem;">Latest Posts</p>
-  <h2 style="font-family:var(--font-primary);font-size:clamp(1.5rem,3vw,2rem);color:var(--navy);">All Posts</h2>
-</div>
-<div class="blog-grid-section">
-  <div class="blog-grid-inner">
-
-    {%- set allPosts = collections.post | reverse -%}
-
-    {% if allPosts.length === 0 %}
-    <div class="empty-state">
-      <div style="font-size:3rem;color:var(--gold);opacity:0.3">✝</div>
-      <h3>New posts are on the way</h3>
-      <p>Check back soon — new reflections are published twice a week.</p>
-    </div>
-
-    {% else %}
-
-    {%- set featured = allPosts[0] -%}
-    {%- set rest = allPosts | skip(1) -%}
-
-    <!-- Featured post -->
-    <div class="featured-wrap fade-in" id="featuredWrap" data-category="{{ featured.data.category }}">
-      <span class="featured-label">✦ Latest Post</span>
-      <div class="featured-card">
-        <div class="featured-accent">
-          <span class="featured-accent-cross">✝</span>
-          <span class="featured-accent-symbol">"</span>
-        </div>
-        <div class="featured-body">
-          <span class="post-category-badge">{{ featured.data.category }}</span>
-          <h2>{{ featured.data.title }}</h2>
-          {% if featured.data.subtitle %}<p class="post-subtitle">{{ featured.data.subtitle }}</p>{% endif %}
-          <p class="post-scripture-line">{{ featured.data.scripture }} — "{{ featured.data.scripture_text }}"</p>
-          <p class="post-excerpt">{{ featured.data.excerpt }}</p>
-          <div class="post-meta-row">
-            <span class="post-date">{{ featured.data.date | readableDate }}</span>
-            <a href="{{ featured.url }}" class="read-more-btn">Read Full Post</a>
-          </div>
-        </div>
+<div class="ed-controls" id="controls">
+  <div class="ed-wrap">
+    <div class="ed-controls-inner">
+      <div class="ed-chips" role="group" aria-label="Filter by category">
+        <button type="button" class="ed-chip" data-cat="" aria-pressed="true">All articles</button>
+        <button type="button" class="ed-chip" data-cat="Faith and Discipleship" aria-pressed="false">Faith and Discipleship</button>
+        <button type="button" class="ed-chip" data-cat="Christian Living and Lifestyle" aria-pressed="false">Christian Living and Lifestyle</button>
       </div>
+      <div class="ed-search" role="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <label class="mc-sr" for="ed-q">Search articles</label>
+        <input id="ed-q" type="search" placeholder="Search articles" autocomplete="off" enterkeyhint="search">
+      </div>
+      <p class="ed-count" id="ed-count" aria-live="polite">{{ rest.length }} more articles</p>
     </div>
-
-    <!-- Rest of posts -->
-    {% if rest.length > 0 %}
-    <div class="posts-grid" id="postsGrid">
-      {% for post in rest %}
-      <article class="post-card fade-in" data-category="{{ post.data.category }}" style="animation-delay:{{ loop.index0 * 0.1 }}s">
-        <div class="card-accent"></div>
-        {% if post.data.featured_image %}<a href="{{ post.url }}"><img class="card-image" src="{{ post.data.featured_image }}" alt="{{ post.data.title }}" loading="lazy"></a>{% endif %}
-        <div class="card-body">
-          <span class="post-category-badge">{{ post.data.category }}</span>
-          <h3>{{ post.data.title }}</h3>
-          <p class="post-scripture-line">{{ post.data.scripture }} — "{{ post.data.scripture_text }}"</p>
-          <p class="post-excerpt">{{ post.data.excerpt }}</p>
-          <div class="card-footer">
-            <span class="post-date">{{ post.data.date | readableDate }}</span>
-            <a href="{{ post.url }}" class="read-more-btn">Read</a>
-          </div>
-        </div>
-      </article>
-      {% endfor %}
-    </div>
-    {% endif %}
-
-    {% endif %}
-
   </div>
 </div>
 
+<section class="ed-wrap" aria-label="All articles">
+  <div class="ed-grid" id="ed-grid">
+    {%- for post in rest %}
+    {{ card(post, "(min-width: 1100px) 33vw, (min-width: 768px) 50vw, 100vw") }}
+    {%- endfor %}
+  </div>
+  <div class="ed-empty" id="ed-empty" hidden>
+    <h3>No articles found</h3>
+    <p>Try a different word, or choose All articles.</p>
+  </div>
+  <div class="ed-loadmore"><button type="button" class="mc-btn mc-btn-secondary" id="ed-more" hidden>Show more articles</button></div>
+</section>
+
+</main>
 {% include "site-footer.njk" %}
-
 <script>
-  function toggleMenu(){document.getElementById('mobileMenu').classList.toggle('open')}
-  window.addEventListener('scroll',()=>{document.getElementById('mainNav').classList.toggle('scrolled',window.scrollY>20)})
-
-  // Navigate back to SPA pages
-  function goSPA(page){
-    sessionStorage.setItem('mavelPage', page);
+/* Progressive enhancement: everything is in the page without JavaScript. */
+(function () {
+  var PAGE = 12;
+  var items = Array.prototype.slice.call(document.querySelectorAll('#ed-grid > .ed-card'));
+  var chips = document.querySelectorAll('.ed-chip');
+  var q = document.getElementById('ed-q'), count = document.getElementById('ed-count');
+  var more = document.getElementById('ed-more'), empty = document.getElementById('ed-empty');
+  var cat = '', shown = PAGE;
+  function norm(s) { return (s || '').toLowerCase().trim(); }
+  function apply() {
+    var term = norm(q.value), match = 0, visible = 0;
+    items.forEach(function (el) {
+      var ok = (!cat || el.dataset.cat === cat) && (!term || el.dataset.q.indexOf(term) > -1);
+      if (ok) { match++; }
+      var show = ok && (term || cat ? true : visible < shown);
+      if (ok && !term && !cat && visible >= shown) show = false;
+      el.hidden = !show;
+      if (show) visible++;
+    });
+    var filtering = !!(term || cat);
+    more.hidden = filtering || match <= shown;
+    empty.hidden = match !== 0;
+    count.textContent = match === 0 ? 'No articles found' : (filtering ? match + (match === 1 ? ' article' : ' articles') : 'Showing ' + Math.min(visible, match) + ' of ' + match + ' more articles');
   }
-
-  function filterPosts(category, btn){
-    document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));
-    btn.classList.add('active');
-    const featured = document.getElementById('featuredWrap');
-    const cards = document.querySelectorAll('#postsGrid .post-card');
-    if(category==='all'){
-      if(featured) featured.style.display='';
-      cards.forEach(c=>c.style.display='');
-    } else {
-      if(featured) featured.style.display = featured.dataset.category===category ? '' : 'none';
-      cards.forEach(c=>c.style.display = c.dataset.category===category ? '' : 'none');
-    }
-  }
+  chips.forEach(function (c) {
+    c.addEventListener('click', function () {
+      cat = c.dataset.cat; shown = PAGE;
+      chips.forEach(function (x) { x.setAttribute('aria-pressed', x === c ? 'true' : 'false'); });
+      apply();
+    });
+  });
+  q.addEventListener('input', function () { shown = PAGE; apply(); });
+  more.addEventListener('click', function () { shown += PAGE; apply(); });
+  apply();
+}());
 </script>
-
 <script src="/assets/js/site-nav.js" defer></script>
 </body>
 </html>
