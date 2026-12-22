@@ -385,3 +385,6 @@ header.mc-header nav.mc-nav { display: none; margin-inline: auto; }
   .mc-footer-col { grid-row: 2; }
   .mc-footer-logo img { height: 64px; }
 }
+
+/* Android: no grey flash on tap for custom controls */
+.mc-chip-btn, .mc-tile, .mc-menu-link, .mc-menu-listen, .mc-footer-listen, .mc-nav-link, .mc-social a { -webkit-tap-highlight-color: transparent; }
