@@ -30,7 +30,7 @@ permalink: /prayer-request/index.html
 <meta name="theme-color" content="#1B2A4A">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600&family=Lato:ital,wght@0,300;0,400;0,700;1,300;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600;1,700;1,800&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&display=swap" rel="stylesheet">
 <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
 <style>
 :root {
@@ -44,11 +44,11 @@ permalink: /prayer-request/index.html
 }
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;font-size:16px}
-body{font-family:'Lato',sans-serif;color:var(--text-dark);background:var(--cream);line-height:1.7}
-h1,h2,h3,h4{font-family:'Playfair Display',serif;line-height:1.25}
+body{font-family:var(--font-primary);color:var(--text-dark);background:var(--cream);line-height:1.7}
+h1,h2,h3,h4{font-family:var(--font-primary);line-height:1.25}
 
 nav{position:fixed;top:0;left:0;right:0;z-index:999;background:rgba(13,43,48,0.97);backdrop-filter:blur(12px);border-bottom:1px solid rgba(200,151,58,0.2);padding:0 2rem;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;min-height:68px}
-.nav-brand{font-family:'Playfair Display',serif;font-size:1.25rem;font-weight:700;color:#fff;text-decoration:none;letter-spacing:0.01em}
+.nav-brand{font-family:var(--font-primary);font-size:1.25rem;font-weight:700;color:#fff;text-decoration:none;letter-spacing:0.01em}
 .nav-brand span{color:var(--gold)}
 .nav-links{display:flex;align-items:center;gap:0.25rem;list-style:none}
 .nav-links a{display:block;padding:0.45rem 0.85rem;color:rgba(255,255,255,0.75);text-decoration:none;font-size:0.875rem;font-weight:400;letter-spacing:0.04em;text-transform:uppercase;border-radius:4px;transition:color 0.2s,background 0.2s}
@@ -70,7 +70,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:999;background:rgba(13,43,48,0.9
 .nav-podcast-strip a{display:flex;align-items:center;justify-content:center;opacity:0.75;transition:opacity 0.2s;text-decoration:none}
 @media(max-width:700px){.nav-links{display:none}.hamburger{display:flex}.podcast-icons{display:none}.nav-podcast-strip{display:flex}}
 
-.section-label{display:inline-block;font-family:'Lato',sans-serif;font-size:1.2rem;font-weight:800;letter-spacing:0.15em;text-transform:uppercase;color:var(--teal);margin-bottom:1rem}
+.section-label{display:inline-block;font-family:var(--font-primary);font-size:1.2rem;font-weight:800;letter-spacing:0.15em;text-transform:uppercase;color:var(--teal);margin-bottom:1rem}
 
 .prayer-hero{background:var(--navy);padding:8rem 2rem 4rem;text-align:center;position:relative;overflow:hidden}
 .prayer-hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 70% at 50% 50%,rgba(200,151,58,0.1) 0%,transparent 60%)}
@@ -85,14 +85,14 @@ nav{position:fixed;top:0;left:0;right:0;z-index:999;background:rgba(13,43,48,0.9
 
 .form-group{margin-bottom:1.5rem}
 .form-group label{display:block;font-size:0.8rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--navy);margin-bottom:0.5rem}
-.form-group input,.form-group select,.form-group textarea{width:100%;padding:0.85rem 1.1rem;border-radius:6px;border:1.5px solid var(--border);background:var(--cream);font-family:'Lato',sans-serif;font-size:0.95rem;color:var(--text-dark);outline:none;transition:border-color 0.2s,background 0.2s}
+.form-group input,.form-group select,.form-group textarea{width:100%;padding:0.85rem 1.1rem;border-radius:6px;border:1.5px solid var(--border);background:var(--cream);font-family:var(--font-primary);font-size:0.95rem;color:var(--text-dark);outline:none;transition:border-color 0.2s,background 0.2s}
 .form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--teal);background:#fff}
 .form-group textarea{min-height:140px;resize:vertical;line-height:1.7}
 .form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
 @media(max-width:600px){.form-row{grid-template-columns:1fr}}
 .form-group select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg width='12' height='8' viewBox='0 0 12 8' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%236b7c7f' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 1rem center;padding-right:2.5rem;cursor:pointer}
 
-.btn{display:inline-block;padding:0.85rem 2rem;border-radius:4px;font-family:'Lato',sans-serif;font-size:0.875rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;cursor:pointer;border:none;text-decoration:none;transition:all 0.25s}
+.btn{display:inline-block;padding:0.85rem 2rem;border-radius:4px;font-family:var(--font-primary);font-size:0.875rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;cursor:pointer;border:none;text-decoration:none;transition:all 0.25s}
 .btn-primary{background:var(--teal);color:#fff}
 .btn-primary:hover{background:var(--teal-dark);transform:translateY(-2px);box-shadow:0 8px 24px rgba(27,154,170,0.35)}
 
@@ -101,11 +101,11 @@ footer{background:#070f11;padding:3.5rem 2rem 2rem;color:rgba(255,255,255,0.5);f
 .footer-top{display:grid;grid-template-columns:1.5fr repeat(3,1fr);gap:2.5rem;margin-bottom:3rem;padding-bottom:3rem;border-bottom:1px solid rgba(255,255,255,0.07)}
 @media(max-width:900px){.footer-top{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.footer-top{grid-template-columns:1fr}}
-.footer-brand h3{font-family:'Playfair Display',serif;color:#fff;font-size:1.2rem;margin-bottom:0.75rem}
+.footer-brand h3{font-family:var(--font-primary);color:#fff;font-size:1.2rem;margin-bottom:0.75rem}
 .footer-brand h3 span{color:var(--gold)}
 .footer-brand p{font-style:italic;color:rgba(255,255,255,0.4);font-size:0.85rem;line-height:1.8;margin-bottom:1.25rem}
 .footer-teal-line{width:40px;height:2px;background:var(--teal)}
-.footer-col h4{font-family:'Lato',sans-serif;font-size:0.7rem;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;color:rgba(255,255,255,0.6);margin-bottom:1.25rem}
+.footer-col h4{font-family:var(--font-primary);font-size:0.7rem;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;color:rgba(255,255,255,0.6);margin-bottom:1.25rem}
 .footer-col ul{list-style:none}
 .footer-col ul li{margin-bottom:0.6rem}
 .footer-col ul li a{color:rgba(255,255,255,0.4);text-decoration:none;font-size:0.875rem;transition:color 0.2s}
@@ -121,6 +121,7 @@ footer{background:#070f11;padding:3.5rem 2rem 2rem;color:rgba(255,255,255,0.5);f
 .mavelog-credit:hover{opacity:1}
 .mavelog-brand{font-weight:700;background:linear-gradient(90deg,#E85C6E,#F5A825,#7070BB,#3BBFA0,#4A9DC4,#F47820,#E85C6E);background-size:200% auto;-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;animation:mavelog-sweep 4s linear infinite}
 </style>
+<link rel="stylesheet" href="/assets/css/typography.css">
 </head>
 <body>
 
@@ -219,7 +220,7 @@ footer{background:#070f11;padding:3.5rem 2rem 2rem;color:rgba(255,255,255,0.5);f
       </div>
 
       <div style="margin-top:2rem;text-align:center;padding:1.5rem;background:var(--cream);border-radius:8px;">
-        <p style="font-family:'Playfair Display',serif;font-style:italic;color:var(--navy);font-size:1.05rem;line-height:1.7;margin-bottom:0.5rem;">"The prayer of a righteous person is powerful and effective."</p>
+        <p style="font-family:var(--font-editorial);font-style:italic;color:var(--navy);font-size:1.05rem;line-height:1.7;margin-bottom:0.5rem;">"The prayer of a righteous person is powerful and effective."</p>
         <cite style="font-size:0.75rem;color:var(--gold);font-weight:700;letter-spacing:0.12em;text-transform:uppercase;">James 5:16</cite>
       </div>
     </div>

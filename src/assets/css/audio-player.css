@@ -17,7 +17,7 @@
   --ap-border:     rgba(27,154,170,0.20);
   --ap-shadow:     0 8px 40px rgba(0,0,0,0.45), 0 2px 8px rgba(0,0,0,0.28);
   --ap-radius:     18px;
-  --ap-font-body:  'Lato', sans-serif;
+  --ap-font-body:  var(--font-primary, 'Plus Jakarta Sans', system-ui, sans-serif);
 }
 
 /* ── TRIGGER BUTTON (bottom-right FAB) ── */
