@@ -141,3 +141,6 @@ body.feed-ready .ed-meta .needs-feed { display: inline; }
 .rs-date { font: 700 var(--mc-fs-label)/1.2 var(--mc-font); letter-spacing: .14em; text-transform: uppercase; color: var(--mc-text-secondary); }
 
 .ct-options .ct-social li { display: block; padding: 0; border: 0; }
+
+/* Placeholder text meets 4.5:1 on the form surfaces */
+.fm-group input::placeholder, .fm-group textarea::placeholder { color: #5F6B6D; opacity: 1; }

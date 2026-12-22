@@ -3,6 +3,8 @@
    Tokens first, then base, then components. See DESIGN-SYSTEM.md. */
 
 :root {
+  /* The public site has one designed look, light. This stops browsers and phones from darkening it automatically. */
+  color-scheme: only light;
   /* Colour */
   --mc-navy: #0D2B30;
   --mc-navy-deep: #081E22;

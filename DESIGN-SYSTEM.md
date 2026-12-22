@@ -178,3 +178,9 @@ The seven podcast platform buttons in the listening menu are fully rounded pills
 - `src/_data/resources.js` decides which pages exist. Devotionals, ebooks and quotes need 2 items, events need 1 upcoming event, testimonies need 1 item with "Approved for the website" switched on in the CMS.
 - Pages that do not qualify are not built, so they are not in the sitemap or navigation. Live ones are added to the footer Explore list.
 - Testimonies are never built as separate pages, and `testimonies.json` lists approved stories only.
+
+### Light only (2026-12-22)
+- The public site has one designed look, light. `ed-head.njk` declares `<meta name="color-scheme" content="only light">` and `design-system.css` sets `color-scheme: only light` on `:root`. This stops Chrome's automatic dark theme on Android from inverting pages, forms, menus and the white platform tiles.
+- Tested with Chrome's forced dark mode on (`WebContentsForceDark`) at 390px: home, article, podcast, prayer, both menus, the player. Before the change the platform logos vanished; after it nothing changes.
+- Contrast: gold (#C8973A) is only for large text on navy or decoration. On white or ivory use `--mc-gold-dark`. Form placeholders are #5F6B6D.
+- The CMS at /admin/ is not covered by this.
