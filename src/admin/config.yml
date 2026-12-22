@@ -351,3 +351,36 @@ collections:
         name: "featured_image"
         widget: "image"
         required: false
+
+  - name: "homepage"
+    label: "Homepage selections"
+    editor:
+      preview: false
+    files:
+      - name: "home"
+        label: "Featured message and picks"
+        file: "src/_data/home.json"
+        format: "json"
+        fields:
+          - label: "Featured message"
+            name: "featured"
+            widget: "relation"
+            collection: "blog"
+            search_fields: ["title"]
+            value_field: "{{slug}}"
+            display_fields: ["title"]
+            required: false
+            hint: "Pick the article shown at the top of the homepage. Leave empty to show the latest published article."
+
+          - label: "Messages worth returning to"
+            name: "picks"
+            widget: "list"
+            hint: "The articles shown in the numbered list on the homepage, in order."
+            field:
+              label: "Article"
+              name: "article"
+              widget: "relation"
+              collection: "blog"
+              search_fields: ["title"]
+              value_field: "{{slug}}"
+              display_fields: ["title"]

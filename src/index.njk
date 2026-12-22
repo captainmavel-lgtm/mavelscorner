@@ -1,0 +1,241 @@
+---
+permalink: /index.html
+---
+{%- from "ed-macros.njk" import art, meta, card, row -%}
+{%- set all = collections.post | newestFirst -%}
+{%- set chosen = all | findPost(home.featured) -%}
+{%- set hero = chosen or all[0] -%}
+{%- set lead = (all | without([hero]))[0] -%}
+{%- set recent = all | without([hero]) | head(5) -%}
+{%- set shown = [hero] | concat(recent) -%}
+{%- set verses = all | verseData -%}
+{%- set verse = verses[verses.length | weekIndex] -%}
+{%- set journeyList = journeys | liveJourneys(all) -%}
+{%- set picks = (all | pickPosts(home.picks)) | without(shown) -%}
+{%- set pageTitle = "Mavel's Corner: Faith. Hope. Second Chances." -%}
+{%- set pageDesc = "Faith. Hope. Second Chances. Mavel's Corner is a Scripture-rooted Christian blog for young adults and millennials navigating faith, doubt, purpose, and second chances. Real words for the broken, the waiting, and the searching." -%}
+{%- set pageUrl = "/" -%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{% include "ed-head.njk" %}
+<meta name="keywords" content="Christian blog for young adults, faith and second chances, Christian encouragement for millennials, Scripture-based devotional blog, Christian blog about waiting on God, Bible devotionals for young adults, what to do when God feels silent, starting over as a Christian, Mavel's Corner, Faith Hope Second Chances">
+{% if hero.data.featured_image | imageOk %}<link rel="preload" as="image" href="{{ hero.data.featured_image | imgw(800) }}" imagesrcset="{{ hero.data.featured_image | imgw(480) }} 480w, {{ hero.data.featured_image | imgw(800) }} 800w, {{ hero.data.featured_image | imgw(1200) }} 1200w" imagesizes="(min-width: 1024px) 55vw, 100vw">{% endif %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Mavel's Corner",
+  "alternateName": "Faith. Hope. Second Chances.",
+  "description": "Faith. Hope. Second Chances. A Scripture-rooted Christian blog for young adults and millennials navigating faith, doubt, purpose, and second chances.",
+  "url": "https://mavelscorner.blog",
+  "logo": {
+    "@type": "ImageObject",
+    "url": "https://mavelscorner.blog/android-chrome-512x512.png"
+  },
+  "sameAs": [
+    "https://instagram.com/mavelscorner",
+    "https://tiktok.com/@mavelscorner",
+    "https://facebook.com/mavelscorner",
+    "https://x.com/mavelscorner",
+    "https://open.spotify.com/show/033pSTRVZs86RZp4RzVgrG",
+    "https://podcasts.apple.com/us/podcast/mavels-corner/id1896851095"
+  ],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "email": "mavelscorner@outlook.com",
+    "contactType": "customer support"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Mavel's Corner",
+  "url": "https://mavelscorner.blog",
+  "description": "Faith. Hope. Second Chances. Scripture-rooted words for young adults navigating faith, doubt, purpose, and second chances.",
+  "inLanguage": "en-GB",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Mavel's Corner"
+  }
+}
+</script>
+</head>
+<body class="ed">
+{% include "site-header.njk" %}
+<main id="mc-content" class="ed-main">
+
+{# ── 1. Featured message ─────────────────────────────── #}
+<section class="ed-hero" aria-labelledby="hero-title">
+  <div class="ed-wrap">
+    <div class="ed-hero-grid">
+      <a class="ed-hero-art" href="{{ hero.url }}" tabindex="-1" aria-hidden="true">{{ art(hero, "(min-width: 1024px) 55vw, 100vw", true) }}</a>
+      <div class="ed-hero-copy ed-reveal">
+        <p class="mc-eyebrow ed-hero-label">Featured message</p>
+        <p class="mc-category" style="margin:0">{{ hero.data.category }}</p>
+        <h1 class="ed-hero-title{% if hero.data.title.length > 38 %} ed-hero-title--long{% endif %}" id="hero-title">{{ hero.data.title }}</h1>
+        <p class="ed-hero-excerpt">{{ hero.data.excerpt }}</p>
+        {{ meta(hero, false) }}
+        <div class="ed-actions">
+          <a class="mc-btn mc-btn-primary" href="{{ hero.url }}">Read the message</a>
+          <a class="mc-btn mc-btn-secondary" href="{{ hero.url }}#listen">Listen instead</a>
+        </div>
+        <p class="ed-tagline" aria-label="Faith. Hope. Second Chances."><span>Faith.</span><span>Hope.</span><span>Second Chances.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+{# ── 2. Scripture of the moment ──────────────────────── #}
+<section class="ed-scripture ed-cream" aria-labelledby="scripture-label">
+  <div class="ed-wrap">
+    <div class="ed-scripture-inner">
+      <p class="mc-eyebrow mc-eyebrow-gold" id="scripture-label" style="color:var(--mc-gold-dark)">Scripture of the moment</p>
+      <hr class="ed-rule">
+      <blockquote class="ed-verse" id="verse-text" style="margin:0">{{ verse.t }}</blockquote>
+      <p class="ed-verse-ref"><a id="verse-link" href="{{ verse.u }}">{{ verse.r }}</a></p>
+    </div>
+  </div>
+</section>
+<script>
+/* Scripture of the moment: rotates weekly through the verses of the published articles. */
+(function () {
+  var v = {{ all | verseData | jsonSafe | safe }};
+  if (!v.length) return;
+  var item = v[Math.floor(Date.now() / 604800000) % v.length];
+  var t = document.getElementById('verse-text'), l = document.getElementById('verse-link');
+  if (t && item) { t.textContent = item.t; l.textContent = item.r; l.href = item.u; }
+}());
+</script>
+
+{# ── 3. Latest articles ──────────────────────────────── #}
+<section class="ed-section" aria-labelledby="latest-title">
+  <div class="ed-wrap">
+    <div class="ed-head ed-head-row">
+      <div>
+        <p class="mc-eyebrow">Latest</p>
+        <h2 class="mc-section-heading" id="latest-title">Words for the journey</h2>
+      </div>
+    </div>
+    <div class="ed-mag">
+      <div class="ed-mag-lead">{{ card(lead, "(min-width: 1024px) 55vw, 100vw") }}</div>
+      <div class="ed-mag-side">
+        {%- for p in recent | without([lead]) | head(4) %}{{ row(p) }}{% endfor %}
+      </div>
+    </div>
+    <div class="ed-mag-foot"><a class="mc-btn mc-btn-secondary" href="/blog/">Explore all articles</a></div>
+  </div>
+</section>
+
+{# ── 4. Podcast preview ──────────────────────────────── #}
+<section class="ed-listen ed-navy ed-grain on-dark mc-on-dark" aria-labelledby="listen-title">
+  <div class="ed-wrap">
+    <div class="ed-listen-grid">
+      <div class="ed-listen-cover"><img src="/images/brand/podcast-cover-960.jpg" srcset="/images/brand/podcast-cover-480.jpg 480w, /images/brand/podcast-cover-960.jpg 960w" sizes="(min-width: 768px) 40vw, 360px" width="960" height="960" alt="Mavel's Corner podcast artwork" loading="lazy" decoding="async"></div>
+      <div class="ed-listen-copy">
+        <p class="mc-eyebrow">The podcast</p>
+        <h2 class="mc-section-heading" id="listen-title">Faith you can listen to.</h2>
+        <p>Take encouragement with you wherever life leads. Listen to messages of faith, hope and second chances.</p>
+        <div class="ed-episode">
+          <p class="mc-eyebrow">Latest message</p>
+          <h3><a href="{{ hero.url }}">{{ hero.data.title }}</a></h3>
+          {{ meta(hero, false) }}
+        </div>
+        <div class="ed-actions">
+          <a class="mc-btn mc-btn-primary" href="{{ hero.url }}#listen">Listen to this message</a>
+          <button type="button" class="mc-btn mc-btn-secondary" data-listen-open aria-haspopup="dialog" aria-controls="mcListen" aria-expanded="false">Choose a podcast app</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{# ── 5. What are you walking through ─────────────────── #}
+{% if journeyList.length %}
+<section class="ed-section" aria-labelledby="walk-title">
+  <div class="ed-wrap">
+    <div class="ed-walk-grid">
+      <div class="ed-head">
+        <p class="mc-eyebrow">Find a message for your season</p>
+        <h2 class="mc-section-heading" id="walk-title">What are you walking through?</h2>
+        <p>Whatever this season looks like, there is a message of hope for you.</p>
+      </div>
+      <div class="ed-journeys">
+        {%- for j in journeyList %}
+        <details class="ed-journey">
+          <summary><span>{{ j.name }}</span><span class="ed-journey-count">{{ j.items.length }} {{ "message" if j.items.length == 1 else "messages" }}</span></summary>
+          <ul>
+            {%- for p in j.items %}
+            <li><a href="{{ p.url }}"><strong>{{ p.data.title }}</strong><span>{{ p.data.scripture }}</span></a></li>
+            {%- endfor %}
+          </ul>
+        </details>
+        {%- endfor %}
+      </div>
+    </div>
+  </div>
+</section>
+{% endif %}
+
+{# ── 6. Editorial selections ─────────────────────────── #}
+{% if picks.length %}
+<section class="ed-section ed-white" aria-labelledby="picks-title">
+  <div class="ed-wrap">
+    <div class="ed-picks-grid">
+      <div class="ed-head">
+        <p class="mc-eyebrow">Start here</p>
+        <h2 class="mc-section-heading" id="picks-title">Messages worth returning to</h2>
+        <p>A handful of the words readers come back to again and again.</p>
+      </div>
+      <ol class="ed-picks">
+        {%- for p in picks %}
+        <li class="ed-pick"><a href="{{ p.url }}">
+          <span class="ed-pick-no" aria-hidden="true">{{ loop.index0 + 1 if loop.index > 9 else "0" + loop.index }}</span>
+          <span class="ed-pick-main"><span class="ed-pick-title">{{ p.data.title }}</span><span class="ed-pick-ref">{{ p.data.scripture }}</span></span>
+          <span class="ed-pick-go" aria-hidden="true">&rarr;</span>
+        </a></li>
+        {%- endfor %}
+      </ol>
+    </div>
+  </div>
+</section>
+{% endif %}
+
+{# ── 7. About invitation ─────────────────────────────── #}
+<section class="ed-section ed-cream" aria-labelledby="about-title">
+  <div class="ed-wrap">
+    <div class="ed-invite">
+      <div class="ed-invite-block">
+        <p class="mc-eyebrow">About Mavel's Corner</p>
+        <h2 id="about-title">There is a place for you here.</h2>
+        <p>Mavel's Corner was not born in a comfortable season. It was born in the dark, to reach those still sitting in theirs.</p>
+        <p>We believe every person who finds their way to Mavel's Corner was brought here by Someone who loves them. And we will do our part to make sure they leave with more hope than they came with.</p>
+        <a class="ed-more" href="/about/">Discover our story</a>
+      </div>
+      <div class="ed-invite-block">
+        <p class="ed-verse" style="font-size:clamp(1.5rem,1.1rem + 1.8vw,2.25rem)">&ldquo;He heals the brokenhearted and binds up their wounds.&rdquo;</p>
+        <p class="ed-verse-ref">Psalm 147:3 (NIV)</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+{# ── 8. Prayer invitation ────────────────────────────── #}
+<section class="ed-prayer ed-navy ed-grain mc-on-dark" aria-labelledby="prayer-title">
+  <div class="ed-wrap">
+    <div class="ed-prayer-inner">
+      <hr class="ed-rule">
+      <h2 id="prayer-title">You do not have to carry it alone.</h2>
+      <p>Whatever is weighing on your heart, big or small, eloquent or broken, bring it here. We will stand with you in prayer, believing that the God who hears us is also the God who answers.</p>
+      <a class="mc-btn mc-btn-primary" href="/prayer-request/">Request prayer</a>
+    </div>
+  </div>
+</section>
+
+</main>
+{% include "site-footer.njk" %}
+<script src="/assets/js/site-nav.js" defer></script>
+</body>
+</html>

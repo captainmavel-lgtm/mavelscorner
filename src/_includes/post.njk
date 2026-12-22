@@ -1,245 +1,116 @@
 ---
 permalink: false
 ---
+{%- from "ed-macros.njk" import art, meta, card -%}
+{%- set all = collections.post | newestFirst -%}
+{%- set me = all | findPost(page.fileSlug) -%}
+{%- set hasPhoto = featured_image | imageOk -%}
+{%- set pageTitle = title + " | Mavel's Corner" -%}
+{%- set pageDesc = excerpt -%}
+{%- set pageUrl = page.url -%}
+{%- set ogType = "article" -%}
+{%- set ogImage = ("https://mavelscorner.blog" + featured_image) if hasPhoto else "https://mavelscorner.blog/og-image.png" -%}
+{%- set relatedPosts = me | related(all, journeys, 3) -%}
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>{{ title }} | Mavel's Corner</title>
-  <meta name="description" content="{{ excerpt }}"/>
-  <!-- ─── Favicons ──────────────────────────────────────────── -->
-  <link rel="icon" href="/favicon.ico" sizes="any">
-  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="manifest" href="/site.webmanifest">
-  <meta name="theme-color" content="#1B2A4A">
-
-  <!-- ─── Open Graph (Facebook / LinkedIn / WhatsApp) ─────── -->
-  <meta property="og:type"         content="website">
-  <meta property="og:url"          content="https://mavelscorner.blog{{ page.url }}">
-  <meta property="og:title"        content="{{ title }} | Mavel's Corner">
-  <meta property="og:description"  content="{{ excerpt }}">
-  <meta property="og:image"        content="{% if featured_image %}https://mavelscorner.blog{{ featured_image }}{% else %}https://mavelscorner.blog/og-image.png{% endif %}">
-  <meta property="og:image:width"  content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt"    content="Mavel's Corner — Faith. Hope. Second Chances.">
-  <meta property="og:site_name"    content="Mavel's Corner">
-
-  <!-- ─── Twitter / X Card ─────────────────────────────────── -->
-  <meta name="twitter:card"        content="summary_large_image">
-  <meta name="twitter:title"       content="{{ title }} | Mavel's Corner">
-  <meta name="twitter:description" content="{{ excerpt }}">
-  <meta name="twitter:image"       content="{% if featured_image %}https://mavelscorner.blog{{ featured_image }}{% else %}https://mavelscorner.blog/twitter-image.png{% endif %}">
-  <meta name="twitter:image:alt"   content="Mavel's Corner — Faith. Hope. Second Chances.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600;1,700;1,800&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&display=swap" rel="stylesheet">
-  <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
-  <style>
-    :root{
-      --teal:#1B9AAA;--teal-light:#22b8cc;--teal-dark:#157a87;
-      --white:#FFFFFF;--navy:#0D2B30;--navy-light:#163b42;
-      --gold:#C8973A;--gold-light:#d9ac55;--cream:#FBF8F3;
-      --text-dark:#1a1a2e;--text-mid:#3d4f52;--text-light:#6b7c7f;
-      --border:rgba(27,154,170,0.15);
-      --shadow-sm:0 2px 12px rgba(13,43,48,0.08);
-      --shadow-md:0 8px 32px rgba(13,43,48,0.12);
-    }
-    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-    html{scroll-behavior:smooth;font-size:16px}
-    body{font-family:var(--font-primary);color:var(--text-dark);background:var(--cream);line-height:1.7}
-    h1,h2,h3,h4{font-family:var(--font-primary);line-height:1.25}
-
-    nav{position:fixed;top:0;left:0;right:0;z-index:999;background:rgba(13,43,48,0.97);backdrop-filter:blur(12px);border-bottom:1px solid rgba(200,151,58,0.2);padding:0 2rem;display:flex;align-items:center;justify-content:space-between;height:68px}
-    .nav-brand{font-family:var(--font-primary);font-size:1.25rem;font-weight:700;color:var(--white);text-decoration:none}
-    .nav-brand span{color:var(--gold)}
-    .nav-links{display:flex;align-items:center;gap:0.25rem;list-style:none}
-    .nav-links a{display:block;padding:0.45rem 0.85rem;color:rgba(255,255,255,0.75);text-decoration:none;font-size:0.875rem;font-weight:400;letter-spacing:0.04em;text-transform:uppercase;border-radius:4px;transition:color 0.2s,background 0.2s}
-    .nav-links a:hover{color:var(--white);background:rgba(255,255,255,0.08)}
-    .nav-links a.active{color:var(--gold);background:rgba(200,151,58,0.12)}
-    .hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px;background:none;border:none}
-    .hamburger span{display:block;width:24px;height:2px;background:var(--white);border-radius:2px}
-    .mobile-menu{display:none;position:fixed;top:68px;left:0;right:0;background:var(--navy);padding:1.5rem 2rem;z-index:998;border-bottom:2px solid var(--gold);flex-direction:column;gap:0.5rem}
-    .mobile-menu.open{display:flex}
-    .mobile-menu a{color:rgba(255,255,255,0.8);text-decoration:none;font-size:1rem;letter-spacing:0.05em;text-transform:uppercase;padding:0.75rem 0;border-bottom:1px solid rgba(255,255,255,0.08)}
-    .mobile-menu a:hover{color:var(--gold)}
-    .podcast-icons{display:flex;align-items:center;gap:0.6rem;margin:0 0.75rem}
-    .podcast-icons a{display:flex;align-items:center;justify-content:center;width:28px;height:28px;opacity:0.6;transition:opacity 0.2s,transform 0.2s;position:relative;text-decoration:none}
-    .podcast-icons a:hover{opacity:1;transform:translateY(-2px)}
-    .podcast-icons a svg{width:18px;height:18px;fill:var(--white)}
-    .podcast-icons a::after{content:attr(data-label);position:absolute;bottom:-28px;left:50%;transform:translateX(-50%);background:rgba(13,43,48,0.95);color:var(--white);font-size:0.65rem;letter-spacing:0.05em;white-space:nowrap;padding:3px 7px;border-radius:3px;opacity:0;pointer-events:none;transition:opacity 0.2s;border:1px solid rgba(200,151,58,0.3)}
-    .podcast-icons a:hover::after{opacity:1}
-    .nav-podcast-strip{display:none;width:100%;justify-content:center;align-items:center;gap:1.25rem;padding:0.5rem 0 0.6rem;border-top:1px solid rgba(200,151,58,0.15)}
-    .nav-podcast-strip a{display:flex;align-items:center;justify-content:center;opacity:0.75;transition:opacity 0.2s,transform 0.2s;text-decoration:none}
-    .nav-podcast-strip a svg{width:22px;height:22px;border-radius:5px}
-    @media(max-width:700px){.nav-links{display:none}.hamburger{display:flex}.podcast-icons{display:none}.nav-podcast-strip{display:flex}}
-
-    /* ── POST HERO ── */
-    .post-page-hero{background:var(--navy);padding:7rem 2rem 5rem;position:relative;overflow:hidden}
-    .post-page-hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 60% at 20% 50%,rgba(27,154,170,0.14) 0%,transparent 60%),radial-gradient(ellipse 40% 50% at 80% 30%,rgba(200,151,58,0.08) 0%,transparent 55%)}
-    .post-page-hero-inner{max-width:780px;margin:0 auto;position:relative}
-    .post-back-btn{display:inline-flex;align-items:center;gap:0.5rem;color:rgba(255,255,255,0.5);font-size:0.8rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;text-decoration:none;margin-bottom:2rem;transition:color 0.2s}
-    .post-back-btn:hover{color:var(--teal-light)}
-    .post-meta-row{display:flex;align-items:center;gap:1rem;margin-bottom:1.5rem;flex-wrap:wrap}
-    .post-category{display:inline-block;font-size:0.65rem;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;color:var(--teal);background:rgba(27,154,170,0.1);padding:0.25rem 0.65rem;border-radius:2px}
-    .post-meta-date{font-size:0.75rem;color:rgba(255,255,255,0.4);letter-spacing:0.08em}
-    .post-page-hero h1{font-size:clamp(1.9rem,4.5vw,3.2rem);color:var(--white);font-weight:800;line-height:1.15;margin-bottom:1rem}
-    .post-subtitle{font-size:1.1rem;color:rgba(255,255,255,0.6);font-style:italic;font-family:var(--font-editorial);line-height:1.7}
-
-    /* ── ARTICLE ── */
-    .article-body{background:var(--white);padding:4rem 2rem 5rem}
-    .article-inner{max-width:720px;margin:0 auto}
-    .post-featured-image{margin:0 0 2.25rem}
-    .post-featured-image img{display:block;width:100%;height:auto;border-radius:8px}
-    .article-inner p{font-size:1.05rem;color:var(--text-mid);line-height:1.95;margin-bottom:1.65rem}
-    .article-inner h2{font-size:1.55rem;color:var(--navy);margin:2.75rem 0 1.1rem;font-weight:700}
-    .article-inner strong{color:var(--navy);font-weight:700}
-    .article-inner em{font-style:italic}
-    .article-inner ul,.article-inner ol{margin:1rem 0 1.5rem 1.5rem}
-    .article-inner li{font-size:1rem;color:var(--text-mid);line-height:1.8;margin-bottom:0.4rem}
-    .article-inner hr{border:none;border-top:1px solid var(--border);margin:3rem 0}
-
-    /* Blockquotes become scripture blocks */
-    .article-inner blockquote{border-left:3px solid var(--gold);background:rgba(200,151,58,0.06);border-radius:0 8px 8px 0;padding:1.5rem 2rem;margin:2.25rem 0}
-    .article-inner blockquote p{font-family:var(--font-editorial);font-style:italic;font-size:1.05rem;color:var(--navy);line-height:1.7;margin-bottom:0.5rem}
-    .article-inner blockquote p:last-child{font-size:0.8rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--gold);font-style:normal;font-family:var(--font-primary);margin-bottom:0}
-
-    /* Tags */
-    .post-tags{display:flex;flex-wrap:wrap;gap:0.4rem;margin-bottom:2rem}
-    .tag-chip{font-size:0.65rem;background:rgba(27,154,170,0.08);color:var(--teal);border:1px solid rgba(27,154,170,0.2);padding:0.2rem 0.55rem;border-radius:2px}
-
-    /* Share row */
-    .article-share{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;padding-top:2rem;border-top:1px solid var(--border)}
-    .article-share p{font-size:0.85rem;color:var(--text-light);font-style:italic;margin:0}
-    .btn{display:inline-block;padding:0.65rem 1.4rem;border-radius:4px;font-family:var(--font-primary);font-size:0.8rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;cursor:pointer;border:none;text-decoration:none;transition:all 0.25s}
-    .btn-primary{background:var(--teal);color:var(--white)}
-    .btn-primary:hover{background:var(--teal-dark);transform:translateY(-2px)}
-    .share-btn{background:transparent;border:1.5px solid var(--border);color:var(--text-mid);font-family:var(--font-primary);font-size:0.75rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;padding:0.5rem 1rem;border-radius:4px;cursor:pointer;transition:all 0.2s}
-    .share-btn:hover{background:var(--teal);border-color:var(--teal);color:var(--white)}
-
-    /* Related posts */
-    .related-section{background:var(--cream);padding:4rem 2rem}
-    .related-inner{max-width:1100px;margin:0 auto}
-    .related-inner h3{font-family:var(--font-primary);font-size:1.5rem;color:var(--navy);margin-bottom:2rem;text-align:center}
-    .related-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.5rem}
-    .related-card{background:var(--white);border-radius:8px;padding:1.5rem;border:1px solid var(--border);text-decoration:none;display:block;transition:all 0.2s}
-    .related-card:hover{border-color:var(--teal);transform:translateY(-3px);box-shadow:var(--shadow-sm)}
-    .related-card .post-category{margin-bottom:0.6rem;display:block}
-    .related-card h4{font-family:var(--font-primary);font-size:1.05rem;color:var(--navy);line-height:1.3;margin-bottom:0.4rem}
-    .related-card .scripture{font-size:0.8rem;color:var(--gold);font-style:italic}
-
-    footer{background:#070f11;padding:3.5rem 2rem 2rem;color:rgba(255,255,255,0.5);font-size:0.875rem}
-    .footer-inner{max-width:1100px;margin:0 auto}
-    .footer-top{display:grid;grid-template-columns:1.5fr repeat(3,1fr);gap:2.5rem;margin-bottom:3rem;padding-bottom:3rem;border-bottom:1px solid rgba(255,255,255,0.07)}
-    @media(max-width:900px){.footer-top{grid-template-columns:1fr 1fr}}
-    @media(max-width:600px){.footer-top{grid-template-columns:1fr}}
-    .footer-brand h3{font-family:var(--font-primary);color:var(--white);font-size:1.2rem;margin-bottom:0.75rem}
-    .footer-brand h3 span{color:var(--gold)}
-    .footer-brand p{font-style:italic;color:rgba(255,255,255,0.4);font-size:0.85rem;line-height:1.8;margin-bottom:1.25rem}
-    .footer-teal-line{width:40px;height:2px;background:var(--teal)}
-    .footer-col h4{font-size:0.7rem;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;color:rgba(255,255,255,0.6);margin-bottom:1.25rem}
-    .footer-col ul{list-style:none}
-    .footer-col ul li{margin-bottom:0.6rem}
-    .footer-col ul li a{color:rgba(255,255,255,0.4);text-decoration:none;font-size:0.875rem;transition:color 0.2s}
-    .footer-col ul li a:hover{color:var(--teal-light)}
-    .footer-bottom{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;font-size:0.8rem}
-    .footer-social{display:flex;align-items:center;justify-content:center;gap:0.75rem;padding:1.5rem 0;border-top:1px solid rgba(255,255,255,0.08);margin-top:1.5rem}
-    .footer-social-btn{display:flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,0.08);transition:background 0.2s,transform 0.2s;text-decoration:none}
-    .footer-social-btn:hover{background:rgba(27,154,170,0.3);transform:translateY(-2px)}
-    .footer-social-btn svg{width:16px;height:16px;fill:rgba(255,255,255,0.8)}
-    .footer-social-btn:hover svg{fill:#fff}
-
-    @keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
-    .article-inner{animation:fadeUp 0.8s ease forwards}
-
-    /* ── MavelogxDigital Credit ── */
-    @keyframes mavelog-sweep{0%{background-position:0% 50%}100%{background-position:200% 50%}}
-    .mavelog-credit{text-decoration:none;opacity:.8;transition:opacity .25s ease;font-size:.8rem;color:rgba(255,255,255,.5)}
-    .mavelog-credit:hover{opacity:1}
-    .mavelog-brand{font-weight:700;background:linear-gradient(90deg,#E85C6E,#F5A825,#7070BB,#3BBFA0,#4A9DC4,#F47820,#E85C6E);background-size:200% auto;-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;animation:mavelog-sweep 4s linear infinite}
-  </style>
-<link rel="stylesheet" href="/assets/css/typography.css">
-<link rel="stylesheet" href="/assets/css/design-system.css">
+{% include "ed-head.njk" %}
+<meta property="article:published_time" content="{{ date.toISOString() }}">
+<meta property="article:section" content="{{ category }}">
+<script type="application/ld+json">
+{{ { "@context": "https://schema.org", "@type": "BlogPosting", "headline": title, "description": excerpt, "datePublished": date.toISOString(), "image": ogImage, "mainEntityOfPage": "https://mavelscorner.blog" + page.url, "author": { "@type": "Person", "name": "Emmanuel Avleshie" }, "publisher": { "@type": "Organization", "name": "Mavel's Corner", "logo": { "@type": "ImageObject", "url": "https://mavelscorner.blog/android-chrome-512x512.png" } } } | jsonSafe | safe }}
+</script>
 </head>
-<body>
-
-{% set navActive = "blog" %}
+<body class="ed">
 {% include "site-header.njk" %}
+<main id="mc-content" class="ed-main">
 
-<!-- POST HERO -->
-<section class="post-page-hero">
-  <div class="post-page-hero-inner">
-    <a href="/blog/" class="post-back-btn">Back to Blog</a>
-    <div class="post-meta-row">
-      <span class="post-category">{{ category }}</span>
-      <span class="post-meta-date">{{ date | readableDate }}</span>
+<header class="ed-article-head">
+  <div class="ed-article-col">
+    <nav class="mc-breadcrumbs ed-crumbs" aria-label="Breadcrumb">
+      <ol><li><a href="/">Home</a></li><li><a href="/blog/">Blog</a></li><li aria-current="page">{{ category }}</li></ol>
+    </nav>
+    <p class="ed-article-top"><span class="mc-category">{{ category }}</span></p>
+    <h1 class="ed-article-title">{{ title }}</h1>
+    {% if subtitle %}<p class="ed-article-sub">{{ subtitle }}</p>{% endif %}
+    <div class="ed-article-info">
+      {{ meta(me, false) }}
+      <button type="button" class="mc-btn mc-btn-secondary" data-open-player aria-label="Listen instead: open the read aloud player">
+        <svg class="mc-icon mc-icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2M4 14h3v5H5a1 1 0 0 1-1-1v-4zm16 0h-3v5h2a1 1 0 0 0 1-1v-4z"/></svg>Listen instead
+      </button>
     </div>
-    <h1>{{ title }}</h1>
-    {% if subtitle %}<p class="post-subtitle">{{ subtitle }}</p>{% endif %}
   </div>
-</section>
+  {% if hasPhoto %}
+  <figure class="ed-article-photo">
+    <div class="ed-photo-frame"><img src="{{ featured_image }}" srcset="{{ featured_image | imgw(640) }} 640w, {{ featured_image | imgw(1000) }} 1000w, {{ featured_image | imgw(1400) }} 1400w" sizes="(min-width: 1024px) 1000px, 100vw" alt="" width="1254" height="1254" fetchpriority="high" decoding="async"></div>
+  </figure>
+  {% endif %}
+</header>
 
-<!-- ARTICLE BODY -->
-<article class="article-body">
-  <div class="article-inner">
+<article class="ed-article-col" aria-label="{{ title }}">
+  {# Phase 3: the integrated audio player mounts here. Until then the floating read aloud player is used. #}
+  <div class="ed-audio-slot" id="audio-slot" data-phase="3"></div>
 
-    {% if featured_image %}
-    <figure class="post-featured-image">
-      <img src="{{ featured_image }}" alt="{{ title }}" loading="eager">
-    </figure>
-    {% endif %}
+  {% if scripture and scripture_text %}
+  <figure class="ed-article-verse" style="margin-inline:0">
+    <p>{{ scripture_text }}</p>
+    <cite>{{ scripture }}</cite>
+  </figure>
+  {% endif %}
 
-    {% if tags %}
-    <div class="post-tags">
-      {% for tag in tags %}
-        {% if tag != "post" %}
-          <span class="tag-chip">#{{ tag }}</span>
-        {% endif %}
-      {% endfor %}
-    </div>
-    {% endif %}
-
-    {{ content | safe }}
-
-    <hr>
-
-    <div class="article-share">
-      <p>Share this post with someone who needs to hear it today.</p>
-      <div style="display:flex;gap:0.5rem;flex-wrap:wrap">
-        <button class="share-btn" onclick="shareTwitter()">Share on X</button>
-        <button class="share-btn" onclick="shareFacebook()">Share on Facebook</button>
-        <button class="share-btn" onclick="copyLink()">Copy Link</button>
-        <a href="/#prayer" class="btn btn-primary">Submit a Prayer Request</a>
-      </div>
-    </div>
-
+  <div class="ed-prose">
+{{ content | safe }}
   </div>
+
+  <aside class="ed-share" aria-labelledby="share-title">
+    <h2 id="share-title">Share this message</h2>
+    <p>Send it to someone who needs to hear it today.</p>
+    <div class="ed-share-row">
+      <button type="button" class="mc-btn mc-btn-secondary" data-share="whatsapp">Share on WhatsApp</button>
+      <button type="button" class="mc-btn mc-btn-secondary" data-share="x">Share on X</button>
+      <button type="button" class="mc-btn mc-btn-secondary" data-share="facebook">Share on Facebook</button>
+      <button type="button" class="mc-btn mc-btn-secondary" data-share="copy">Copy link</button>
+    </div>
+    <p style="margin-top:var(--mc-space-4)">Carrying something heavy? <a class="mc-link" href="/prayer-request/">Request prayer</a></p>
+  </aside>
 </article>
 
+{% if relatedPosts.length %}
+<section class="ed-related ed-cream" aria-labelledby="related-title">
+  <div class="ed-wrap">
+    <div class="ed-head">
+      <p class="mc-eyebrow">Keep reading</p>
+      <h2 class="mc-section-heading" id="related-title">More words for the journey</h2>
+    </div>
+    <div class="ed-related-grid">
+      {%- for p in relatedPosts %}{{ card(p, "(min-width: 1100px) 33vw, (min-width: 768px) 50vw, 100vw") }}{% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+</main>
 {% include "site-footer.njk" %}
-
+{% include "audio-player.njk" %}
 <script>
-  window.addEventListener('scroll',()=>{
-    document.getElementById('mainNav').classList.toggle('scrolled',window.scrollY>20)
-  });
-  function shareTwitter(){
-    window.open('https://twitter.com/intent/tweet?url='+encodeURIComponent(location.href)+'&text='+encodeURIComponent('{{ title }} | Mavel\'s Corner'),'_blank');
-  }
-  function shareFacebook(){
-    window.open('https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(location.href),'_blank');
-  }
-  function copyLink(){
-    navigator.clipboard.writeText(location.href).then(()=>{
-      event.target.textContent='Copied!';
-      setTimeout(()=>event.target.textContent='Copy Link',2000);
+(function () {
+  var url = location.href, text = {{ (title + " | Mavel's Corner") | dump | safe }};
+  document.querySelectorAll('[data-share]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var k = b.dataset.share;
+      if (k === 'copy') {
+        navigator.clipboard.writeText(url).then(function () { var o = b.textContent; b.textContent = 'Link copied'; setTimeout(function () { b.textContent = o; }, 2000); });
+      } else if (k === 'whatsapp') { window.open('https://wa.me/?text=' + encodeURIComponent(text + ' ' + url), '_blank', 'noopener'); }
+      else if (k === 'x') { window.open('https://twitter.com/intent/tweet?url=' + encodeURIComponent(url) + '&text=' + encodeURIComponent(text), '_blank', 'noopener'); }
+      else { window.open('https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(url), '_blank', 'noopener'); }
     });
-  }
+  });
+  /* "Listen instead" opens the existing read aloud player. It never starts audio by itself. */
+  function openPlayer() { var t = document.getElementById('mc-audio-trigger'); if (t) t.click(); }
+  document.querySelectorAll('[data-open-player]').forEach(function (b) { b.addEventListener('click', openPlayer); });
+  if (location.hash === '#listen') window.addEventListener('load', function () { setTimeout(openPlayer, 300); });
+}());
 </script>
-
-  {% include "audio-player.njk" %}
 <script src="/assets/js/site-nav.js" defer></script>
 </body>
 </html>

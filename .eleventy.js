@@ -1,3 +1,6 @@
+const fs = require("fs");
+const path = require("path");
+
 module.exports = function(eleventyConfig) {
 
   eleventyConfig.addPassthroughCopy("src/admin");
@@ -20,6 +23,65 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.addFilter("truncate", (str, len) =>
     str && str.length > len ? str.slice(0, len) + "…" : str
   );
+
+
+  /* ── Phase 2 editorial helpers ─────────────────────────── */
+  // Reading time from the real article text (about 210 words a minute).
+  eleventyConfig.addFilter("readingTime", (item) => {
+    const raw = (item && item.template && item.template.frontMatter && item.template.frontMatter.content) || "";
+    const words = raw.replace(/[#>*_`\[\]()]/g, " ").split(/\s+/).filter(Boolean).length;
+    return Math.max(1, Math.round(words / 210));
+  });
+
+  // True only when the featured image path points at a file that exists in the project.
+  eleventyConfig.addFilter("imageOk", (p) => !!p && typeof p === "string" && fs.existsSync(path.join("src", p)));
+
+  // Newest first copy of any collection.
+  eleventyConfig.addFilter("newestFirst", (arr) => [...arr].sort((a, b) => b.date - a.date));
+
+  // Find one post by its short slug or by the full file name slug the CMS stores.
+  const matches = (post, value) => !!value && (post.fileSlug === value || post.inputPath.endsWith("/" + value + ".md"));
+  eleventyConfig.addFilter("findPost", (arr, value) => arr.find((p) => matches(p, value)));
+  eleventyConfig.addFilter("pickPosts", (arr, values) =>
+    (values || []).map((v) => arr.find((p) => matches(p, v))).filter(Boolean)
+  );
+  eleventyConfig.addFilter("without", (arr, exclude) => {
+    const skip = new Set((exclude || []).filter(Boolean).map((p) => p.inputPath));
+    return arr.filter((p) => !skip.has(p.inputPath));
+  });
+
+  // Related reading: posts that share a curated journey, topped up from the same category.
+  eleventyConfig.addFilter("related", (post, arr, journeys, count) => {
+    const mine = new Set();
+    (journeys || []).forEach((j) => { if ((j.posts || []).some((v) => matches(post, v))) (j.posts || []).forEach((v) => mine.add(v)); });
+    const out = [];
+    arr.forEach((p) => { if (p.inputPath !== post.inputPath && [...mine].some((v) => matches(p, v))) out.push(p); });
+    if (out.length < count) {
+      arr.forEach((p) => {
+        if (out.length < count && p.inputPath !== post.inputPath && !out.includes(p) && p.data.category === post.data.category) out.push(p);
+      });
+    }
+    return out.sort((a, b) => b.date - a.date).slice(0, count);
+  });
+
+  // Journeys that have at least one real article.
+  eleventyConfig.addFilter("liveJourneys", (journeys, arr) =>
+    (journeys || [])
+      .map((j) => ({ ...j, items: (j.posts || []).map((v) => arr.find((p) => matches(p, v))).filter(Boolean) }))
+      .filter((j) => j.items.length > 0)
+  );
+
+  // Netlify Image CDN address for smaller copies of uploaded photographs.
+  eleventyConfig.addFilter("imgw", (p, w) => "/.netlify/images?url=" + encodeURIComponent(p) + "&w=" + w + "&fm=webp&q=80");
+
+  // Scripture list for the weekly rotation on the homepage.
+  eleventyConfig.addFilter("verseData", (arr) => arr.filter((p) => p.data.scripture_text && p.data.scripture_text.length <= 230).map((p) => ({ t: p.data.scripture_text, r: p.data.scripture, u: p.url })));
+  eleventyConfig.addFilter("jsonSafe", (v) => JSON.stringify(v).replace(/</g, "\\u003c"));
+  eleventyConfig.addFilter("head", (arr, n) => arr.slice(0, n));
+  eleventyConfig.addFilter("concat", (a, b) => a.concat(b));
+
+  // The scripture for this week, rotated through the real articles (newest first).
+  eleventyConfig.addFilter("weekIndex", (len) => Math.floor(Date.now() / 604800000) % Math.max(len, 1));
 
   eleventyConfig.addCollection("event", function(collectionApi) {
     return collectionApi.getFilteredByGlob("src/_events/*.md");

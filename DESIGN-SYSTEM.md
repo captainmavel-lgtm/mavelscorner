@@ -102,3 +102,45 @@ Eleventy build and URLs, `/blog/` and post paths, `/about/`, `/prayer-request/`,
 - Tile logo sizes are set per platform in `design-system.css` with `--lw` (width) and `--lh` (height).
 - The Listen button in the header uses the microphone image `src/images/brand/mic.png` in place of the headphones icon.
 - The five social icons sit in one row (no wrapping) in the footer and the menu.
+
+## Phase 2: homepage, blog and articles
+
+Same tokens, same header and footer. One new stylesheet, `src/assets/css/editorial.css` (classes start with `ed-`), loaded after `design-system.css`. No new colours or fonts. The old inline page styles on the homepage, blog and article pages were removed.
+
+### Files
+
+| What | File |
+| --- | --- |
+| Shared `<head>` (SEO, fonts, styles) | `src/_includes/ed-head.njk` |
+| Card, row, image and meta building blocks | `src/_includes/ed-macros.njk` |
+| Homepage | `src/index.njk` (replaces the old single page app `index.html`) |
+| Blog listing | `src/blog.njk` |
+| Article | `src/_includes/post.njk` |
+| Contact (was a hidden section of the old homepage) | `src/contact.njk` |
+| Featured message and "Messages worth returning to" | `src/_data/home.json`, editable in the CMS under Homepage selections |
+| Journeys for "What are you walking through?" | `src/_data/journeys.json` |
+| Helper filters (reading time, related, image checks) | `.eleventy.js` |
+
+### Homepage order
+
+Featured message (CMS pick, else latest article), Scripture of the moment, Words for the journey, podcast preview (navy), What are you walking through, Messages worth returning to, About invitation, Prayer invitation (navy). No newsletter.
+
+### Rules
+
+- **Featured message:** `home.json` `featured`. Empty means the latest published article.
+- **No photograph:** a typographic panel made from the article's own Scripture on navy. An image path that points to a missing file is treated as no photograph. No stock images.
+- **Scripture of the moment:** rotates weekly through the Scripture of the published articles (verses up to 230 characters), chosen in the browser and rendered at build as the fallback. Links to its article.
+- **Journeys:** `journeys.json` lists real article slugs per journey. A journey with no articles is hidden. Relationships were curated by reading titles and excerpts, not generated.
+- **Related articles:** share a journey first, then the same category.
+- **Reading time:** counted from the article text at about 210 words a minute.
+- **Audio:** every article can be read aloud by the existing player, so every article shows the audio indicator and a "Listen instead" button. `#listen` on an article address opens the player (it never autoplays). The integrated player mounts in `#audio-slot` on the article page in Phase 3.
+- **Blog:** all articles are in the page without JavaScript. With JavaScript: category chips, a text search across title, Scripture, subtitle and excerpt, and "Show more articles" in steps of 12. Desktop three columns, tablet two, mobile one prominent card then compact rows.
+- **Article:** category, title, subtitle, reading and listening, photograph, audio slot, Scripture highlight, full body, sharing (WhatsApp, X, Facebook, copy), related articles. Body in Plus Jakarta Sans with a drop capital, Cormorant Garamond for Scripture and blockquotes. No closing prayer block exists in the content, so none is shown.
+- **Photographs** are served through the Netlify image service at 480 to 1400 pixel widths. The originals are not changed.
+- Old homepage paths `/still-waiting-so-was-abraham` and `/he-is-a-mountain-moving-god` now redirect to their real article addresses.
+
+### For later phases
+
+- Phase 3: Podcast page, integrated player in `#audio-slot`, About and Prayer pages rebuilt on `ed-head.njk` and `editorial.css`.
+- Phase 4: CMS article preview must follow the article layout. Only 1 of 42 articles has a working featured image; more photographs will lift the homepage and blog considerably.
+- A newsletter form can be added to the article end and homepage once a service is chosen. `.mc-form` is ready.
