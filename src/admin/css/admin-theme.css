@@ -1,0 +1,455 @@
+/* ==========================================================================
+   Mavel's Corner CMS theme: "The Writer's Sanctuary"
+   Light editorial theme for Decap CMS 3 (admin only, never loaded by the
+   public site). Fonts are loaded in index.html.
+
+   FRAGILE SELECTORS
+   Decap builds class names with Emotion, for example
+   "css-1x2y3z-ListCardTitle-abc123". The hash changes between releases but
+   the component label ("ListCardTitle") has been stable, so selectors below
+   use [class*="Label"] matches that were checked against Decap 3.20.
+   If a Decap update renames a label, only that piece of polish is lost and
+   the CMS keeps working. Labels relied on:
+     StyledAuthenticationPage, LoginButton, AppHeader*, SidebarContainer,
+     SidebarNavLink, CollectionTop*, ListCard*, CardsGrid, ToolbarContainer,
+     ToolbarSection*, ControlContainer, FieldLabel, ControlHint, Editor,
+     PreviewPaneContainer, FileWidgetButton, StyledToolbarButton,
+     MediaLibrary*, Toastify
+   ========================================================================== */
+
+:root {
+  --font-primary: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-editorial: "Cormorant Garamond", Georgia, serif;
+
+  --mc-navy: #0D1B2A;
+  --mc-navy-soft: #172B3E;
+  --mc-teal: #2A9D8F;
+  --mc-teal-dark: #126F66;
+  --mc-teal-hover: #0D5D55;
+  --mc-teal-light: #E5F5F1;
+  --mc-gold: #C9A84C;
+  --mc-gold-light: #FAF1D5;
+  --mc-gold-dark: #795900;
+  --mc-cream: #F5F0E8;
+  --mc-ivory: #FCFAF6;
+  --mc-white: #FFFFFF;
+  --mc-border: #E0D8C8;
+  --mc-text: #0D1B2A;
+  --mc-text-secondary: #536473;
+  --mc-error: #B42318;
+  --mc-error-light: #FEF3F2;
+  --mc-radius-small: 8px;
+  --mc-radius-medium: 12px;
+  --mc-radius-large: 16px;
+  --mc-radius-pill: 999px;
+  --mc-shadow-small: 0 2px 6px rgba(13,27,42,0.04);
+  --mc-shadow-card: 0 6px 20px rgba(13,27,42,0.06);
+  --mc-shadow-elevated: 0 12px 36px rgba(13,27,42,0.10);
+  --mc-ease: 180ms ease;
+}
+
+/* ---------- Base ---------- */
+html, body {
+  background: var(--mc-cream);
+  color: var(--mc-text);
+}
+#nc-root,
+#nc-root input,
+#nc-root textarea,
+#nc-root select,
+#nc-root button,
+#nc-root [class*="control"],
+body .ReactModal__Content,
+body [class*="MediaLibrary"] {
+  font-family: var(--font-primary);
+}
+#nc-root { -webkit-font-smoothing: antialiased; }
+#nc-root h1,
+#nc-root h2,
+#nc-root h3 { color: var(--mc-navy); letter-spacing: -0.01em; }
+#nc-root a { transition: color var(--mc-ease); }
+
+/* Visible keyboard focus everywhere */
+#nc-root :focus-visible, .ReactModal__Content :focus-visible {
+  outline: 3px solid var(--mc-teal);
+  outline-offset: 2px;
+}
+
+/* ---------- Sign in ---------- */
+#nc-root [class*="StyledAuthenticationPage"] {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  min-height: 100vh;
+  padding: 32px 20px calc(32px + env(safe-area-inset-bottom));
+  background:
+    radial-gradient(ellipse 70% 50% at 50% 0%, rgba(42,157,143,0.28), transparent 70%),
+    radial-gradient(ellipse 50% 40% at 85% 100%, rgba(201,168,76,0.10), transparent 70%),
+    var(--mc-navy);
+  overflow: hidden;
+}
+/* The official logo, inverted and blended so only its lines glow faintly */
+#nc-root [class*="StyledAuthenticationPage"]::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: url("/admin/assets/mavels-corner-logo.png") center 22% / min(1000px, 190vw) auto no-repeat;
+  filter: invert(1) grayscale(1);
+  mix-blend-mode: screen;
+  opacity: 0.05;
+  pointer-events: none;
+}
+/* The unaltered full colour logo on a clean panel */
+#nc-root [class*="StyledAuthenticationPage"] [class*="CustomIconWrapper"] { order: 1; display: block; line-height: 0; }
+#nc-root [class*="StyledAuthenticationPage"] [class*="CustomIconWrapper"] img {
+  display: block;
+  width: min(340px, 80vw);
+  height: auto;
+  max-height: none;
+  padding: 14px;
+  box-sizing: content-box;
+  background: var(--mc-white);
+  border-radius: 28px;
+  box-shadow: var(--mc-shadow-elevated), 0 0 0 1px rgba(201,168,76,0.4);
+}
+#nc-root [class*="StyledAuthenticationPage"]::after {
+  order: 2;
+  content: "Content manager\A A quiet space to write and share.";
+  white-space: pre-line;
+  text-align: center;
+  color: rgba(245,240,232,0.78);
+  font-size: 15px;
+  line-height: 1.6;
+}
+#nc-root [class*="StyledAuthenticationPage"] > button,
+#nc-root [class*="LoginButton"] { order: 3; }
+#nc-root [class*="LoginButton"] {
+  min-height: 52px;
+  padding: 0 28px;
+  border: 0;
+  border-radius: var(--mc-radius-medium);
+  background: var(--mc-teal-dark);
+  color: #fff;
+  font-weight: 700;
+  font-size: 16px;
+  box-shadow: var(--mc-shadow-card);
+  transition: background var(--mc-ease), transform var(--mc-ease);
+}
+#nc-root [class*="LoginButton"]:hover { background: var(--mc-teal-hover); }
+#nc-root [class*="LoginButton"]:active { transform: translateY(1px); }
+
+/* ---------- Top navigation ---------- */
+#nc-root [class*="AppHeader-css"], header[class*="AppHeader"] {
+  background: var(--mc-navy);
+  border-bottom: 2px solid var(--mc-gold);
+  box-shadow: none;
+}
+#nc-root [class*="AppHeaderNavLink"],
+#nc-root [class*="AppHeaderButton"],
+#nc-root [class*="AppHeader"] [class*="StyledDropdownButton"] {
+  color: rgba(255,255,255,0.88);
+  font-weight: 600;
+  border-radius: var(--mc-radius-small);
+  transition: background var(--mc-ease), color var(--mc-ease);
+}
+#nc-root [class*="AppHeaderNavLink"]:hover,
+#nc-root [class*="AppHeaderButton"]:hover { background: rgba(255,255,255,0.08); color: #fff; }
+#nc-root [class*="AppHeaderNavLink"][aria-current="page"] {
+  background: rgba(42,157,143,0.22);
+  color: #fff;
+}
+#nc-root [class*="AppHeaderNavLink"] svg,
+#nc-root [class*="AppHeaderButton"] svg { color: var(--mc-gold); }
+#nc-root [class*="AppHeaderQuickNewButton"] {
+  background: var(--mc-gold);
+  color: var(--mc-navy);
+  font-weight: 700;
+  border-radius: var(--mc-radius-pill);
+}
+#nc-root [class*="AppHeaderQuickNewButton"]:hover { background: #d8b95c; }
+
+/* ---------- Page and sidebar ---------- */
+#nc-root [class*="AppMainContainer"] { background: var(--mc-cream); min-height: 100vh; }
+#nc-root [class*="SidebarContainer"] {
+  background: var(--mc-white);
+  border: 1px solid var(--mc-border);
+  border-radius: var(--mc-radius-large);
+  box-shadow: var(--mc-shadow-small);
+}
+#nc-root [class*="SidebarHeading"] { color: var(--mc-text-secondary); font-size: 12px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; }
+#nc-root [class*="SidebarNavLink"] {
+  min-height: 44px;
+  border-left: 3px solid transparent;
+  border-radius: 0 var(--mc-radius-small) var(--mc-radius-small) 0;
+  color: var(--mc-text);
+  font-weight: 600;
+  transition: background var(--mc-ease), color var(--mc-ease);
+}
+#nc-root [class*="SidebarNavLink"]:hover { background: var(--mc-ivory); }
+#nc-root [class*="SidebarNavLink"][aria-current="page"] {
+  background: var(--mc-teal-light);
+  border-left-color: var(--mc-teal-dark);
+  color: var(--mc-teal-dark);
+}
+#nc-root [class*="SearchInput"],
+#nc-root [class*="SidebarContainer"] input {
+  min-height: 44px;
+  font-size: 16px;
+  background: var(--mc-ivory);
+  border: 1px solid var(--mc-border);
+  border-radius: var(--mc-radius-medium);
+}
+
+/* ---------- Collection header and controls ---------- */
+#nc-root [class*="CollectionTopContainer"] {
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  padding: 0;
+}
+#nc-root [class*="CollectionTopHeading"] { font-size: clamp(26px, 5vw, 36px); font-weight: 800; color: var(--mc-navy); }
+#nc-root [class*="CollectionTopNewButton"] {
+  min-height: 48px;
+  padding: 0 22px;
+  background: var(--mc-gold);
+  color: var(--mc-navy);
+  font-weight: 700;
+  border-radius: var(--mc-radius-pill);
+  box-shadow: var(--mc-shadow-small);
+  transition: background var(--mc-ease), box-shadow var(--mc-ease);
+}
+#nc-root [class*="CollectionTopNewButton"]:hover { background: #d8b95c; box-shadow: var(--mc-shadow-card); }
+#nc-root [class*="ViewControlsButton"],
+#nc-root [class*="ControlButton"] { color: var(--mc-text-secondary); font-weight: 600; }
+
+/* ---------- Post cards ---------- */
+#nc-root [class*="ListCard-card"], [class*="GridCard"], [class*="CardsGrid"] [class*="card"] {
+  background: var(--mc-white);
+  border: 1px solid var(--mc-border);
+  border-radius: 15px;
+  box-shadow: var(--mc-shadow-small);
+  transition: box-shadow var(--mc-ease), border-color var(--mc-ease), transform var(--mc-ease);
+}
+#nc-root [class*="ListCard-card"]:hover { box-shadow: var(--mc-shadow-card); border-color: #cfc4ad; }
+#nc-root [class*="ListCardLink"] { padding: 18px 20px; }
+#nc-root [class*="ListCardTitle"] {
+  color: var(--mc-navy);
+  font-size: clamp(17px, 2.4vw, 22px);
+  font-weight: 700;
+  line-height: 1.35;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+/* ---------- Editor toolbar (top bar of an open entry) ---------- */
+#nc-root [class*="ToolbarContainer"] {
+  background: var(--mc-white);
+  border-bottom: 1px solid var(--mc-border);
+  box-shadow: var(--mc-shadow-small);
+}
+#nc-root [class*="ToolbarSectionBackLink"] { transition: background var(--mc-ease); }
+#nc-root [class*="BackCollection"] { color: var(--mc-text-secondary); font-size: 13px; font-weight: 600; }
+#nc-root [class*="BackArrow"] { color: var(--mc-teal-dark); }
+#nc-root [class*="BackStatus"] { font-size: 12px; font-weight: 700; letter-spacing: 0.02em; }
+#nc-root [class*="BackStatusUnchanged"] { color: var(--mc-teal-dark); }
+
+/* Native Save, status and Publish actions */
+#nc-root [class*="ToolbarButton-button"], [class*="StyledDropdownButton"][class*="DropdownButton"] {
+  min-height: 44px;
+  border-radius: var(--mc-radius-medium);
+  font-weight: 700;
+  transition: background var(--mc-ease), border-color var(--mc-ease), box-shadow var(--mc-ease);
+}
+#nc-root [class*="PublishedToolbarButton"],
+#nc-root [class*="PublishedButton"] {
+  background: var(--mc-teal-dark);
+  color: #fff;
+}
+#nc-root [class*="PublishedToolbarButton"]:hover { background: var(--mc-teal-hover); }
+#nc-root [class*="ToolbarButton-button"][class*="DeleteButton"] { background: var(--mc-error-light); color: var(--mc-error); }
+#nc-root [class*="RefreshPreviewButton"] { color: var(--mc-teal-dark); font-weight: 600; }
+
+/* ---------- Editor workspace ---------- */
+#nc-root [class*="EditorContainer"] { background: var(--mc-ivory); }
+#nc-root [class*="ControlPaneContainer"] { background: var(--mc-ivory); padding: 12px 20px 120px; }
+#nc-root [class*="ControlContainer"] { margin-bottom: 22px; }
+#nc-root [class*="ControlTopbar"] { margin-bottom: 6px; }
+#nc-root [class*="FieldLabel"] {
+  background: transparent;
+  color: var(--mc-text);
+  padding: 0;
+  border: 0;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  text-transform: none;
+}
+#nc-root [class*="ControlHint"] { color: var(--mc-text-secondary); font-size: 13px; line-height: 1.5; margin-top: 6px; }
+
+/* Text inputs */
+#nc-root [class*="ControlContainer"] input[type="text"],
+#nc-root [class*="ControlContainer"] input[type="number"],
+#nc-root [class*="ControlContainer"] input[type="url"],
+#nc-root [class*="ControlContainer"] input[type="email"],
+#nc-root [class*="ControlContainer"] input:not([type]),
+#nc-root [class*="ControlContainer"] textarea {
+  min-height: 48px;
+  padding: 10px 14px;
+  background: var(--mc-white);
+  color: var(--mc-text);
+  border: 1px solid var(--mc-border);
+  border-radius: var(--mc-radius-medium);
+  font-size: 16px;
+  box-shadow: var(--mc-shadow-small);
+  transition: border-color var(--mc-ease), box-shadow var(--mc-ease);
+}
+#nc-root [class*="ControlContainer"] input:focus,
+#nc-root [class*="ControlContainer"] textarea:focus {
+  border-color: var(--mc-teal);
+  box-shadow: 0 0 0 3px rgba(42,157,143,0.22);
+  outline: none;
+}
+/* Post title: first field of an entry gets headline treatment */
+#nc-root [class*="ControlContainer"] input[id^="title-field"] {
+  font-size: clamp(22px, 4.5vw, 34px);
+  font-weight: 700;
+  line-height: 1.25;
+  min-height: 60px;
+}
+/* Scripture text: editorial serif */
+#nc-root [class*="ControlContainer"] input[id^="scripture_text-field"] {
+  font-family: var(--font-editorial);
+  font-size: clamp(20px, 3.4vw, 26px);
+  font-style: italic;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+/* Select (react-select) */
+#nc-root [class*="ControlContainer"] [class*="control"] {
+  min-height: 48px;
+  border: 1px solid var(--mc-border);
+  border-radius: var(--mc-radius-medium);
+  background: var(--mc-white);
+  box-shadow: var(--mc-shadow-small);
+}
+
+/* Featured image and file widgets */
+#nc-root [class*="ControlContainer"] [class*="FileWidgetButton"] {
+  min-height: 44px;
+  background: var(--mc-white);
+  color: var(--mc-teal-dark);
+  border: 1px solid var(--mc-teal);
+  border-radius: var(--mc-radius-medium);
+  font-weight: 700;
+}
+/* Image and file widgets: the wrapper that holds the choose and insert buttons */
+#nc-root [class*="ControlContainer"] div:has(> div > [class*="FileWidgetButton"]),
+#nc-root [class*="ControlContainer"] div:has(> [class*="FileWidgetButton"]) {
+  background: var(--mc-teal-light);
+  border: 2px dashed rgba(42,157,143,0.55);
+  border-radius: var(--mc-radius-large);
+  padding: 16px;
+}
+#nc-root [class*="ControlContainer"] img { border-radius: var(--mc-radius-medium); max-width: 100%; height: auto; }
+
+/* ---------- Markdown and rich text editor ---------- */
+#nc-root [class*="ControlContainer"] [data-slate-editor], [class*="ControlContainer"] [contenteditable="true"] {
+  min-height: 320px;
+  padding: 20px 22px;
+  background: var(--mc-white);
+  border: 1px solid var(--mc-border);
+  border-radius: 0 0 var(--mc-radius-medium) var(--mc-radius-medium);
+  font-size: 17px;
+  line-height: 1.75;
+  color: var(--mc-text);
+}
+#nc-root [class*="ToolbarContainer"] ~ * [class*="StyledToolbarButton"],
+#nc-root [class*="StyledToolbarButton"] {
+  min-width: 40px;
+  min-height: 40px;
+  border-radius: var(--mc-radius-small);
+  color: var(--mc-navy);
+  transition: background var(--mc-ease);
+}
+#nc-root [class*="StyledToolbarButton"]:hover { background: var(--mc-teal-light); }
+#nc-root [class*="StyledToolbarButton"][class*="active"],
+#nc-root [class*="StyledToolbarButton"][class*="Active"] { background: var(--mc-teal-light); color: var(--mc-teal-dark); }
+#nc-root [data-slate-editor] blockquote,
+#nc-root [class*="StyledBlockQuote"] {
+  border-left: 4px solid var(--mc-gold);
+  margin-left: 0;
+  padding: 2px 0 2px 18px;
+  font-family: var(--font-editorial);
+  font-size: 1.2em;
+  font-style: italic;
+}
+
+/* ---------- Validation, toggles, toasts ---------- */
+#nc-root [class*="ControlContainer"][class*="Error"] input, [class*="ControlContainer"] [class*="ErrorMessage"] { color: var(--mc-error); }
+#nc-root [class*="ControlContainer"] [class*="ErrorMessage"] { background: var(--mc-error-light); border-radius: var(--mc-radius-small); padding: 8px 12px; }
+#nc-root [class*="ToggleBackground"] { background: var(--mc-border); }
+#nc-root [class*="ToggleContainer"] [class*="ToggleBackground"][class*="active"],
+#nc-root [class*="ToggleContainer"][aria-checked="true"] [class*="ToggleBackground"] { background: var(--mc-teal-dark); }
+body .Toastify__toast { border-radius: var(--mc-radius-medium); font-family: var(--font-primary); font-weight: 600; box-shadow: var(--mc-shadow-elevated); }
+
+/* ---------- Media library and dialogs ---------- */
+body .ReactModal__Overlay { background: rgba(13,27,42,0.55) !important; }
+body .ReactModal__Content,
+body [class*="MediaLibraryModal"] {
+  background: var(--mc-ivory);
+  border-radius: var(--mc-radius-large);
+  box-shadow: var(--mc-shadow-elevated);
+  color: var(--mc-text);
+}
+body [class*="MediaLibraryCard"] {
+  background: var(--mc-white);
+  border: 1px solid var(--mc-border);
+  border-radius: var(--mc-radius-medium);
+  box-shadow: var(--mc-shadow-small);
+  transition: border-color var(--mc-ease), box-shadow var(--mc-ease);
+}
+body [class*="MediaLibraryCard"]:hover { border-color: var(--mc-teal); }
+body [class*="MediaLibraryCardSelected"],
+body [class*="MediaLibraryCard"][class*="selected"] { border-color: var(--mc-teal-dark); box-shadow: 0 0 0 3px rgba(42,157,143,0.3); }
+body [class*="MediaLibraryCardImage"],
+body [class*="MediaLibraryCard"] img { border-radius: var(--mc-radius-small); }
+body [class*="MediaLibrary"] [class*="button"][class*="primary"],
+body [class*="MediaLibrary"] button[class*="Insert"],
+body [class*="MediaLibrary"] label[class*="Upload"] {
+  background: var(--mc-teal-dark);
+  color: #fff;
+  border-radius: var(--mc-radius-medium);
+  font-weight: 700;
+}
+
+/* ---------- Phone ---------- */
+@media (max-width: 767px) {
+  #nc-root [class*="ControlPaneContainer"] { padding: 12px 16px calc(120px + env(safe-area-inset-bottom)); }
+  #nc-root [class*="ToolbarContainer"] { flex-wrap: wrap; height: auto; }
+  #nc-root [class*="ToolbarSectionMain"] { flex-wrap: wrap; gap: 8px; padding: 8px 12px; }
+  #nc-root [class*="ListCardLink"] { padding: 16px; }
+  #nc-root button,
+#nc-root [role="button"] { min-height: 44px; }
+  #nc-root [class*="SidebarContainer"] { border-radius: var(--mc-radius-medium); }
+}
+
+/* ---------- Tablet ---------- */
+@media (min-width: 768px) and (max-width: 1023px) {
+  #nc-root [class*="ControlPaneContainer"] { padding: 20px 32px 100px; }
+}
+
+/* ---------- Desktop ---------- */
+@media (min-width: 1024px) {
+  #nc-root [class*="ControlPaneContainer"] { padding: 28px 40px 100px; }
+  #nc-root [class*="ControlContainer"] { max-width: 760px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
