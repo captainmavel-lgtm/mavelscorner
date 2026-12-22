@@ -29,7 +29,7 @@ permalink: /blog/index.html
   <meta name="theme-color" content="#1B2A4A">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600&family=Lato:ital,wght@0,300;0,400;0,700;1,300;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&display=swap" rel="stylesheet">
   <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
   <style>
     :root {
@@ -43,12 +43,12 @@ permalink: /blog/index.html
     }
     *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
     html{scroll-behavior:smooth;font-size:16px}
-    body{font-family:'Lato',sans-serif;color:var(--text-dark);background:var(--cream);line-height:1.7}
-    h1,h2,h3,h4{font-family:'Playfair Display',serif;line-height:1.25}
+    body{font-family:var(--font-primary);color:var(--text-dark);background:var(--cream);line-height:1.7}
+    h1,h2,h3,h4{font-family:var(--font-primary);line-height:1.25}
 
     /* ── NAV ── */
     nav{position:fixed;top:0;left:0;right:0;z-index:999;background:rgba(13,43,48,0.97);backdrop-filter:blur(12px);border-bottom:1px solid rgba(200,151,58,0.2);padding:0 2rem;display:flex;align-items:center;justify-content:space-between;height:68px}
-    .nav-brand{font-family:'Playfair Display',serif;font-size:1.25rem;font-weight:700;color:var(--white);text-decoration:none;letter-spacing:0.01em}
+    .nav-brand{font-family:var(--font-primary);font-size:1.25rem;font-weight:700;color:var(--white);text-decoration:none;letter-spacing:0.01em}
     .nav-brand span{color:var(--gold)}
     .nav-links{display:flex;align-items:center;gap:0.25rem;list-style:none}
     .nav-links a{display:block;padding:0.45rem 0.85rem;color:rgba(255,255,255,0.75);text-decoration:none;font-size:0.875rem;font-weight:400;letter-spacing:0.04em;text-transform:uppercase;border-radius:4px;transition:color 0.2s,background 0.2s}
@@ -79,14 +79,14 @@ permalink: /blog/index.html
     /* ── HERO ── */
     .blog-hero{background:var(--navy);padding:7rem 2rem 4rem;text-align:center;position:relative;overflow:hidden}
     .blog-hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 50% 100%,rgba(27,154,170,0.12) 0%,transparent 60%)}
-    .section-label{display:inline-block;font-family:'Lato',sans-serif;font-size:1.2rem;font-weight:800;letter-spacing:0.15em;text-transform:uppercase;color:var(--teal-light);margin-bottom:1rem;position:relative}
+    .section-label{display:inline-block;font-family:var(--font-primary);font-size:1.2rem;font-weight:800;letter-spacing:0.15em;text-transform:uppercase;color:var(--teal-light);margin-bottom:1rem;position:relative}
     .blog-hero h1{font-size:clamp(2rem,5vw,3.5rem);color:var(--white);margin:1rem 0;position:relative}
     .blog-hero p{color:rgba(255,255,255,0.6);max-width:540px;margin:0 auto;font-size:1rem;line-height:1.8;position:relative}
 
     /* ── FILTERS ── */
     .blog-filters{padding:1.75rem 2rem;background:var(--white);border-bottom:1px solid var(--border)}
     .blog-filters-inner{max-width:1100px;margin:0 auto;display:flex;gap:0.75rem;flex-wrap:wrap}
-    .filter-btn{padding:0.45rem 1rem;border-radius:40px;border:1.5px solid var(--border);background:transparent;font-family:'Lato',sans-serif;font-size:0.8rem;font-weight:700;letter-spacing:0.06em;color:var(--text-mid);cursor:pointer;transition:all 0.2s}
+    .filter-btn{padding:0.45rem 1rem;border-radius:40px;border:1.5px solid var(--border);background:transparent;font-family:var(--font-primary);font-size:0.8rem;font-weight:700;letter-spacing:0.06em;color:var(--text-mid);cursor:pointer;transition:all 0.2s}
     .filter-btn.active,.filter-btn:hover{background:var(--teal);border-color:var(--teal);color:var(--white)}
 
     /* ── GRID ── */
@@ -101,13 +101,13 @@ permalink: /blog/index.html
     @media(max-width:768px){.featured-card{grid-template-columns:1fr}}
     .featured-accent{background:linear-gradient(135deg,var(--navy) 0%,var(--navy-light) 100%);min-height:300px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
     .featured-accent::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 80% 80% at 30% 50%,rgba(27,154,170,0.25) 0%,transparent 65%)}
-    .featured-accent-symbol{font-family:'Playfair Display',serif;font-size:6rem;color:rgba(200,151,58,0.15);position:absolute;right:2rem;bottom:-1rem;line-height:1;user-select:none}
+    .featured-accent-symbol{font-family:var(--font-editorial);font-size:6rem;color:rgba(200,151,58,0.15);position:absolute;right:2rem;bottom:-1rem;line-height:1;user-select:none}
     .featured-accent-cross{font-size:3.5rem;color:rgba(200,151,58,0.4);position:relative;z-index:1}
     .featured-body{padding:2.5rem}
     .post-category-badge{display:inline-block;font-size:0.65rem;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;color:var(--teal);background:rgba(27,154,170,0.1);padding:0.25rem 0.65rem;border-radius:2px;margin-bottom:0.85rem}
     .featured-body h2{font-size:clamp(1.5rem,3vw,2rem);color:var(--navy);margin-bottom:0.5rem;font-weight:700;line-height:1.25}
-    .featured-body .post-subtitle{font-style:italic;color:var(--text-light);font-family:'Playfair Display',serif;font-size:0.95rem;margin-bottom:1rem}
-    .post-scripture-line{font-size:0.82rem;color:var(--gold);font-style:italic;margin-bottom:1rem;font-family:'Playfair Display',serif}
+    .featured-body .post-subtitle{font-style:italic;color:var(--text-light);font-family:var(--font-primary);font-size:0.95rem;margin-bottom:1rem}
+    .post-scripture-line{font-size:0.82rem;color:var(--gold);font-style:italic;margin-bottom:1rem;font-family:var(--font-primary)}
     .post-excerpt{font-size:0.92rem;color:var(--text-mid);line-height:1.75;margin-bottom:1.5rem}
     .post-meta-row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.75rem}
     .post-date{font-size:0.75rem;color:var(--text-light);letter-spacing:0.05em}
@@ -130,7 +130,7 @@ permalink: /blog/index.html
 
     /* Empty state */
     .empty-state{text-align:center;padding:5rem 2rem;color:var(--text-light)}
-    .empty-state h3{font-family:'Playfair Display',serif;font-size:1.8rem;color:var(--navy);margin:1rem 0 0.5rem}
+    .empty-state h3{font-family:var(--font-primary);font-size:1.8rem;color:var(--navy);margin:1rem 0 0.5rem}
 
     /* ── FOOTER ── */
     footer{background:#070f11;padding:3.5rem 2rem 2rem;color:rgba(255,255,255,0.5);font-size:0.875rem}
@@ -138,11 +138,11 @@ permalink: /blog/index.html
     .footer-top{display:grid;grid-template-columns:1.5fr repeat(3,1fr);gap:2.5rem;margin-bottom:3rem;padding-bottom:3rem;border-bottom:1px solid rgba(255,255,255,0.07)}
     @media(max-width:900px){.footer-top{grid-template-columns:1fr 1fr}}
     @media(max-width:600px){.footer-top{grid-template-columns:1fr}}
-    .footer-brand h3{font-family:'Playfair Display',serif;color:var(--white);font-size:1.2rem;margin-bottom:0.75rem}
+    .footer-brand h3{font-family:var(--font-primary);color:var(--white);font-size:1.2rem;margin-bottom:0.75rem}
     .footer-brand h3 span{color:var(--gold)}
     .footer-brand p{font-style:italic;color:rgba(255,255,255,0.4);font-size:0.85rem;line-height:1.8;margin-bottom:1.25rem}
     .footer-teal-line{width:40px;height:2px;background:var(--teal)}
-    .footer-col h4{font-family:'Lato',sans-serif;font-size:0.7rem;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;color:rgba(255,255,255,0.6);margin-bottom:1.25rem}
+    .footer-col h4{font-family:var(--font-primary);font-size:0.7rem;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;color:rgba(255,255,255,0.6);margin-bottom:1.25rem}
     .footer-col ul{list-style:none}
     .footer-col ul li{margin-bottom:0.6rem}
     .footer-col ul li a{color:rgba(255,255,255,0.4);text-decoration:none;font-size:0.875rem;transition:color 0.2s;cursor:pointer}
@@ -154,6 +154,7 @@ permalink: /blog/index.html
     @media(max-width:1024px){.start-here-grid{grid-template-columns:repeat(2,1fr)!important}}
     @media(max-width:600px){.start-here-grid{grid-template-columns:1fr!important}}
   </style>
+<link rel="stylesheet" href="/assets/css/typography.css">
 </head>
 <body>
 
@@ -212,58 +213,58 @@ permalink: /blog/index.html
 <section style="background:var(--navy);padding:4rem 2rem;">
   <div style="max-width:1100px;margin:0 auto;">
     <div style="margin-bottom:2.5rem;">
-      <p style="font-family:'Lato',sans-serif;font-size:0.75rem;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold);margin-bottom:0.5rem;">Start Here</p>
-      <h2 style="font-family:'Playfair Display',serif;font-size:clamp(1.5rem,3vw,2.25rem);color:#FBF8F3;font-weight:400;max-width:600px;">Seven messages we believe everyone should read.</h2>
+      <p style="font-family:var(--font-primary);font-size:0.75rem;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold);margin-bottom:0.5rem;">Start Here</p>
+      <h2 style="font-family:var(--font-primary);font-size:clamp(1.5rem,3vw,2.25rem);color:#FBF8F3;font-weight:400;max-width:600px;">Seven messages we believe everyone should read.</h2>
     </div>
     <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1.25rem;" class="start-here-grid">
 
       <a href="/blog/the-egyptians-you-see-today-you-shall-see-no-more/" style="display:flex;flex-direction:column;gap:0.6rem;background:rgba(255,255,255,0.04);border:1px solid rgba(200,151,58,0.2);border-radius:6px;padding:1.5rem;text-decoration:none;transition:background 0.2s,border-color 0.2s;" onmouseover="this.style.background='rgba(255,255,255,0.08)';this.style.borderColor='rgba(200,151,58,0.5)'" onmouseout="this.style.background='rgba(255,255,255,0.04)';this.style.borderColor='rgba(200,151,58,0.2)'">
-        <div style="display:flex;align-items:center;gap:0.75rem;"><span style="font-family:'Playfair Display',serif;font-size:1.5rem;color:var(--gold);opacity:0.45;line-height:1;">01</span><span style="font-family:'Lato',sans-serif;font-size:0.7rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--teal);">Faith &amp; Discipleship</span></div>
-        <h3 style="font-family:'Playfair Display',serif;font-size:1rem;line-height:1.4;color:#FBF8F3;">The Egyptians You See Today, You Shall See No More</h3>
-        <p style="font-family:'Lato',sans-serif;font-size:0.75rem;color:var(--gold);font-style:italic;opacity:0.8;margin:0;">Exodus 14:13–14 (NKJV)</p>
-        <span style="font-family:'Lato',sans-serif;font-size:0.8rem;font-weight:700;color:var(--teal);margin-top:auto;">Read</span>
+        <div style="display:flex;align-items:center;gap:0.75rem;"><span style="font-family:var(--font-primary);font-size:1.5rem;color:var(--gold);opacity:0.45;line-height:1;">01</span><span style="font-family:var(--font-primary);font-size:0.7rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--teal);">Faith &amp; Discipleship</span></div>
+        <h3 style="font-family:var(--font-primary);font-size:1rem;line-height:1.4;color:#FBF8F3;">The Egyptians You See Today, You Shall See No More</h3>
+        <p style="font-family:var(--font-primary);font-size:0.75rem;color:var(--gold);font-style:italic;opacity:0.8;margin:0;">Exodus 14:13–14 (NKJV)</p>
+        <span style="font-family:var(--font-primary);font-size:0.8rem;font-weight:700;color:var(--teal);margin-top:auto;">Read</span>
       </a>
 
       <a href="/blog/knowing-gods-voice/" style="display:flex;flex-direction:column;gap:0.6rem;background:rgba(255,255,255,0.04);border:1px solid rgba(200,151,58,0.2);border-radius:6px;padding:1.5rem;text-decoration:none;transition:background 0.2s,border-color 0.2s;" onmouseover="this.style.background='rgba(255,255,255,0.08)';this.style.borderColor='rgba(200,151,58,0.5)'" onmouseout="this.style.background='rgba(255,255,255,0.04)';this.style.borderColor='rgba(200,151,58,0.2)'">
-        <div style="display:flex;align-items:center;gap:0.75rem;"><span style="font-family:'Playfair Display',serif;font-size:1.5rem;color:var(--gold);opacity:0.45;line-height:1;">02</span><span style="font-family:'Lato',sans-serif;font-size:0.7rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--teal);">Faith &amp; Discipleship</span></div>
-        <h3 style="font-family:'Playfair Display',serif;font-size:1rem;line-height:1.4;color:#FBF8F3;">Knowing God's Voice</h3>
-        <p style="font-family:'Lato',sans-serif;font-size:0.75rem;color:var(--gold);font-style:italic;opacity:0.8;margin:0;">John 10:1–5 (NKJV)</p>
-        <span style="font-family:'Lato',sans-serif;font-size:0.8rem;font-weight:700;color:var(--teal);margin-top:auto;">Read</span>
+        <div style="display:flex;align-items:center;gap:0.75rem;"><span style="font-family:var(--font-primary);font-size:1.5rem;color:var(--gold);opacity:0.45;line-height:1;">02</span><span style="font-family:var(--font-primary);font-size:0.7rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--teal);">Faith &amp; Discipleship</span></div>
+        <h3 style="font-family:var(--font-primary);font-size:1rem;line-height:1.4;color:#FBF8F3;">Knowing God's Voice</h3>
+        <p style="font-family:var(--font-primary);font-size:0.75rem;color:var(--gold);font-style:italic;opacity:0.8;margin:0;">John 10:1–5 (NKJV)</p>
+        <span style="font-family:var(--font-primary);font-size:0.8rem;font-weight:700;color:var(--teal);margin-top:auto;">Read</span>
       </a>
 
       <a href="/blog/the-man-who-forgot-you-was-never-the-door/" style="display:flex;flex-direction:column;gap:0.6rem;background:rgba(255,255,255,0.04);border:1px solid rgba(200,151,58,0.2);border-radius:6px;padding:1.5rem;text-decoration:none;transition:background 0.2s,border-color 0.2s;" onmouseover="this.style.background='rgba(255,255,255,0.08)';this.style.borderColor='rgba(200,151,58,0.5)'" onmouseout="this.style.background='rgba(255,255,255,0.04)';this.style.borderColor='rgba(200,151,58,0.2)'">
-        <div style="display:flex;align-items:center;gap:0.75rem;"><span style="font-family:'Playfair Display',serif;font-size:1.5rem;color:var(--gold);opacity:0.45;line-height:1;">03</span><span style="font-family:'Lato',sans-serif;font-size:0.7rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--teal);">Faith &amp; Discipleship</span></div>
-        <h3 style="font-family:'Playfair Display',serif;font-size:1rem;line-height:1.4;color:#FBF8F3;">The Man Who Forgot You Was Never The Door</h3>
-        <p style="font-family:'Lato',sans-serif;font-size:0.75rem;color:var(--gold);font-style:italic;opacity:0.8;margin:0;">Genesis 40:14 (NKJV)</p>
-        <span style="font-family:'Lato',sans-serif;font-size:0.8rem;font-weight:700;color:var(--teal);margin-top:auto;">Read</span>
+        <div style="display:flex;align-items:center;gap:0.75rem;"><span style="font-family:var(--font-primary);font-size:1.5rem;color:var(--gold);opacity:0.45;line-height:1;">03</span><span style="font-family:var(--font-primary);font-size:0.7rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--teal);">Faith &amp; Discipleship</span></div>
+        <h3 style="font-family:var(--font-primary);font-size:1rem;line-height:1.4;color:#FBF8F3;">The Man Who Forgot You Was Never The Door</h3>
+        <p style="font-family:var(--font-primary);font-size:0.75rem;color:var(--gold);font-style:italic;opacity:0.8;margin:0;">Genesis 40:14 (NKJV)</p>
+        <span style="font-family:var(--font-primary);font-size:0.8rem;font-weight:700;color:var(--teal);margin-top:auto;">Read</span>
       </a>
 
       <a href="/blog/from-the-prison-floor-to-the-palace-throne-in-one-day/" style="display:flex;flex-direction:column;gap:0.6rem;background:rgba(255,255,255,0.04);border:1px solid rgba(200,151,58,0.2);border-radius:6px;padding:1.5rem;text-decoration:none;transition:background 0.2s,border-color 0.2s;" onmouseover="this.style.background='rgba(255,255,255,0.08)';this.style.borderColor='rgba(200,151,58,0.5)'" onmouseout="this.style.background='rgba(255,255,255,0.04)';this.style.borderColor='rgba(200,151,58,0.2)'">
-        <div style="display:flex;align-items:center;gap:0.75rem;"><span style="font-family:'Playfair Display',serif;font-size:1.5rem;color:var(--gold);opacity:0.45;line-height:1;">04</span><span style="font-family:'Lato',sans-serif;font-size:0.7rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--teal);">Christian Living</span></div>
-        <h3 style="font-family:'Playfair Display',serif;font-size:1rem;line-height:1.4;color:#FBF8F3;">From The Prison Floor To The Palace Throne In One Day</h3>
-        <p style="font-family:'Lato',sans-serif;font-size:0.75rem;color:var(--gold);font-style:italic;opacity:0.8;margin:0;">Genesis 41:14 (NKJV)</p>
-        <span style="font-family:'Lato',sans-serif;font-size:0.8rem;font-weight:700;color:var(--teal);margin-top:auto;">Read</span>
+        <div style="display:flex;align-items:center;gap:0.75rem;"><span style="font-family:var(--font-primary);font-size:1.5rem;color:var(--gold);opacity:0.45;line-height:1;">04</span><span style="font-family:var(--font-primary);font-size:0.7rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--teal);">Christian Living</span></div>
+        <h3 style="font-family:var(--font-primary);font-size:1rem;line-height:1.4;color:#FBF8F3;">From The Prison Floor To The Palace Throne In One Day</h3>
+        <p style="font-family:var(--font-primary);font-size:0.75rem;color:var(--gold);font-style:italic;opacity:0.8;margin:0;">Genesis 41:14 (NKJV)</p>
+        <span style="font-family:var(--font-primary);font-size:0.8rem;font-weight:700;color:var(--teal);margin-top:auto;">Read</span>
       </a>
 
       <a href="/blog/god-will-not-abandon-you-in-the-desert/" style="display:flex;flex-direction:column;gap:0.6rem;background:rgba(255,255,255,0.04);border:1px solid rgba(200,151,58,0.2);border-radius:6px;padding:1.5rem;text-decoration:none;transition:background 0.2s,border-color 0.2s;" onmouseover="this.style.background='rgba(255,255,255,0.08)';this.style.borderColor='rgba(200,151,58,0.5)'" onmouseout="this.style.background='rgba(255,255,255,0.04)';this.style.borderColor='rgba(200,151,58,0.2)'">
-        <div style="display:flex;align-items:center;gap:0.75rem;"><span style="font-family:'Playfair Display',serif;font-size:1.5rem;color:var(--gold);opacity:0.45;line-height:1;">05</span><span style="font-family:'Lato',sans-serif;font-size:0.7rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--teal);">Faith &amp; Discipleship</span></div>
-        <h3 style="font-family:'Playfair Display',serif;font-size:1rem;line-height:1.4;color:#FBF8F3;">God Will Not Abandon You In The Desert</h3>
-        <p style="font-family:'Lato',sans-serif;font-size:0.75rem;color:var(--gold);font-style:italic;opacity:0.8;margin:0;">Deuteronomy 2:7 (NKJV)</p>
-        <span style="font-family:'Lato',sans-serif;font-size:0.8rem;font-weight:700;color:var(--teal);margin-top:auto;">Read</span>
+        <div style="display:flex;align-items:center;gap:0.75rem;"><span style="font-family:var(--font-primary);font-size:1.5rem;color:var(--gold);opacity:0.45;line-height:1;">05</span><span style="font-family:var(--font-primary);font-size:0.7rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--teal);">Faith &amp; Discipleship</span></div>
+        <h3 style="font-family:var(--font-primary);font-size:1rem;line-height:1.4;color:#FBF8F3;">God Will Not Abandon You In The Desert</h3>
+        <p style="font-family:var(--font-primary);font-size:0.75rem;color:var(--gold);font-style:italic;opacity:0.8;margin:0;">Deuteronomy 2:7 (NKJV)</p>
+        <span style="font-family:var(--font-primary);font-size:0.8rem;font-weight:700;color:var(--teal);margin-top:auto;">Read</span>
       </a>
 
       <a href="/blog/nobody-believed-in-josephs-dream-but-joseph-believe-in-yours-too/" style="display:flex;flex-direction:column;gap:0.6rem;background:rgba(255,255,255,0.04);border:1px solid rgba(200,151,58,0.2);border-radius:6px;padding:1.5rem;text-decoration:none;transition:background 0.2s,border-color 0.2s;" onmouseover="this.style.background='rgba(255,255,255,0.08)';this.style.borderColor='rgba(200,151,58,0.5)'" onmouseout="this.style.background='rgba(255,255,255,0.04)';this.style.borderColor='rgba(200,151,58,0.2)'">
-        <div style="display:flex;align-items:center;gap:0.75rem;"><span style="font-family:'Playfair Display',serif;font-size:1.5rem;color:var(--gold);opacity:0.45;line-height:1;">06</span><span style="font-family:'Lato',sans-serif;font-size:0.7rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--teal);">Christian Living</span></div>
-        <h3 style="font-family:'Playfair Display',serif;font-size:1rem;line-height:1.4;color:#FBF8F3;">Nobody Believed in Joseph's Dream But Joseph. Believe In Yours Too.</h3>
-        <p style="font-family:'Lato',sans-serif;font-size:0.75rem;color:var(--gold);font-style:italic;opacity:0.8;margin:0;">Genesis 39:2 (NKJV)</p>
-        <span style="font-family:'Lato',sans-serif;font-size:0.8rem;font-weight:700;color:var(--teal);margin-top:auto;">Read</span>
+        <div style="display:flex;align-items:center;gap:0.75rem;"><span style="font-family:var(--font-primary);font-size:1.5rem;color:var(--gold);opacity:0.45;line-height:1;">06</span><span style="font-family:var(--font-primary);font-size:0.7rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--teal);">Christian Living</span></div>
+        <h3 style="font-family:var(--font-primary);font-size:1rem;line-height:1.4;color:#FBF8F3;">Nobody Believed in Joseph's Dream But Joseph. Believe In Yours Too.</h3>
+        <p style="font-family:var(--font-primary);font-size:0.75rem;color:var(--gold);font-style:italic;opacity:0.8;margin:0;">Genesis 39:2 (NKJV)</p>
+        <span style="font-family:var(--font-primary);font-size:0.8rem;font-weight:700;color:var(--teal);margin-top:auto;">Read</span>
       </a>
 
       <a href="/blog/you-are-not-in-that-fire-alone/" style="display:flex;flex-direction:column;gap:0.6rem;background:rgba(255,255,255,0.04);border:1px solid rgba(200,151,58,0.2);border-radius:6px;padding:1.5rem;text-decoration:none;transition:background 0.2s,border-color 0.2s;" onmouseover="this.style.background='rgba(255,255,255,0.08)';this.style.borderColor='rgba(200,151,58,0.5)'" onmouseout="this.style.background='rgba(255,255,255,0.04)';this.style.borderColor='rgba(200,151,58,0.2)'">
-        <div style="display:flex;align-items:center;gap:0.75rem;"><span style="font-family:'Playfair Display',serif;font-size:1.5rem;color:var(--gold);opacity:0.45;line-height:1;">07</span><span style="font-family:'Lato',sans-serif;font-size:0.7rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--teal);">Christian Living</span></div>
-        <h3 style="font-family:'Playfair Display',serif;font-size:1rem;line-height:1.4;color:#FBF8F3;">You Are Not in That Fire Alone</h3>
-        <p style="font-family:'Lato',sans-serif;font-size:0.75rem;color:var(--gold);font-style:italic;opacity:0.8;margin:0;">Daniel 3:17–18 (NKJV)</p>
-        <span style="font-family:'Lato',sans-serif;font-size:0.8rem;font-weight:700;color:var(--teal);margin-top:auto;">Read</span>
+        <div style="display:flex;align-items:center;gap:0.75rem;"><span style="font-family:var(--font-primary);font-size:1.5rem;color:var(--gold);opacity:0.45;line-height:1;">07</span><span style="font-family:var(--font-primary);font-size:0.7rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--teal);">Christian Living</span></div>
+        <h3 style="font-family:var(--font-primary);font-size:1rem;line-height:1.4;color:#FBF8F3;">You Are Not in That Fire Alone</h3>
+        <p style="font-family:var(--font-primary);font-size:0.75rem;color:var(--gold);font-style:italic;opacity:0.8;margin:0;">Daniel 3:17–18 (NKJV)</p>
+        <span style="font-family:var(--font-primary);font-size:0.8rem;font-weight:700;color:var(--teal);margin-top:auto;">Read</span>
       </a>
 
     </div>
@@ -281,8 +282,8 @@ permalink: /blog/index.html
 
 <!-- LATEST POSTS -->
 <div style="padding:2.5rem 2rem 0;background:var(--cream);max-width:1100px;margin:0 auto;">
-  <p style="font-family:'Lato',sans-serif;font-size:0.75rem;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;color:var(--teal);margin-bottom:0.4rem;">Latest Posts</p>
-  <h2 style="font-family:'Playfair Display',serif;font-size:clamp(1.5rem,3vw,2rem);color:var(--navy);">All Posts</h2>
+  <p style="font-family:var(--font-primary);font-size:0.75rem;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;color:var(--teal);margin-bottom:0.4rem;">Latest Posts</p>
+  <h2 style="font-family:var(--font-primary);font-size:clamp(1.5rem,3vw,2rem);color:var(--navy);">All Posts</h2>
 </div>
 <div class="blog-grid-section">
   <div class="blog-grid-inner">
