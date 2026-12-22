@@ -1,0 +1,16 @@
+---
+permalink: /sitemap.xml
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{%- set all = collections.post | newestFirst %}
+  <url><loc>https://mavelscorner.blog/</loc><lastmod>{{ all[0].date.toISOString().slice(0, 10) }}</lastmod></url>
+  <url><loc>https://mavelscorner.blog/blog/</loc><lastmod>{{ all[0].date.toISOString().slice(0, 10) }}</lastmod></url>
+  <url><loc>https://mavelscorner.blog/about/</loc></url>
+  <url><loc>https://mavelscorner.blog/prayer-request/</loc></url>
+  <url><loc>https://mavelscorner.blog/contact/</loc></url>
+{%- for p in all %}
+  <url><loc>https://mavelscorner.blog{{ p.url }}</loc><lastmod>{{ p.date.toISOString().slice(0, 10) }}</lastmod></url>
+{%- endfor %}
+</urlset>

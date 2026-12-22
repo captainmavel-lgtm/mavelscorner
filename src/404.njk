@@ -1,0 +1,30 @@
+---
+permalink: /404.html
+eleventyExcludeFromCollections: true
+---
+{%- set pageTitle = "Page not found | Mavel's Corner" -%}
+{%- set pageDesc = "This page could not be found. Head back to the homepage or browse the blog." -%}
+{%- set pageUrl = "/404.html" -%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{% include "ed-head.njk" %}
+<meta name="robots" content="noindex">
+</head>
+<body class="ed">
+{% include "site-header.njk" %}
+<main id="mc-content" class="ed-main">
+<section class="ed-wrap" style="padding:96px 24px;text-align:center;max-width:640px;margin:0 auto">
+  <p class="mc-eyebrow">Page not found</p>
+  <h1 class="ed-hero-title">This page is not here</h1>
+  <p style="color:var(--mc-text-secondary);margin:16px 0 32px">The address may have changed, or it may never have existed. Let us help you find your way back.</p>
+  <div class="ed-actions" style="justify-content:center">
+    <a class="mc-btn mc-btn-primary" href="/">Go to the homepage</a>
+    <a class="mc-btn mc-btn-secondary" href="/blog/">Read the blog</a>
+  </div>
+</section>
+</main>
+{% include "site-footer.njk" %}
+<script src="/assets/js/site-nav.js" defer></script>
+</body>
+</html>
