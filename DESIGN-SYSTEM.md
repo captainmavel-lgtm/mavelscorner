@@ -52,6 +52,15 @@ Fluid sizes use `clamp()`: hero `--mc-fs-hero` (34px to 76px), page heading `--m
 
 Scale: 4, 8, 12, 16, 20, 24, 32, 40, 48, 64, 80, 96, 120 (`--mc-space-1` to `--mc-space-30`). Content width 1320px. Gutter is fluid from 20px to 48px. Corners are rounded only on buttons, menus and images. Hierarchy comes from type, whitespace and thin rules, not boxes. Motion 150 to 300ms and switched off by `prefers-reduced-motion`.
 
+## Phase 1 round two: header, menu, listening sheet, footer
+
+- **Header:** deep navy (#0D2B30) with a thin gold rule, the horizontal logo in a dark background version (`mavels-corner-horizontal-dark.png`, navy lettering recoloured ivory, gold untouched), ivory links with a gold active state, a gold headphones chip with a translucent fill and fine gold border, and a matching white hamburger chip.
+- **Menu:** branded top bar, gold ringed close button, navy to deep teal gradient with fine grain, line icons, gold active row with a dot, a podcast card, social icons and the tagline in Cormorant Garamond.
+- **Listening sheet:** navy artwork section (podcast cover) over an ivory area of white platform tiles. Mobile is a bottom sheet with two columns, tablet a centred dialogue with three, desktop a split dialogue with artwork left and two columns right. The last tile is centred. It scrolls inside when short on height.
+- **Platform artwork:** the official badge pack has not arrived. Tiles use each platform's mark from `platforms.json` with one name label, sized per platform in CSS. To switch a platform to an official badge, add `"badge": "/images/brand/platforms/name.png"` and optional `"badgeHeight": 34` to its entry. The name label is then dropped.
+- **Footer:** logo, statement, ministry introduction, podcast card that opens the listening sheet, Explore and Connect links, social icons, copyright. No newsletter (removed at Emmanuel's request) and no legal links, as no such pages exist.
+- **Newsletter:** removed everywhere for now. `.mc-form` styles remain unused.
+
 ## Responsive behaviour
 
 One site, one set of components. Mobile is under 768px, tablet 768 to 1023px, desktop 1024px and up.
@@ -86,3 +95,10 @@ Eleventy build and URLs, `/blog/` and post paths, `/about/`, `/prayer-request/`,
 4. Old inline styles for the previous header and footer are now unused. Remove them when each page is rebuilt.
 5. Small turquoise text on light surfaces on existing pages (labels, tags) is below AA contrast. Use `--mc-teal-dark` there.
 6. The article page has its own floating Listen button for article audio. Phase 2 should reconcile it with the site Listen menu. The CMS article preview must follow the redesigned article page.
+
+### Listening menu logos and Listen button (round two, later changes)
+
+- The seven official platform logos live in `src/images/brand/platforms/` and are set per platform in `src/_data/platforms.json` through the `badge` field. All tiles are white. The Apple Podcasts and YouTube Music files were recoloured so the lettering is dark and the dark badge shape is removed.
+- Tile logo sizes are set per platform in `design-system.css` with `--lw` (width) and `--lh` (height).
+- The Listen button in the header uses the microphone image `src/images/brand/mic.png` in place of the headphones icon.
+- The five social icons sit in one row (no wrapping) in the footer and the menu.
