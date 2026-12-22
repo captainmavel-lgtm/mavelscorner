@@ -154,7 +154,7 @@ body.mc-locked { overflow: hidden; }
 .mc-header.scrolled { box-shadow: 0 6px 20px rgba(13,43,48,.08); }
 .mc-header-inner { max-width: var(--mc-max); height: 100%; margin: 0 auto; padding: 0 var(--mc-gutter); display: flex; align-items: center; gap: var(--mc-space-6); }
 .mc-logo { display: flex; align-items: center; min-height: 44px; flex: none; }
-.mc-logo img { display: block; height: 28px; width: auto; mix-blend-mode: multiply; }
+.mc-logo img { display: block; height: 48px; width: auto; }
 /* Older page styles position every <nav> as a fixed bar; reset that for the nav elements used here. */
 .mc-header nav, .mc-menu nav, .mc-footer nav { position: static; inset: auto; z-index: auto; height: auto; padding: 0; background: transparent; border: 0; box-shadow: none; transform: none; -webkit-backdrop-filter: none; backdrop-filter: none; display: block; }
 header.mc-header nav.mc-nav { display: none; margin-inline: auto; }
@@ -174,13 +174,13 @@ header.mc-header nav.mc-nav { display: none; margin-inline: auto; }
 @media (min-width: 640px) {
   .mc-listen-btn { width: auto; padding: 0 var(--mc-space-5) 0 var(--mc-space-4); border-radius: var(--mc-radius-pill); }
   .mc-listen-label { display: inline; }
-  .mc-logo img { height: 32px; }
+  .mc-logo img { height: 52px; }
 }
 @media (min-width: 1024px) {
   header.mc-header nav.mc-nav { display: flex; align-items: center; height: 100%; }
   .mc-menu-btn { display: none; }
   .mc-actions { margin-left: 0; }
-  .mc-logo img { height: 34px; }
+  .mc-logo img { height: 54px; }
 }
 
 /* ── Mobile and tablet menu ───────────────────────── */

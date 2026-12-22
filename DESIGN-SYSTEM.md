@@ -72,7 +72,7 @@ Buttons (`.mc-btn-primary`, `.mc-btn-secondary`), text link (`.mc-link`), editor
 - **Subscribe** was replaced by **Listen**, because there is no newsletter service. A newsletter form can be added to the footer once one is chosen.
 - **Contact** points to `/contact/`, which the site serves from the home page contact section through the catch all redirect. It is not a standalone page.
 - Menus are dialogs: focus moves in, is trapped, returns to the button on close, Escape closes, the page behind is inert and scroll is locked.
-- Logo: the header uses a crop of the wordmark line from the supplied artwork, and the footer uses the full stacked logo on a white tile. The artwork was not redrawn. Files are in `src/images/brand/`.
+- Logo: the header uses the supplied horizontal logo (transparent background). The footer uses the stacked logo on a white tile. The artwork was not redrawn. Files are in `src/images/brand/`.
 
 ## Existing functionality to preserve
 
@@ -86,4 +86,3 @@ Eleventy build and URLs, `/blog/` and post paths, `/about/`, `/prayer-request/`,
 4. Old inline styles for the previous header and footer are now unused. Remove them when each page is rebuilt.
 5. Small turquoise text on light surfaces on existing pages (labels, tags) is below AA contrast. Use `--mc-teal-dark` there.
 6. The article page has its own floating Listen button for article audio. Phase 2 should reconcile it with the site Listen menu. The CMS article preview must follow the redesigned article page.
-7. A horizontal logo file would suit the header better than the cropped wordmark.
