@@ -42,7 +42,7 @@
   "badge": "/images/brand/platforms/youtube-music.png",
   "order": 5,
   "label": "Listen on YouTube Music (opens in a new tab)",
-  "available": false
+  "available": true
  },
  {
   "name": "iHeartRadio",
