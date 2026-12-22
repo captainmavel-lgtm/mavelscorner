@@ -1,0 +1,43 @@
+{# Shared footer. Edit links in _data/navigation.json, _data/platforms.json and _data/social.json. #}
+<footer class="mc-footer">
+  <div class="mc-footer-inner">
+    <div class="mc-footer-brand">
+      <a class="mc-footer-logo" href="/" aria-label="Mavel's Corner, home">
+        <img src="/images/brand/mavels-corner-logo.png" alt="Mavel's Corner. Faith. Hope. Second Chances." width="720" height="720" loading="lazy">
+      </a>
+      <p class="mc-footer-statement">Faith. Hope. Second Chances.</p>
+      <p class="mc-footer-note">A Christian blog and podcast for young adults and millennials.</p>
+    </div>
+
+    <nav class="mc-footer-col" aria-labelledby="mcFootExplore">
+      <h2 class="mc-footer-h" id="mcFootExplore">Explore</h2>
+      <ul>
+        {%- for l in navigation.explore %}<li><a href="{{ l.url }}">{{ l.label }}</a></li>{%- endfor %}
+      </ul>
+    </nav>
+
+    <nav class="mc-footer-col" aria-labelledby="mcFootListen">
+      <h2 class="mc-footer-h" id="mcFootListen">Listen</h2>
+      <ul>
+        {%- for p in platforms %}<li><a href="{{ p.url }}" target="_blank" rel="noopener noreferrer">{{ p.name }}<span class="mc-sr"> (opens in a new tab)</span></a></li>{%- endfor %}
+      </ul>
+    </nav>
+
+    <div class="mc-footer-col">
+      <h2 class="mc-footer-h" id="mcFootConnect">Connect</h2>
+      <ul aria-labelledby="mcFootConnect">
+        {%- for l in navigation.connect %}<li><a href="{{ l.url }}"{% if l.url.indexOf('http') == 0 %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ l.label }}{% if l.url.indexOf('http') == 0 %}<span class="mc-sr"> (opens in a new tab)</span>{% endif %}</a></li>{%- endfor %}
+      </ul>
+      <ul class="mc-social" aria-label="Social media">
+        {%- for s in social %}
+        <li><a href="{{ s.url }}" target="_blank" rel="noopener noreferrer" aria-label="{{ s.name }} (opens in a new tab)">{{ s.icon | safe }}</a></li>
+        {%- endfor %}
+      </ul>
+    </div>
+  </div>
+
+  <div class="mc-footer-bottom">
+    <span>© {{ site.year }} Mavel's Corner. All rights reserved.</span>
+    <a class="mavelog-credit" href="https://mavelogxdigital.com/" target="_blank" rel="noopener noreferrer">Website designed by <span class="mavelog-brand">MavelogxDigital</span></a>
+  </div>
+</footer>

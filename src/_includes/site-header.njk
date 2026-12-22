@@ -1,0 +1,87 @@
+{# Shared header, mobile menu and listening menu. Edit links in _data/navigation.json and _data/platforms.json. #}
+<a class="mc-skip" href="#mc-content" data-skip>Skip to content</a>
+<header class="mc-header" id="mainNav">
+  <div class="mc-header-inner">
+    <a class="mc-logo" href="/" aria-label="Mavel's Corner, home">
+      <img src="/images/brand/mavels-corner-wordmark.png" alt="Mavel's Corner" width="900" height="143">
+    </a>
+
+    <nav class="mc-nav" aria-label="Main">
+      <ul class="mc-nav-list">
+        {%- for item in navigation.primary %}
+        <li>
+          {%- if item.listen %}
+          <button type="button" class="mc-nav-link" data-nav="{{ item.key }}" data-listen-open aria-haspopup="dialog" aria-controls="mcListen" aria-expanded="false">{{ item.label }}</button>
+          {%- else %}
+          <a class="mc-nav-link" data-nav="{{ item.key }}" href="{{ item.url }}"{% if navActive == item.key %} aria-current="page"{% endif %}>{{ item.label }}</a>
+          {%- endif %}
+        </li>
+        {%- endfor %}
+      </ul>
+    </nav>
+
+    <div class="mc-actions">
+      <button type="button" class="mc-btn mc-btn-primary mc-listen-btn" data-listen-open aria-haspopup="dialog" aria-controls="mcListen" aria-expanded="false">
+        <svg class="mc-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 14v-2a9 9 0 0 1 18 0v2"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3z"/><path d="M3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>
+        <span class="mc-listen-label">Listen</span>
+      </button>
+      <button type="button" class="mc-icon-btn mc-menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="mcMenu" data-menu-open>
+        <svg class="mc-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mc-menu" id="mcMenu" role="dialog" aria-modal="true" aria-label="Site menu" hidden>
+  <div class="mc-menu-backdrop" data-menu-close></div>
+  <div class="mc-menu-panel">
+    <div class="mc-menu-top">
+      <span class="mc-eyebrow mc-eyebrow-gold">Menu</span>
+      <button type="button" class="mc-icon-btn mc-icon-btn-light" aria-label="Close menu" data-menu-close>
+        <svg class="mc-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <nav aria-label="Mobile">
+      <ul class="mc-menu-list">
+        {%- for item in navigation.primary %}
+        <li>
+          {%- if item.listen %}
+          <button type="button" class="mc-menu-link" data-nav="{{ item.key }}" data-listen-open aria-haspopup="dialog" aria-controls="mcListen">{{ item.label }}<svg class="mc-icon mc-icon-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6l6 6-6 6"/></svg></button>
+          {%- else %}
+          <a class="mc-menu-link" data-nav="{{ item.key }}" href="{{ item.url }}"{% if navActive == item.key %} aria-current="page"{% endif %}>{{ item.label }}</a>
+          {%- endif %}
+        </li>
+        {%- endfor %}
+      </ul>
+    </nav>
+    <div class="mc-menu-foot">
+      <p class="mc-menu-tagline">Faith. Hope. Second Chances.</p>
+    </div>
+  </div>
+</div>
+
+<div class="mc-listen" id="mcListen" role="dialog" aria-modal="true" aria-labelledby="mcListenTitle" hidden>
+  <div class="mc-listen-backdrop" data-listen-close></div>
+  <div class="mc-listen-panel">
+    <div class="mc-listen-head">
+      <div>
+        <h2 class="mc-listen-title" id="mcListenTitle">Listen to Mavel's Corner</h2>
+        <p class="mc-listen-sub">Choose the app you already use.</p>
+      </div>
+      <button type="button" class="mc-icon-btn" aria-label="Close listening options" data-listen-close>
+        <svg class="mc-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <ul class="mc-listen-list">
+      {%- for p in platforms %}
+      <li>
+        <a class="mc-listen-link" href="{{ p.url }}" target="_blank" rel="noopener noreferrer">
+          <span class="mc-listen-mark">{{ p.icon | safe }}</span>
+          <span class="mc-listen-name">{{ p.name }}<span class="mc-sr"> (opens in a new tab)</span></span>
+          <svg class="mc-icon mc-icon-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17L17 7M8 7h9v9"/></svg>
+        </a>
+      </li>
+      {%- endfor %}
+    </ul>
+  </div>
+</div>

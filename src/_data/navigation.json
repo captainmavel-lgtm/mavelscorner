@@ -1,0 +1,62 @@
+{
+ "primary": [
+  {
+   "key": "home",
+   "label": "Home",
+   "url": "/"
+  },
+  {
+   "key": "blog",
+   "label": "Blog",
+   "url": "/blog/"
+  },
+  {
+   "key": "podcast",
+   "label": "Podcast",
+   "listen": true
+  },
+  {
+   "key": "prayer",
+   "label": "Prayer",
+   "url": "/prayer-request/"
+  },
+  {
+   "key": "about",
+   "label": "About",
+   "url": "/about/"
+  },
+  {
+   "key": "contact",
+   "label": "Contact",
+   "url": "/contact/"
+  }
+ ],
+ "explore": [
+  {
+   "label": "Home",
+   "url": "/"
+  },
+  {
+   "label": "Blog",
+   "url": "/blog/"
+  },
+  {
+   "label": "Prayer Request",
+   "url": "/prayer-request/"
+  },
+  {
+   "label": "About",
+   "url": "/about/"
+  }
+ ],
+ "connect": [
+  {
+   "label": "Contact",
+   "url": "/contact/"
+  },
+  {
+   "label": "WhatsApp",
+   "url": "https://wa.me/233247493949?text=Hello%20Mavel's%20Corner%2C%20I%20came%20across%20your%20blog%20and%20would%20love%20to%20connect."
+  }
+ ]
+}
