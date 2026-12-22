@@ -169,7 +169,7 @@ body.mc-locked { overflow: hidden; }
 .mc-listen-btn { color: var(--mc-gold-soft); }
 .mc-listen-btn .mc-icon { color: var(--mc-gold); transition: transform var(--mc-t-base) var(--mc-ease); }
 .mc-listen-btn:hover .mc-icon { transform: translateY(-1px) scale(1.06); }
-.mc-mic { height: 30px; width: auto; display: block; transition: transform var(--mc-t-base) var(--mc-ease); }
+.mc-mic { height: 36px; width: auto; display: block; transition: transform var(--mc-t-base) var(--mc-ease); }
 .mc-listen-btn:hover .mc-mic { transform: translateY(-1px) scale(1.06); }
 .mc-listen-label { display: none; }
 .mc-close { width: 44px; padding: 0; border-radius: 50%; }
@@ -420,3 +420,15 @@ header.mc-header nav.mc-nav { display: none; margin-inline: auto; }
 
 /* Full width menu on phones: no edge line, matching left and right margins */
 @media (max-width: 480px) { .mc-menu-panel { border-left: 0; } }
+
+/* ── Post-redesign refinement: platform selector ──────
+   14px rounded rectangles, logos about 20 percent larger, equal visual weight. */
+.mc-tile { border-radius: 14px; padding: 0 16px; }
+.mc-tile-badge { max-width: 100%; }
+.mc-tile[data-platform="spotify"] { --lw: 90%; --lh: 38px; }
+.mc-tile[data-platform="audible"] { --lw: 80%; --lh: 36px; }
+.mc-tile[data-platform="apple-podcasts"] { --lw: 92%; --lh: 50px; }
+.mc-tile[data-platform="youtube-music"] { --lw: 92%; --lh: 48px; }
+.mc-tile[data-platform="iheartradio"] { --lw: 80%; --lh: 29px; }
+.mc-tile[data-platform="deezer"] { --lw: 80%; --lh: 36px; }
+.mc-tile[data-platform="amazon-music"] { --lw: 88%; --lh: 32px; }

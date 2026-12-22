@@ -38,7 +38,7 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.addFilter("readableDate", (dateObj) => {
     const d = new Date(dateObj);
     return d.toLocaleDateString("en-GB", {
-      day: "numeric", month: "long", year: "numeric"
+      day: "numeric", month: "long", year: "numeric", timeZone: "UTC"
     });
   });
   

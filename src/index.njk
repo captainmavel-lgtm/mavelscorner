@@ -71,7 +71,12 @@ permalink: /index.html
 <section class="ed-hero" aria-labelledby="hero-title">
   <div class="ed-wrap">
     <div class="ed-hero-grid">
-      <a class="ed-hero-art" href="{{ hero.url }}" tabindex="-1" aria-hidden="true">{{ art(hero, "(min-width: 1024px) 55vw, 100vw", true) }}</a>
+      <a class="ed-hero-art{% if hero.data.featured_image | imageOk %} ed-hero-art--photo{% endif %}" href="{{ hero.url }}" tabindex="-1" aria-hidden="true">{{ art(hero, "(min-width: 1024px) 55vw, 100vw", true) }}
+        {%- if hero.data.featured_image | imageOk %}
+        <span class="ed-hero-veil"></span>
+        <span class="ed-hero-verse"><span class="ed-hero-verse-text">{{ hero.data.scripture_text }}</span><span class="ed-hero-verse-ref">{{ hero.data.scripture | ref }}</span></span>
+        {%- endif %}
+      </a>
       <div class="ed-hero-copy ed-reveal">
         <p class="mc-eyebrow ed-hero-label">Featured message</p>
         <p class="mc-category" style="margin:0">{{ hero.data.category }}</p>
