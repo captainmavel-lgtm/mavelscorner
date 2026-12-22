@@ -15,7 +15,7 @@ permalink: /podcast/index.html
 <head>
 {% include "ed-head.njk" %}
 <script type="application/ld+json">
-{{ { "@context": "https://schema.org", "@type": "PodcastSeries", "name": "Mavel's Corner", "url": "https://mavelscorner.blog/podcast/", "description": "A faith based podcast for young adults and millennials exploring faith, hope and the beauty of second chances with God.", "image": "https://mavelscorner.blog/images/brand/podcast-cover-960.jpg", "webFeed": "https://mavelscorner.blog/.netlify/functions/podcast-feed", "inLanguage": "en", "author": { "@type": "Person", "name": "Emmanuel Avleshie" }, "publisher": { "@type": "Organization", "name": "Mavel's Corner", "url": "https://mavelscorner.blog/" }, "sameAs": (platforms | pluck("url")) } | dump | safe }}
+{{ { "@context": "https://schema.org", "@type": "PodcastSeries", "name": "Mavel's Corner", "url": "https://mavelscorner.blog/podcast/", "description": "A faith based podcast for young adults and millennials exploring faith, hope and the beauty of second chances with God.", "image": "https://mavelscorner.blog/images/brand/podcast-cover-960.jpg", "inLanguage": "en", "author": { "@type": "Person", "name": "Emmanuel Avleshie" }, "publisher": { "@type": "Organization", "name": "Mavel's Corner", "url": "https://mavelscorner.blog/" }, "sameAs": (platforms | pluck("url")) } | dump | safe }}
 </script>
 </head>
 <body class="ed">
@@ -57,7 +57,6 @@ permalink: /podcast/index.html
     <h2 class="mc-section-heading" id="where-title">Choose where to listen</h2>
     <p class="pg-intro">Follow Mavel's Corner in your favourite podcast app and new episodes will find you.</p>
     {% include "platform-tiles.njk" %}
-    <p class="pg-note">Prefer a feed reader? <a class="mc-link" href="/.netlify/functions/podcast-feed">Podcast RSS feed</a></p>
   </div>
 </section>
 

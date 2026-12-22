@@ -56,21 +56,12 @@
     return parts.filter(function (p, i) { return p || i; }).join('\n');
   }
 
-  /* ── Podcast feed (shared by every feed player on the page) ── */
+  /* ── Latest episode (shared by every episode player on the page) ── */
   var feedPromise = null;
   function loadFeed() {
     if (feedPromise) return feedPromise;
-    feedPromise = fetch('/.netlify/functions/podcast-feed', { headers: { Accept: 'application/rss+xml' } })
-      .then(function (r) { if (!r.ok) throw new Error('feed ' + r.status); return r.text(); })
-      .then(function (xml) {
-        var d = new DOMParser().parseFromString(xml, 'application/xml');
-        var it = d.querySelector('item');
-        if (!it) throw new Error('no items');
-        function g(tag) { var e = it.getElementsByTagName(tag)[0]; return e ? e.textContent.trim() : ''; }
-        var enc = it.getElementsByTagName('enclosure')[0];
-        var dur = g('itunes:duration');
-        return { title: g('title'), link: g('link'), date: g('pubDate'), url: enc ? enc.getAttribute('url') : '', duration: /^0+:0+$/.test(dur) ? '' : dur };
-      });
+    feedPromise = fetch('/.netlify/functions/latest-episode')
+      .then(function (r) { if (!r.ok) throw new Error('episode ' + r.status); return r.json(); });
     return feedPromise;
   }
 
