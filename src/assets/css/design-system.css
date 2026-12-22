@@ -240,8 +240,8 @@ header.mc-header nav.mc-nav { display: none; margin-inline: auto; }
 /* ── Footer ───────────────────────────────────────── */
 .mc-footer { background: var(--mc-navy-deep); color: var(--mc-on-navy-muted); padding: var(--mc-space-16) var(--mc-gutter) var(--mc-space-8); font-size: var(--mc-fs-small); border: 0; }
 .mc-footer-inner { max-width: calc(var(--mc-max) - 2 * var(--mc-gutter)); margin: 0 auto; display: grid; gap: var(--mc-space-10); padding-bottom: var(--mc-space-12); border-bottom: 1px solid rgba(255,255,255,.12); }
-.mc-footer-logo { display: inline-block; background: #fff; border-radius: var(--mc-radius-m); padding: var(--mc-space-2); line-height: 0; }
-.mc-footer-logo img { width: 132px; height: auto; display: block; }
+.mc-footer-logo { display: inline-block; background: #fff; border-radius: var(--mc-radius-m); padding: var(--mc-space-3) var(--mc-space-4); line-height: 0; }
+.mc-footer-logo img { width: min(100%, 280px); height: auto; display: block; }
 .mc-footer-statement { font: italic 500 clamp(1.5rem, 1.2rem + 1vw, 2rem)/1.2 var(--mc-font-serif); color: var(--mc-gold); margin: var(--mc-space-6) 0 var(--mc-space-2); }
 .mc-footer-note { margin: 0; max-width: 34ch; line-height: 1.6; }
 .mc-footer-h { font: 700 var(--mc-fs-label)/1.2 var(--mc-font); letter-spacing: 0.16em; text-transform: uppercase; color: var(--mc-on-navy); margin: 0 0 var(--mc-space-3); }

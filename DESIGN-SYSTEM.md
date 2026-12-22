@@ -72,7 +72,7 @@ Buttons (`.mc-btn-primary`, `.mc-btn-secondary`), text link (`.mc-link`), editor
 - **Subscribe** was replaced by **Listen**, because there is no newsletter service. A newsletter form can be added to the footer once one is chosen.
 - **Contact** points to `/contact/`, which the site serves from the home page contact section through the catch all redirect. It is not a standalone page.
 - Menus are dialogs: focus moves in, is trapped, returns to the button on close, Escape closes, the page behind is inert and scroll is locked.
-- Logo: the header uses the supplied horizontal logo (transparent background). The footer uses the stacked logo on a white tile. The artwork was not redrawn. Files are in `src/images/brand/`.
+- Logo: the header uses the supplied horizontal logo (transparent background). The footer uses the same horizontal logo on a white tile, because the navy lettering needs a light background. The artwork was not redrawn. Files are in `src/images/brand/`.
 
 ## Existing functionality to preserve
 
