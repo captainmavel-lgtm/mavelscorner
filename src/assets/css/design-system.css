@@ -287,9 +287,6 @@ header.mc-header nav.mc-nav { display: none; margin-inline: auto; }
 .mc-tile-mark svg { width: 100%; height: 100%; overflow: visible; transform: scale(var(--s, 1)); }
 .mc-tile-name { font: 600 0.875rem/1.2 var(--mc-font); letter-spacing: 0.005em; }
 .mc-tile-badge { display: block; width: var(--lw, 72%); height: var(--lh, 36px); object-fit: contain; }
-.mc-tile-dark { background: #232323; border-color: #232323; }
-.mc-tile-dark[data-platform="apple-podcasts"] { background: #000; border-color: #000; }
-.mc-tile-dark:hover { border-color: rgba(200,151,58,.9); }
 .mc-tile[data-platform="spotify"] { --lw: 76%; --lh: 38px; }
 .mc-tile[data-platform="audible"] { --lw: 66%; --lh: 36px; }
 .mc-tile[data-platform="apple-podcasts"] { --lw: 84%; --lh: 52px; }
@@ -297,7 +294,7 @@ header.mc-header nav.mc-nav { display: none; margin-inline: auto; }
 .mc-tile[data-platform="iheartradio"] { --lw: 70%; --lh: 26px; }
 .mc-tile[data-platform="deezer"] { --lw: 70%; --lh: 36px; }
 .mc-tile[data-platform="amazon-music"] { --lw: 76%; --lh: 30px; }
-.mc-tile-dark .mc-tile-go { color: var(--mc-gold-soft); }
+
 .mc-tile-go { position: absolute; top: 8px; right: 8px; width: 14px; height: 14px; color: var(--mc-gold-dark); opacity: 0; transform: translate(-3px, 3px); transition: opacity var(--mc-t-base) var(--mc-ease), transform var(--mc-t-base) var(--mc-ease); }
 .mc-tile:hover .mc-tile-go, .mc-tile:focus-visible .mc-tile-go { opacity: 1; transform: none; }
 .mc-tile[data-platform="amazon-music"] { --s: 1.3; }
