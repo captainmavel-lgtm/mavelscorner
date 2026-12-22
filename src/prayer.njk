@@ -133,7 +133,7 @@ footer{background:#070f11;padding:3.5rem 2rem 2rem;color:rgba(255,255,255,0.5);f
   <div>
     <span class="section-label" style="color:var(--gold);">We Are Listening</span>
     <h1 style="color:#fff;margin-top:1rem;">Share Your Prayer Request</h1>
-    <p style="margin-top:1rem;">You don't have to carry this alone. Whatever is weighing on your heart - big or small, eloquent or broken - bring it here. We will stand with you in prayer, believing that the God who hears us is also the God who answers.</p>
+    <p style="margin-top:1rem;">You don't have to carry this alone. Whatever is weighing on your heart, big or small, eloquent or broken, bring it here. We will stand with you in prayer, believing that the God who hears us is also the God who answers.</p>
   </div>
 </section>
 
@@ -141,7 +141,7 @@ footer{background:#070f11;padding:3.5rem 2rem 2rem;color:rgba(255,255,255,0.5);f
   <div style="max-width:680px;margin:0 auto;">
     <div class="prayer-form-wrap">
       <div class="prayer-note">
-        <strong>Kept in Confidence</strong> - All prayer requests received here are treated with complete confidentiality. Your name and request will never be shared publicly. You are safe to be honest here.
+        <strong>Kept in Confidence.</strong> All prayer requests received here are treated with complete confidentiality. Your name and request will never be shared publicly. You are safe to be honest here.
       </div>
 
       <form id="prayerForm" action="https://formspree.io/f/xzdyqgra" method="POST">
@@ -222,8 +222,8 @@ if(prayerForm){
         headers:{'Accept':'application/json'}
       });
       if(res.ok){ prayerForm.reset(); success.style.display='block'; btn.textContent='Sent!'; }
-      else { btn.textContent='Error - try again'; btn.disabled=false; }
-    } catch { btn.textContent='Error - try again'; btn.disabled=false; }
+      else { btn.textContent='Error. Try again'; btn.disabled=false; }
+    } catch { btn.textContent='Error. Try again'; btn.disabled=false; }
   });
 }
 </script>
