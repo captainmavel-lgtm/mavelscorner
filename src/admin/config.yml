@@ -41,6 +41,7 @@ collections:
         name: "featured_image"
         widget: "image"
         required: false
+        hint: "Optional. Each post has its own image. Use a landscape or square photograph at least 1600 pixels wide (1600 by 1000 is ideal) with no words in it. Keep the important subject in the upper two thirds, because the Scripture sits over the lower part on the homepage."
 
       - label: "Post excerpt"
         name: "excerpt"
