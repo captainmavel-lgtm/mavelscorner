@@ -77,6 +77,7 @@
     var p = location.pathname.replace(/\/+$/, '') || '/';
     if (p === '/') return 'home';
     if (p === '/blog' || p.indexOf('/blog/') === 0) return 'blog';
+    if (p === '/podcast') return 'podcast';
     if (p === '/about') return 'about';
     if (p === '/prayer-request') return 'prayer';
     if (p === '/contact') return 'contact';

@@ -129,7 +129,7 @@ permalink: /index.html
 </section>
 
 {# ── 4. Podcast preview ──────────────────────────────── #}
-<section class="ed-listen ed-navy ed-grain on-dark mc-on-dark" aria-labelledby="listen-title">
+<section class="ed-listen ed-navy ed-grain on-dark mc-on-dark" data-feed-host aria-labelledby="listen-title">
   <div class="ed-wrap">
     <div class="ed-listen-grid">
       <div class="ed-listen-cover"><img src="/images/brand/podcast-cover-960.jpg" srcset="/images/brand/podcast-cover-480.jpg 480w, /images/brand/podcast-cover-960.jpg 960w" sizes="(min-width: 768px) 40vw, 360px" width="960" height="960" alt="Mavel's Corner podcast artwork" loading="lazy" decoding="async"></div>
@@ -138,13 +138,17 @@ permalink: /index.html
         <h2 class="mc-section-heading" id="listen-title">Faith you can listen to.</h2>
         <p>Take encouragement with you wherever life leads. Listen to messages of faith, hope and second chances.</p>
         <div class="ed-episode">
-          <p class="mc-eyebrow">Latest message</p>
-          <h3><a href="{{ hero.url }}">{{ hero.data.title }}</a></h3>
-          {{ meta(hero, false) }}
+          <p class="mc-eyebrow">Latest episode</p>
+          <h3><a href="{{ hero.url }}" data-feed-link data-feed-title>{{ hero.data.title }}</a></h3>
+          <p class="ed-meta"><span data-feed-date>{{ hero.data.date | readableDate }}</span><span data-feed-dur hidden></span></p>
         </div>
+        {% from "player-macros.njk" import player %}
+        {{ player("home-latest", "feed", hero.data.title, hero.url, "Listen to the latest episode", true, true) }}
         <div class="ed-actions">
-          <a class="mc-btn mc-btn-primary" href="{{ hero.url }}#listen">Listen to this message</a>
-          <button type="button" class="mc-btn mc-btn-secondary" data-listen-open aria-haspopup="dialog" aria-controls="mcListen" aria-expanded="false">Choose a podcast app</button>
+          <a class="mc-btn mc-btn-primary feed-fallback" href="{{ hero.url }}#listen">Listen to this message</a>
+          <a class="mc-btn mc-btn-primary needs-feed" href="/podcast/">Explore all episodes</a>
+          <a class="mc-btn mc-btn-secondary feed-fallback" href="/podcast/">Explore all episodes</a>
+          <button type="button" class="mc-btn mc-btn-secondary" data-listen-open aria-haspopup="dialog" aria-controls="mcListen" aria-expanded="false">Choose your platform</button>
         </div>
       </div>
     </div>
@@ -235,5 +239,6 @@ permalink: /index.html
 </main>
 {% include "site-footer.njk" %}
 <script src="/assets/js/site-nav.js" defer></script>
+<script src="/assets/js/mc-player.js" defer></script>
 </body>
 </html>

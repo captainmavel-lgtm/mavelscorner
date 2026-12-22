@@ -20,6 +20,9 @@ module.exports = function(eleventyConfig) {
     });
   });
   
+  eleventyConfig.addFilter("pluck", (arr, key) => arr.filter((x) => x.available !== false).map((x) => x[key]));
+  eleventyConfig.addFilter("approved", (arr) => arr.filter((x) => x.data.approved === true));
+  eleventyConfig.addFilter("upcoming", (arr) => { const t = new Date().toISOString().slice(0, 10); return arr.filter((x) => new Date(x.data.event_date).toISOString().slice(0, 10) >= t).sort((a, b) => new Date(a.data.event_date) - new Date(b.data.event_date)); });
   eleventyConfig.addFilter("skip", (array, n) => array.slice(n));
   eleventyConfig.addFilter("truncate", (str, len) =>
     str && str.length > len ? str.slice(0, len) + "…" : str

@@ -15,8 +15,8 @@
   {
    "key": "podcast",
    "label": "Podcast",
-   "listen": true,
-   "icon": "podcast"
+   "icon": "podcast",
+   "url": "/podcast/"
   },
   {
    "key": "prayer",
@@ -45,6 +45,10 @@
   {
    "label": "Blog",
    "url": "/blog/"
+  },
+  {
+   "label": "Podcast",
+   "url": "/podcast/"
   },
   {
    "label": "Prayer Request",

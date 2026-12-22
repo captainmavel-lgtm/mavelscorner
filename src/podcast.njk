@@ -1,0 +1,88 @@
+---
+permalink: /podcast/index.html
+---
+{%- from "ed-macros.njk" import meta -%}
+{%- from "player-macros.njk" import player -%}
+{%- set all = collections.post | newestFirst -%}
+{%- set newest = all[0] -%}
+{%- set navActive = "podcast" -%}
+{%- set pageTitle = "The Mavel's Corner Podcast: Faith You Can Listen To" -%}
+{%- set pageDesc = "Faith you can listen to. Encouragement for the moments when you need a reminder that God has not forgotten you. Listen to Mavel's Corner on Spotify, Apple Podcasts, Amazon Music, YouTube Music, Audible, iHeartRadio and Deezer." -%}
+{%- set pageUrl = "/podcast/" -%}
+{%- set ogImage = "https://mavelscorner.blog/images/brand/podcast-cover-960.jpg" -%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{% include "ed-head.njk" %}
+<script type="application/ld+json">
+{{ { "@context": "https://schema.org", "@type": "PodcastSeries", "name": "Mavel's Corner", "url": "https://mavelscorner.blog/podcast/", "description": "A faith based podcast for young adults and millennials exploring faith, hope and the beauty of second chances with God.", "image": "https://mavelscorner.blog/images/brand/podcast-cover-960.jpg", "inLanguage": "en", "author": { "@type": "Person", "name": "Emmanuel Avleshie" }, "publisher": { "@type": "Organization", "name": "Mavel's Corner", "url": "https://mavelscorner.blog/" }, "sameAs": (platforms | pluck("url")) } | dump | safe }}
+</script>
+</head>
+<body class="ed">
+{% include "site-header.njk" %}
+<main id="mc-content" class="ed-main">
+
+<section class="pg-hero ed-navy ed-grain on-dark mc-on-dark" data-feed-host aria-labelledby="pod-title">
+  <div class="ed-wrap pg-hero-grid">
+    <div class="pg-cover"><img src="/images/brand/podcast-cover-960.jpg" srcset="/images/brand/podcast-cover-480.jpg 480w, /images/brand/podcast-cover-960.jpg 960w" sizes="(min-width: 1024px) 40vw, (min-width: 768px) 320px, 80vw" width="960" height="960" alt="The Mavel's Corner podcast cover artwork" fetchpriority="high" decoding="async"></div>
+    <div class="pg-hero-copy">
+      <p class="mc-eyebrow">The Mavel's Corner Podcast</p>
+      <h1 class="pg-title" id="pod-title">Faith you can listen to.</h1>
+      <p class="pg-lead">Encouragement for the moments when you need a reminder that God has not forgotten you.</p>
+      <div class="ed-actions">
+        <a class="mc-btn mc-btn-primary needs-feed" href="#latest">Listen to the latest episode</a>
+        <a class="mc-btn mc-btn-primary feed-fallback" href="{{ newest.url }}#listen">Listen to the newest message</a>
+        <button type="button" class="mc-btn mc-btn-secondary" data-listen-open aria-haspopup="dialog" aria-controls="mcListen" aria-expanded="false">Choose your platform</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="pg-section pg-latest" id="latest" data-feed-host aria-labelledby="latest-title">
+  <div class="ed-wrap pg-narrow">
+    <p class="mc-eyebrow">Latest episode</p>
+    <h2 class="mc-section-heading" id="latest-title"><a href="{{ newest.url }}" data-feed-link data-feed-title>{{ newest.data.title }}</a></h2>
+    <p class="ed-meta"><span data-feed-date>{{ newest.data.date | readableDate }}</span><span class="needs-feed" hidden data-feed-dur></span></p>
+    <div class="pg-player">
+      {{ player("podcast-latest", "feed", newest.data.title, newest.url, "Listen now", false) }}
+      <p class="feed-fallback pg-note">The player is not available right now. <a class="mc-link" href="{{ newest.url }}#listen">Listen on the article page</a> instead.</p>
+    </div>
+    <p class="pg-more"><a class="mc-link" href="{{ newest.url }}" data-feed-link>Read the article</a></p>
+  </div>
+</section>
+
+<section class="pg-section pg-platforms ed-cream" aria-labelledby="where-title">
+  <div class="ed-wrap pg-narrow pg-center">
+    <p class="mc-eyebrow">Subscribe</p>
+    <h2 class="mc-section-heading" id="where-title">Choose where to listen</h2>
+    <p class="pg-intro">Follow Mavel's Corner in your favourite podcast app and new episodes will find you.</p>
+    {% include "platform-tiles.njk" %}
+  </div>
+</section>
+
+<section class="pg-section" aria-labelledby="archive-title">
+  <div class="ed-wrap pg-narrow">
+    <p class="mc-eyebrow">Every message</p>
+    <h2 class="mc-section-heading" id="archive-title">All episodes</h2>
+    <p class="pg-intro">Each message is an article you can read or listen to. Open one and press play.</p>
+    <ol class="pg-archive">
+      {%- for p in all %}
+      <li class="pg-ep">
+        <div class="pg-ep-main">
+          <p class="mc-category">{{ p.data.category }}</p>
+          <h3 class="pg-ep-title"><a href="{{ p.url }}">{{ p.data.title }}</a></h3>
+          <p class="ed-meta"><time datetime="{{ p.date.toISOString() }}">{{ p.data.date | readableDate }}</time></p>
+        </div>
+        <a class="mc-btn mc-btn-secondary pg-ep-btn" href="{{ p.url }}#listen" aria-label="Listen to {{ p.data.title }}">Listen</a>
+      </li>
+      {%- endfor %}
+    </ol>
+  </div>
+</section>
+
+</main>
+{% include "site-footer.njk" %}
+<script src="/assets/js/site-nav.js" defer></script>
+<script src="/assets/js/mc-player.js" defer></script>
+</body>
+</html>

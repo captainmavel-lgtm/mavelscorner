@@ -1,0 +1,32 @@
+{# Shared listening player markup. Wired by assets/js/mc-player.js, styled by assets/css/player.css.
+   mode "article": the audio is prepared the first time someone presses play (the existing read aloud service).
+   mode "feed": the latest episode is read from the podcast feed in the browser. #}
+{%- macro player(id, mode, title, page, label, dark, noplatforms) -%}
+<section class="mcp{% if dark %} mcp-dark{% endif %}" data-mc-player data-mode="{{ mode }}" data-state="idle" data-id="{{ id }}" data-title="{{ title }}" data-page="{{ page }}" aria-label="{{ label }}">
+  <div class="mcp-main">
+    <button type="button" class="mcp-play" data-act="play" aria-label="Play {{ title }}">
+      <svg class="mcp-i mcp-i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg>
+      <svg class="mcp-i mcp-i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>
+      <svg class="mcp-i mcp-i-wait" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke-width="2.5" stroke-dasharray="40 14" stroke-linecap="round"/></svg>
+    </button>
+    <div class="mcp-body">
+      <p class="mcp-label">{{ label }}</p>
+      <div class="mcp-seekrow" data-needs-src>
+        <span class="mcp-time" data-el="cur">0:00</span>
+        <input type="range" class="mcp-seek" data-el="seek" min="0" max="100" step="0.1" value="0" aria-label="Seek through the audio">
+        <span class="mcp-time" data-el="dur">0:00</span>
+      </div>
+      <p class="mcp-status" data-el="status" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+  <div class="mcp-tools">
+    <div class="mcp-tools-left" data-needs-src>
+      <button type="button" class="mcp-tool" data-act="back" aria-label="Back 15 seconds"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5V2L7.5 6 12 10V7a6 6 0 1 1-6 6H4a8 8 0 1 0 8-8z"/></svg><span>15</span></button>
+      <button type="button" class="mcp-tool" data-act="fwd" aria-label="Forward 15 seconds"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5V2l4.5 4L12 10V7a6 6 0 1 0 6 6h2a8 8 0 1 1-8-8z"/></svg><span>15</span></button>
+      <button type="button" class="mcp-tool mcp-speed" data-act="speed" aria-label="Playback speed 1 times. Change speed">1x</button>
+      <a class="mcp-tool mcp-dl" data-el="download" href="#" target="_blank" rel="noopener" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0 4-4m-4 4-4-4M5 19h14" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Download</span></a>
+    </div>
+    {% if not noplatforms %}<button type="button" class="mcp-platforms" data-listen-open aria-haspopup="dialog" aria-controls="mcListen" aria-expanded="false">Choose a podcast app</button>{% endif %}
+  </div>
+</section>
+{%- endmacro -%}

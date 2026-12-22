@@ -24,6 +24,7 @@
       <h2 class="mc-footer-h" id="mcFootExplore">Explore</h2>
       <ul>
         {%- for l in navigation.explore %}<li><a href="{{ l.url }}">{{ l.label }}</a></li>{%- endfor %}
+        {%- for l in resources.nav %}<li><a href="{{ l.url }}">{{ l.label }}</a></li>{%- endfor %}
       </ul>
     </nav>
 

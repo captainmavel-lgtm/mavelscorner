@@ -153,3 +153,28 @@ The seven podcast platform buttons in the listening menu are fully rounded pills
 - One height for every platform: 64px on phones, 68px from 768px. Logos are sized per platform with `--lw` and `--lh` so they stay inside the rounded ends.
 - Two columns on phone, tablet and desktop, the last pill centred. One column under 340px.
 - The small arrow in the corner was removed. The whole pill is the link and opens in a new tab.
+
+## Phase 3: podcast, supporting pages and resources
+
+### Listening
+- Platform data: `src/_data/platforms.json` (name, url, logo, accessible label, order, available). Both the listening menu and the podcast page render it through `src/_includes/platform-tiles.njk`. Set `available` to false to hide a platform.
+- The listening menu (`Choose where to listen`) is one shared dialog in `site-header.njk`: bottom sheet on phones, centred panel on tablets, two column split on desktop. It is opened by any element with `data-listen-open` (header, podcast page, players, footer). Escape, focus trap, focus return and scroll lock live in `site-nav.js`.
+- Player markup: `_includes/player-macros.njk`. Behaviour: `assets/js/mc-player.js`. Styles: `assets/css/player.css`.
+- One audio element serves every player on a page, so only one source plays at a time and the compact bar uses the same playback (no restart).
+- Modes: `article` prepares audio on first play through the existing `generate-audio` function (cached in R2, unchanged hosting). `feed` reads the newest episode from `/.netlify/functions/latest-episode` (a small function that reads the podcast feed function and returns JSON).
+- Controls appear only when they work: seek, skip 15 seconds, speed and download appear once audio is loaded. Audio never autoplays.
+- Compact player: appears when playback has started and the full player has scrolled out of view. Bottom bar on phones (safe area aware), small floating card at 768px and above. Closing it stops the audio.
+- Limitation: playback does not continue across page loads, because the site is multi page and is not turned into a single page app.
+- No RSS on the public website (Emmanuel's decision, 2026-12-22): no feed link, no `rel="alternate"` head tag, no `/feed.xml`, no feed address in any page or script. Do not add them back. The podcast feed function `podcast-feed.js` stays exactly as it is, because the podcast apps read it, and robots.txt must not block `/.netlify/`.
+- Limitation: the feed only holds a duration for episodes that have saved metadata, so durations show once the audio file loads.
+
+### Pages
+- `/podcast/`: hero with cover, latest episode player, platforms, archive of every article with a Listen link. If the latest episode cannot be loaded the page falls back to a link to the newest article.
+- About, Prayer and Contact use the shared head, header and footer (`ed-head.njk`) and `assets/css/pages.css`.
+- Prayer form: same Formspree address and field names as before. Validation messages are now inline and announced.
+- Contact: there was no contact form before, so none was added. Options are email, WhatsApp, prayer and social links.
+
+### Resource pages
+- `src/_data/resources.js` decides which pages exist. Devotionals, ebooks and quotes need 2 items, events need 1 upcoming event, testimonies need 1 item with "Approved for the website" switched on in the CMS.
+- Pages that do not qualify are not built, so they are not in the sitemap or navigation. Live ones are added to the footer Explore list.
+- Testimonies are never built as separate pages, and `testimonies.json` lists approved stories only.

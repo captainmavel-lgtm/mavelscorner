@@ -1,0 +1,17 @@
+{# The platform list, shared by the listening menu and the podcast page. Data: _data/platforms.json #}
+{%- macro ic(d, cls) -%}<svg class="mc-icon {{ cls }}" viewBox="0 0 24 24" aria-hidden="true" focusable="false">{{ d | safe }}</svg>{%- endmacro -%}
+<ul class="mc-tiles">
+        {%- for p in platforms | sort(false, false, "order") %}{% if p.available %}
+        <li class="mc-tile-item">
+          <a class="mc-tile{% if p.tone == 'dark' %} mc-tile-dark{% endif %}" href="{{ p.url }}" target="_blank" rel="noopener noreferrer" aria-label="{{ p.label }}" data-platform="{{ p.name | lower | replace(' ', '-') }}">
+            {%- if p.badge %}
+            <img class="mc-tile-badge" src="{{ p.badge }}" alt="{{ p.name }}" loading="lazy" decoding="async">
+            {%- else %}
+            <span class="mc-tile-mark">{{ p.icon | safe }}</span><span class="mc-tile-name">{{ p.name }}</span>
+            {%- endif %}
+            <span class="mc-sr"> (opens in a new tab)</span>
+            {{ ic(icons.arrow, "mc-tile-go") }}
+          </a>
+        </li>
+        {% endif %}{%- endfor %}
+      </ul>

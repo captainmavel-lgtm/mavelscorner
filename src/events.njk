@@ -1,0 +1,28 @@
+---
+layout: resource.njk
+eleventyExcludeFromCollections: true
+eyebrow: Gather with us
+heading: Events
+intro: Upcoming gatherings from Mavel's Corner.
+pageTitle: "Events | Mavel's Corner: Faith. Hope. Second Chances."
+pageDesc: "Upcoming events from Mavel's Corner. See dates, times and how to join."
+pageUrl: /events/
+---
+<div class="ed-wrap pg-narrow" style="padding-bottom:clamp(56px,8vw,112px)">
+  <ul class="ab-list" style="list-style:none">
+  {%- for e in collections.event | upcoming %}
+    <li class="ab-nonum">
+      <div><p class="rs-date"><time datetime="{{ e.data.event_date }}">{{ e.data.event_date | readableDate }}</time></p>{% if e.data.start_time %}<p>{{ e.data.start_time }}{% if e.data.end_time %} to {{ e.data.end_time }}{% endif %}</p>{% endif %}</div>
+      <div>
+        <h2 style="margin:0 0 8px;font:700 1.375rem/1.25 var(--mc-font)">{{ e.data.title }}</h2>
+        {% if e.data.event_type %}<p class="mc-category">{{ e.data.event_type }}</p>{% endif %}
+        {% if e.data.location %}<p>{{ e.data.location }}</p>{% endif %}
+        <p>{{ e.data.cost_type | default("Free") }}{% if e.data.cost_amount %}, {{ e.data.cost_amount }}{% endif %}</p>
+        {{ e.templateContent | safe }}
+        {% if e.data.registration_link %}<p><a class="mc-btn mc-btn-primary" href="{{ e.data.registration_link }}" target="_blank" rel="noopener noreferrer">Register<span class="mc-sr"> (opens in a new tab)</span></a></p>{% endif %}
+        {% if e.data.virtual_link %}<p><a class="mc-link" href="{{ e.data.virtual_link }}" target="_blank" rel="noopener noreferrer">Join online<span class="mc-sr"> (opens in a new tab)</span></a></p>{% endif %}
+      </div>
+    </li>
+  {%- endfor %}
+  </ul>
+</div>
