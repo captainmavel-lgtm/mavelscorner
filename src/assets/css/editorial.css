@@ -155,7 +155,7 @@ a.ed-card-art:hover img, a.ed-feat-art:hover img { transform: scale(1.03); }
 .ed-picks { list-style: none; margin: 0; padding: 0; counter-reset: pick; border-top: 1px solid var(--mc-border); }
 .ed-pick { border-bottom: 1px solid var(--mc-border); }
 .ed-pick a { display: grid; grid-template-columns: auto 1fr auto; gap: 0 clamp(16px, 3vw, 40px); align-items: baseline; padding-block: clamp(18px, 2.4vw, 32px); text-decoration: none; min-height: 44px; }
-.ed-pick-no { font: 500 clamp(2rem, 1.2rem + 3vw, 3.5rem)/1 var(--mc-font-serif); color: var(--mc-gold); font-style: italic; min-width: 1.6em; }
+.ed-pick-no { font: 500 clamp(2rem, 1.2rem + 3vw, 3.5rem)/1 var(--mc-font-serif); color: var(--mc-gold-dark); font-style: italic; min-width: 1.6em; }
 .ed-pick-main { display: grid; gap: 6px; }
 .ed-pick-title { font: 700 clamp(1.125rem, 1rem + .9vw, 1.75rem)/1.25 var(--mc-font); letter-spacing: -.015em; color: var(--mc-navy); text-wrap: balance; }
 .ed-pick-ref { font: italic 500 1.125rem/1.3 var(--mc-font-serif); color: var(--mc-gold-dark); }
