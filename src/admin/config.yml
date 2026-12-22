@@ -337,6 +337,12 @@ collections:
         widget: "string"
         hint: "Whose testimony this is, For example, Sarah M."
 
+      - label: "Approved for the website"
+        name: "approved"
+        widget: "boolean"
+        default: false
+        hint: "Turn on only when this person has agreed to share their story publicly. Until then it stays hidden."
+
       - label: "Body"
         name: "body"
         widget: "markdown"

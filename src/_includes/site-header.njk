@@ -79,28 +79,14 @@
     <div class="mc-listen-hero">
       <img class="mc-listen-art" src="/images/brand/podcast-cover-480.jpg" srcset="/images/brand/podcast-cover-480.jpg 480w, /images/brand/podcast-cover-960.jpg 960w" sizes="(min-width: 900px) 260px, 112px" alt="Mavel's Corner podcast artwork" width="480" height="480">
       <div class="mc-listen-intro">
-        <span class="mc-eyebrow mc-eyebrow-gold">The podcast</span>
-        <h2 class="mc-listen-title" id="mcListenTitle">Listen to Mavel's Corner</h2>
+        <span class="mc-eyebrow mc-eyebrow-gold">Mavel's Corner podcast</span>
+        <h2 class="mc-listen-title" id="mcListenTitle">Choose where to listen</h2>
         <p class="mc-listen-sub">Faith, hope and second chances. Wherever you are.</p>
       </div>
     </div>
     <div class="mc-listen-body">
-      <p class="mc-listen-kicker">Choose your app</p>
-      <ul class="mc-tiles">
-        {%- for p in platforms %}
-        <li class="mc-tile-item">
-          <a class="mc-tile{% if p.tone == 'dark' %} mc-tile-dark{% endif %}" href="{{ p.url }}" target="_blank" rel="noopener noreferrer" data-platform="{{ p.name | lower | replace(' ', '-') }}">
-            {%- if p.badge %}
-            <img class="mc-tile-badge" src="{{ p.badge }}" alt="{{ p.name }}" loading="lazy" decoding="async">
-            {%- else %}
-            <span class="mc-tile-mark">{{ p.icon | safe }}</span><span class="mc-tile-name">{{ p.name }}</span>
-            {%- endif %}
-            <span class="mc-sr"> (opens in a new tab)</span>
-            {{ ic(icons.arrow, "mc-tile-go") }}
-          </a>
-        </li>
-        {%- endfor %}
-      </ul>
+      <p class="mc-listen-kicker">Podcast apps</p>
+      {% include "platform-tiles.njk" %}
     </div>
   </div>
 </div>

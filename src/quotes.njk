@@ -1,0 +1,29 @@
+---
+layout: resource.njk
+eleventyExcludeFromCollections: true
+eyebrow: Words to hold
+heading: Quotes
+intro: Words of faith and encouragement to read slowly and share.
+pageTitle: "Quotes | Mavel's Corner: Faith. Hope. Second Chances."
+pageDesc: "Quotes of faith and encouragement from Mavel's Corner. Read, reflect and share."
+pageUrl: /quotes/
+---
+<div class="ed-wrap pg-narrow" style="padding-bottom:clamp(56px,8vw,112px)">
+{%- for q in collections.quote | newestFirst %}
+  <figure class="rs-quote">
+    <p>{{ q.data.quote_text }}</p>
+    <footer>
+      <span>{{ q.data.author }}</span>
+      <button type="button" class="mc-btn mc-btn-secondary" data-share-quote>Copy to share</button>
+      <a class="mc-btn mc-btn-secondary" href="https://wa.me/?text={{ ('"' + q.data.quote_text + '" ' + q.data.author + ' mavelscorner.blog/quotes/') | urlencode }}" target="_blank" rel="noopener noreferrer">Share on WhatsApp<span class="mc-sr"> (opens in a new tab)</span></a>
+    </footer>
+  </figure>
+{%- endfor %}
+</div>
+<script>
+document.querySelectorAll('[data-share-quote]').forEach(function (b) {
+  b.addEventListener('click', function () {
+    navigator.clipboard.writeText(b.closest('figure').querySelector('p').textContent + ' ' + b.closest('footer').querySelector('span').textContent + ' mavelscorner.blog/quotes/').then(function () { var o = b.textContent; b.textContent = 'Copied'; setTimeout(function () { b.textContent = o; }, 2000); });
+  });
+});
+</script>

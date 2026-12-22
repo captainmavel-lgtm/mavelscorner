@@ -1,0 +1,24 @@
+---
+layout: resource.njk
+eleventyExcludeFromCollections: true
+eyebrow: To keep and share
+heading: Ebooks
+intro: Free reading to download and keep.
+pageTitle: "Ebooks | Mavel's Corner: Faith. Hope. Second Chances."
+pageDesc: "Download free ebooks from Mavel's Corner, written to bring hope, faith and encouragement."
+pageUrl: /ebooks/
+---
+<div class="ed-wrap" style="padding-bottom:clamp(56px,8vw,112px)">
+  <div class="rs-grid">
+  {%- for b in collections.ebook | newestFirst %}
+    <article class="rs-item">
+      {% if b.data.cover_image %}<div class="rs-cover"><img src="{{ b.data.cover_image }}" alt="Cover of {{ b.data.title }}" loading="lazy" decoding="async"></div>{% endif %}
+      {% if b.data.category %}<p class="mc-category">{{ b.data.category }}</p>{% endif %}
+      <h2>{{ b.data.title }}</h2>
+      {% if b.data.author %}<p>By {{ b.data.author }}</p>{% endif %}
+      {{ b.templateContent | safe }}
+      {% if b.data.ebook_file and (b.data.price_type == "Free" or not b.data.price_type) %}<p><a class="mc-btn mc-btn-primary" href="{{ b.data.ebook_file }}" download>Download free ebook</a></p>{% endif %}
+    </article>
+  {%- endfor %}
+  </div>
+</div>

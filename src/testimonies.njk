@@ -1,0 +1,19 @@
+---
+layout: resource.njk
+eleventyExcludeFromCollections: true
+eyebrow: Stories of grace
+heading: Testimonies
+intro: Real stories of God meeting people where they are, shared with permission.
+pageTitle: "Testimonies | Mavel's Corner: Faith. Hope. Second Chances."
+pageDesc: "Stories of faith, hope and second chances shared with permission by the Mavel's Corner community."
+pageUrl: /testimonies/
+---
+<div class="ed-wrap" style="padding-bottom:clamp(56px,8vw,112px)">
+{%- for t in collections.testimony | approved | newestFirst %}
+  <article class="rs-story" style="margin-block:var(--mc-space-12)">
+    <p class="rs-date">{{ t.data.person_name }}</p>
+    <h2 class="mc-section-heading">{{ t.data.title }}</h2>
+    {{ t.templateContent | safe }}
+  </article>
+{%- endfor %}
+</div>

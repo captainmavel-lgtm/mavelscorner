@@ -1,0 +1,21 @@
+---
+layout: resource.njk
+eleventyExcludeFromCollections: true
+eyebrow: A quiet reading
+heading: Devotionals
+intro: A short reading and a Scripture to carry with you today.
+pageTitle: "Devotionals | Mavel's Corner: Faith. Hope. Second Chances."
+pageDesc: "Short devotional readings with Scripture from Mavel's Corner. Pause, read and carry a verse with you today."
+pageUrl: /devotionals/
+---
+{%- set list = collections.devotional | newestFirst -%}
+<div class="ed-wrap pg-narrow" style="padding-bottom:clamp(56px,8vw,112px)">
+{%- for d in list %}
+  <article class="rs-story" style="margin-block:var(--mc-space-12)" aria-labelledby="dev-{{ loop.index }}">
+    <p class="rs-date"><time datetime="{{ d.date.toISOString() }}">{{ d.data.date | readableDate }}</time></p>
+    <h2 class="mc-section-heading" id="dev-{{ loop.index }}">{{ d.data.title }}</h2>
+    {% if d.data.scripture_text %}<figure class="ed-article-verse"><p>{{ d.data.scripture_text }}</p><cite>{{ d.data.scripture | ref }}</cite></figure>{% endif %}
+    {{ d.templateContent | safe }}
+  </article>
+{%- endfor %}
+</div>
