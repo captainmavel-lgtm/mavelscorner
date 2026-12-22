@@ -13,6 +13,28 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ "src/*.png": "/" });
   eleventyConfig.addPassthroughCopy({ "src/*.webmanifest": "/" });
 
+
+  /* ── Cache busting ─────────────────────────────────────────
+     Every CSS, script and brand image address in the built pages gets ?v=<hash of the file>,
+     so a changed file always has a new address and old copies are never reused.
+     Uploads from the CMS (/images/uploads) are not touched. */
+  const crypto = require("crypto");
+  const hashCache = {};
+  const fileHash = (urlPath) => {
+    if (!(urlPath in hashCache)) {
+      const f = path.join("src", urlPath);
+      hashCache[urlPath] = fs.existsSync(f) ? crypto.createHash("sha1").update(fs.readFileSync(f)).digest("hex").slice(0, 10) : null;
+    }
+    return hashCache[urlPath];
+  };
+  eleventyConfig.addTransform("assetVersion", function (content, outputPath) {
+    if (!outputPath || !outputPath.endsWith(".html")) return content;
+    return content.replace(/(?<=["'\s,(])(\/(?:assets\/(?:css|js)|images\/brand(?:\/platforms)?)\/[A-Za-z0-9._-]+\.(?:css|js|png|jpg|webp|svg))(?![?\w])/g, (m, p) => {
+      const h = fileHash(p);
+      return h ? p + "?v=" + h : m;
+    });
+  });
+
   eleventyConfig.addFilter("readableDate", (dateObj) => {
     const d = new Date(dateObj);
     return d.toLocaleDateString("en-GB", {

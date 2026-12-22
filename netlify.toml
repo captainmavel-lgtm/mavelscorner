@@ -18,14 +18,16 @@
     Access-Control-Allow-Origin  = "*"
     Access-Control-Allow-Headers = "Content-Type"
 
-# Speed: long browser caching for images and fonts (file names rarely change),
-# a short cache with revalidation for the shared CSS and JS.
-[[headers]]
-  for = "/images/*"
-  [headers.values]
-    Cache-Control = "public, max-age=2592000, stale-while-revalidate=86400"
-
+# Speed: the shared CSS, scripts and brand images are requested with ?v=<hash of the file>
+# (added at build time in .eleventy.js), so they can be cached for a year and a change
+# always arrives under a new address. CMS uploads (/images/uploads) and everything else
+# keep Netlify's default of checking with the server every time.
 [[headers]]
   for = "/assets/*"
   [headers.values]
-    Cache-Control = "public, max-age=3600, stale-while-revalidate=86400"
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/images/brand/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
