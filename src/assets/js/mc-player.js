@@ -251,7 +251,7 @@
         if (host) {
           host.querySelectorAll('[data-feed-title]').forEach(function (n) { n.textContent = card.title; });
           host.querySelectorAll('[data-feed-link]').forEach(function (n) { if (card.page) n.href = new URL(card.page, location.href).pathname; });
-          host.querySelectorAll('[data-feed-date]').forEach(function (n) { if (ep.date) n.textContent = new Date(ep.date).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }); });
+          host.querySelectorAll('[data-feed-date]').forEach(function (n) { if (ep.date) n.textContent = new Date(ep.date).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }); });
           host.querySelectorAll('[data-feed-dur]').forEach(function (n) { if (ep.duration) { n.textContent = ep.duration + ' listen'; n.hidden = false; } });
           host.classList.add('feed-ready');
         }
