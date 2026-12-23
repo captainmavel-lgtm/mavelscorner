@@ -12,6 +12,7 @@ excerpt: There are things God releases only in the wrestling. Not because He is
   withholding them to be cruel, but because some blessings are only given to
   people who have decided they want them badly enough to stay in the fight.
 tags: []
+featured_image: /images/uploads/026-wrestle-god-for-the-blessing.webp
 ---
 Jacob had a problem and he knew it. His brother Esau wanted to kill him and that was not an exaggeration or a family disagreement that had been blown out of proportion. Years earlier, Jacob had deceived his blind father, Isaac into giving him the blessing that belonged to Esau, and Esau had vowed to kill him for it. Jacob ran away and spent twenty years away from home, working for his uncle Laban, building a family and a life in a place that was never really his. But now God had told him to go back home, and home meant going to meet Esau.
 

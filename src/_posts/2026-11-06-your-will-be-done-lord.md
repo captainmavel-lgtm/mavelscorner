@@ -9,6 +9,7 @@ excerpt: "Praying “Your will be done LORD” is not giving up. Giving up says 
   nothing matters. Surrender says that Someone wiser than me is holding this,
   and I would rather have His outcome than my own. "
 tags: []
+featured_image: /images/uploads/041-your-will-be-done-lord.webp
 ---
 On the night He was betrayed, Jesus crossed the Brook Kidron with His disciples and came to a garden called Gethsemane. Matthew records that He left most of them near the entrance, took Peter and the two sons of Zebedee a little farther in, and began to be sorrowful and deeply distressed. He told those three plainly what was happening within Him, that His soul was exceedingly sorrowful, even to death, and He asked them to stay in that place and watch with Him. 
 

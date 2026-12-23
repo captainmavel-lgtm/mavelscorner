@@ -10,6 +10,7 @@ excerpt: "In Part 1 we said something that might still feel hard to fully
   is calling you somewhere new, but knowing that in your head and knowing what
   to actually do with your hands are two very different things. "
 tags: []
+featured_image: /images/uploads/017-starting-over-is-not-a-failure-it-is-a-calling-part-2.webp
 ---
 In Part 1 we said something that might still feel hard to fully accept. Starting over is not proof that you failed. It is often proof that God is calling you somewhere new, but knowing that in your head and knowing what to actually do with your hands are two very different things. You can believe starting over is a calling and still wake up tomorrow with no idea what your first move should be. That is exactly where this post picks up.
 

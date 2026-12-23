@@ -5,7 +5,7 @@ date: 2026-05-03T23:06:34.871Z
 category: Faith and Discipleship
 scripture: Jeremiah 29:13
 scripture_text: You will seek me and find me when you seek me with all your heart.
-featured_image: /images/uploads/gemini_generated_image_wx7pjuwx7pjuwx7p.png
+featured_image: /images/uploads/003-you-are-not-behind-you-are-being-prepared.webp
 excerpt: When we feel behind, the world offers successful people’s formulas.
   Hard work and discipline matter, but only genuinely seeking God and finding
   Him gives the real answer and peace.

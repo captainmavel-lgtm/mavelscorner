@@ -10,6 +10,7 @@ excerpt: "When Mary and Martha sent word to Jesus that Lazarus was sick, the
   message they sent carried an urgency that is hard to miss. Lord, behold, he
   whom You love is sick. "
 tags: []
+featured_image: /images/uploads/036-in-his-own-time.webp
 ---
 When Mary and Martha sent word to Jesus that Lazarus was sick, the message they sent carried an urgency that is hard to miss. Lord, behold, he whom You love is sick. They used the word love. They were not making a general prayer request. They were reminding Jesus of the relationship, of how close He and Lazarus were, of what that closeness should mean in a crisis, and John's account of what happened next is one of the most quietly startling verses in the Gospels.
 

@@ -6,7 +6,7 @@ scripture: Numbers 23:19 (NKJV)
 scripture_text: '"God is not a man, that He should lie, nor a son of man, that
   He should repent. Has He said, and will He not do? Or has He spoken, and will
   He not make it good?"'
-featured_image: /images/uploads/chatgpt-image-aug-26-2026-12_58_26-am.png
+featured_image: /images/uploads/033-god-is-not-a-man.webp
 excerpt: Why have you been treating God like a person who might change his mind?
   Perhaps, you did not do this consciously nor deliberately, but somewhere
   underneath all the praying and the waiting, there is an assumption that if

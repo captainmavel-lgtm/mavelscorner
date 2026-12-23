@@ -11,6 +11,7 @@ excerpt: God never said you need to have an impressive faith but that little
   everything most people believe about why their prayers feel unanswered and why
   their mountains stay standing.
 tags: []
+featured_image: /images/uploads/031-the-mustard-seed-faith.webp
 ---
 God never said you need to have an impressive faith but that little faith of yours needs to be backed by action.
 
