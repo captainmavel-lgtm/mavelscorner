@@ -373,7 +373,17 @@ header.mc-header nav.mc-nav { display: none; margin-inline: auto; }
 .mc-footer-follow .mc-social { margin-top: var(--mc-space-2); }
 .mc-footer-bottom { padding-top: var(--mc-space-6); display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--mc-space-2) var(--mc-space-6); }
 .mc-footer .mavelog-credit { color: var(--mc-on-navy-muted); opacity: 1; text-decoration: none; }
-.mc-footer .mavelog-brand { background: none; -webkit-text-fill-color: currentColor; animation: none; color: var(--mc-on-navy); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--mc-gold-line); }
+.mc-footer .mavelog-brand {
+  /* Same animated colour sweep as the credit on the agency's other client sites, with the purple and coral lifted slightly so they stay readable on navy */
+  font-weight: 700; text-decoration: none; color: #3BBFA0;
+  background: linear-gradient(90deg, #3BBFA0 0%, #4A9DC4 16%, #9B9BDD 33%, #F07A89 50%, #F5A825 67%, #F47820 83%, #3BBFA0 100%);
+  background-size: 300% auto; -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+  animation: mavelog-sweep 5s linear infinite;
+}
+.mc-footer .mavelog-credit:hover .mavelog-brand, .mc-footer .mavelog-credit:focus-visible .mavelog-brand { animation-duration: 2s; }
+.mc-footer .mavelog-credit:focus-visible { outline: 2px solid var(--mc-gold-soft); outline-offset: 4px; border-radius: 4px; }
+@keyframes mavelog-sweep { from { background-position: 0% center; } to { background-position: 300% center; } }
+@media (prefers-reduced-motion: reduce) { .mc-footer .mavelog-brand { animation: none; background-position: 0% center; } }
 @media (min-width: 768px) {
   .mc-footer { padding-top: var(--mc-space-20); }
   .mc-footer-brand { grid-column: 1; grid-row: 1; }
