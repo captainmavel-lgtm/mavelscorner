@@ -19,9 +19,7 @@ Then He went a little farther still, fell on His face, and prayed. The same Jesu
 
 Two very different requests live inside that single prayer. The first one asks for rescue. The cup He speaks of carries the betrayal, the trial, the beating, the cross, and the full weight of sin that He had never committed. He asks His Father in heaven openly for that cup to pass. The second request hands the decision straight back to His Father, and everything turns on the word nevertheless.
 
-Matthew tells us what followed. Jesus came back to the three disciples and found them sleeping. He went away a second time and prayed, ***“O My Father, if this cup cannot pass away from Me unless I drink it, Your will be done” (Matthew 26:42, NKJV).***
-
-He left them again and prayed a third time, saying the same words. Luke adds that an angel appeared to Him from heaven, strengthening Him. The cup never passed. Heaven sent strength instead of escape, and Jesus rose from that ground and walked toward the men carrying torches and swords.
+Matthew tells us what followed. Jesus came back to the three disciples and found them sleeping. He went away a second time and prayed, ***“O My Father, if this cup cannot pass away from Me unless I drink it, Your will be done” (Matthew 26:42, NKJV).*** He left them again and prayed a third time, saying the same words. Luke adds that an angel appeared to Him from heaven, strengthening Him. The cup never passed. Heaven sent strength instead of escape, and Jesus rose from that ground and walked toward the men carrying torches and swords.
 
 Many of us know how to pray the first half of that prayer. We can ask with everything in us for the healing, the open door, the restored family, the end of a season that has dragged on far longer than we ever expected. The second half costs more. Saying nevertheless means admitting that God may answer in a way we would never choose, and choosing Him anyway.
 
@@ -33,9 +31,7 @@ Surrender never begins with pretending. Jesus did not stand up and announce that
 
 Surrender also rarely happens once. Three times Jesus prayed, and three times He came back to the same conclusion. If you have had to lay the same situation down again this morning after picking it back up last night, you are not failing at faith. You are walking the very path your Saviour walked, and He walked it so that you would know the way.
 
-One more thing deserves saying. The will of God never arrives as a cold decision handed down by a distant ruler. The Father who said no to the request in Gethsemane was the same Father who had spoken over the Jordan that this was His beloved Son in whom He was well pleased.
-
-Love and a hard answer existed inside the same relationship at the same moment. Hold those two together when you read your own situation, because a no from a Father who loves you is nothing like a no from a world that does not.
+One more thing deserves saying. The will of God never arrives as a cold decision handed down by a distant ruler. The Father who said no to the request in Gethsemane was the same Father who had spoken over the Jordan that this was His beloved Son in whom He was well pleased. Love and a hard answer existed inside the same relationship at the same moment. Hold those two together when you read your own situation, because a no from a Father who loves you is nothing like a no from a world that does not.
 
 Years later, the writer of Hebrews looked back at that night and recorded something very easy to miss.
 
@@ -53,8 +49,6 @@ The prayer you gave up on halfway through reached Him. The one you prayed with y
 
 Heaven received all of it and you were not ignored. Jesus went into that garden ahead of you so that your worst night would already carry His footprints, and He came out of it still trusting His Father and He will bring you out too. Whatever cup you are holding, you do not drink it alone, and you will not drink it forever.
 
-Praying “Your will be done LORD” is not giving up. Giving up says that nothing matters. Surrender says that Someone wiser than me is holding this, and I would rather have His outcome than my own.
-
-That prayer carried Jesus through a garden, a trial and a cross, and three days later it carried Him out of a tomb. The same Father is writing your story, and the chapter you are sitting in right now will not be the last one. Keep praying and watch what God does with a surrendered life.
+Praying “Your will be done LORD” is not giving up. Giving up says that nothing matters. Surrender says that Someone wiser than me is holding this, and I would rather have His outcome than my own. That prayer carried Jesus through a garden, a trial and a cross, and three days later it carried Him out of a tomb. The same Father is writing your story, and the chapter you are sitting in right now will not be the last one. Keep praying and watch what God does with a surrendered life.
 
 Today's post was titled Your Will Be Done LORD. Share it with someone close to you now. God bless you!

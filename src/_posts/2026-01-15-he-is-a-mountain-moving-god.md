@@ -11,9 +11,7 @@ scripture_text: Nothing will be impossible for you.
 tags: []
 featured_image: /images/uploads/002-he-is-a-mountain-moving-god.webp
 ---
-You know that thing you have been praying about for longer than you want to admit? The situation that was supposed to have changed by now. The door that was supposed to have opened. The relationship that was supposed to have been restored, the debt that was supposed to have been cleared, the healing that was supposed to have come.
-
-You have watched other people get their breakthrough. You have sat in rooms where people testified about what God did for them, and you clapped and you celebrated — but somewhere quietly on the inside, a small voice whispered, *"What about me?"*
+You know that thing you have been praying about for longer than you want to admit? The situation that was supposed to have changed by now. The door that was supposed to have opened. The relationship that was supposed to have been restored, the debt that was supposed to have been cleared, the healing that was supposed to have come. You have watched other people get their breakthrough. You have sat in rooms where people testified about what God did for them, and you clapped and you celebrated — but somewhere quietly on the inside, a small voice whispered, *"What about me?"*
 
 I am not going to pretend that question is not real. It is one of the most honest things a person can feel. And if that is where you are today, I want you to know you are in good company — and more than that, you are not forgotten.
 
@@ -28,9 +26,7 @@ Now I want you to sit with this scripture for a moment, because what Jesus is *n
 
 ## Let Me Make This Personal
 
-Maybe you are at a point in your life where you have done everything you were told to do. You got the degree. You applied for the jobs. You kept yourself together even when everything around you was falling apart — and you are still waiting.
-
-Still sleeping in the same room you grew up in. Still watching your bank account say things that make you question your vision. Still wondering if the version of your life you believed God for is ever actually going to materialise.
+Maybe you are at a point in your life where you have done everything you were told to do. You got the degree. You applied for the jobs. You kept yourself together even when everything around you was falling apart — and you are still waiting. Still sleeping in the same room you grew up in. Still watching your bank account say things that make you question your vision. Still wondering if the version of your life you believed God for is ever actually going to materialise.
 
 Maybe your mountain does not even have a name you can put on it neatly. It may be a heaviness — a feeling that your life is not progressing, that the version of yourself you were becoming has gone quiet, and you do not know how to put those broken pieces together again.
 
@@ -70,9 +66,7 @@ What is one small sign that God has been at work in your story even during the s
 
 ##  **A Prayer**
 
-*God, I am tired and I am not going to pretend otherwise. The mountain is still there and some days I genuinely do not know how to keep going. But I choose today to trust You anyway, not because I have it all together but because You have never once let me go.
-
-I believe You remember me. I believe the promise You placed in my heart is still alive. Move in my life, God, in whatever way You see fit, and give me the strength to hold on until I see it in Jesus’ mighty name, Amen.*
+*God, I am tired and I am not going to pretend otherwise. The mountain is still there and some days I genuinely do not know how to keep going. But I choose today to trust You anyway, not because I have it all together but because You have never once let me go. I believe You remember me. I believe the promise You placed in my heart is still alive. Move in my life, God, in whatever way You see fit, and give me the strength to hold on until I see it in Jesus’ mighty name, Amen.*
 
 ## **Your Challenge This Week**
 

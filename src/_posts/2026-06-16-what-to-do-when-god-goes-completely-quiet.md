@@ -47,9 +47,7 @@ Your silent season may be doing the same thing. It is not a pause on your purpos
 
 > *"For the vision is yet for an appointed time; but at the end it will speak, and it will not lie. Though it tarries, wait for it; because it will surely come, it will not tarry."  Habakkuk 2:3 (NKJV)*
 
-Habakkuk wrote this standing at his watchtower, waiting for an answer he had not yet received but God did not rebuke him for asking. God met him in the waiting and gave him a word that has carried countless believers through seasons of silence ever since. That vision of yours that you are carrying, has an appointed time. It is never lost, neither is late nor forgotten.
-
-It is being kept and God has not given up on you. The quiet is not His way of telling you that your story is finished. It is often His way of preparing you for the next chapter, the one that will require more of you than the last one did. Hold on, for your appointed time will show up soon.
+Habakkuk wrote this standing at his watchtower, waiting for an answer he had not yet received but God did not rebuke him for asking. God met him in the waiting and gave him a word that has carried countless believers through seasons of silence ever since. That vision of yours that you are carrying, has an appointed time. It is never lost, neither is late nor forgotten. It is being kept and God has not given up on you. The quiet is not His way of telling you that your story is finished. It is often His way of preparing you for the next chapter, the one that will require more of you than the last one did. Hold on, for your appointed time will show up soon.
 
 ## Something To Think About.
 

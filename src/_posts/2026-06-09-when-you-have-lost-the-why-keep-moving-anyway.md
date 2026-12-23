@@ -11,23 +11,17 @@ excerpt: You have heard all the right things from all the right people and not
 tags: []
 featured_image: /images/uploads/013-when-you-have-lost-the-why-keep-moving-anyway.webp
 ---
-You have heard all the right things from all the right people and not one word of it has landed. You have prayed and felt nothing. You have waited and received nothing and somewhere along the way, you stopped being angry about it.
-
-You stopped feeling much of anything. That quiet numbness, the kind where you are going through the motions of being alive but you cannot actually feel yourself living, that is where you are, and you cannot find a single reason to keep going.
+You have heard all the right things from all the right people and not one word of it has landed. You have prayed and felt nothing. You have waited and received nothing and somewhere along the way, you stopped being angry about it. You stopped feeling much of anything. That quiet numbness, the kind where you are going through the motions of being alive but you cannot actually feel yourself living, that is where you are, and you cannot find a single reason to keep going.
 
 I am not going to pretend that sentence is easy to sit with. It is not but I want you to know that I am not afraid of it, and neither is God.
 
-There is a man in Scripture who arrived at this exact place and his name was Job. He had not done anything wrong, he had not drifted from God or made a catastrophic choice.
-
-He had simply lost everything, his children, his livelihood, his health, the goodwill of the people closest to him, and in the middle of all of it, he sat in silence for seven days because the people around him could see that his grief was too heavy for words. When he finally opened his mouth, he did not ask for answers. He said this:
+There is a man in Scripture who arrived at this exact place and his name was Job. He had not done anything wrong, he had not drifted from God or made a catastrophic choice. He had simply lost everything, his children, his livelihood, his health, the goodwill of the people closest to him, and in the middle of all of it, he sat in silence for seven days because the people around him could see that his grief was too heavy for words. When he finally opened his mouth, he did not ask for answers. He said this:
 
 > *"Why did I not die at birth? Why did I not perish when I came from the womb?”  Job 3:11*
 
 Job was not being theatrical. He was not declaring his pain for sympathy. He was simply telling the truth about where he was, and he was telling it directly to God. That is one of the most remarkable things about this book of Scripture. God did not shut down his words neither did He correct Job for asking the question. He let the question stand, because He knew Job needed to say it before anything else could happen.
 
-You are allowed to say it too. Not because saying it makes it true, but because pretending you are fine when you are not has already cost you more than you can afford. You have been carrying the weight of this alone and it is not sustainable.
-
-God already knows where you are. You are not hiding anything from Him but there is something that happens when you stop pretending to be okay and just bring what is real before God, and the good news is, He is ever ready to listen.
+You are allowed to say it too. Not because saying it makes it true, but because pretending you are fine when you are not has already cost you more than you can afford. You have been carrying the weight of this alone and it is not sustainable. God already knows where you are. You are not hiding anything from Him but there is something that happens when you stop pretending to be okay and just bring what is real before God, and the good news is, He is ever ready to listen.
 
 I also want to say something about the people who told you to hold on. Not because they were wrong, but because sometimes holding on feels like the cruelest instruction anyone has ever given you. When everything inside you has run dry and you cannot locate the hope that is supposed to be there, being told to hold on can feel like being handed a rope with no anchor on the other end.
 
@@ -55,9 +49,7 @@ God has not given up on you, not when you had nothing to offer, not when the pra
 
 ## Something To Think About.
 
-When did the numbness start, and is there one honest thing you have been afraid to say out loud because you were not sure God could handle hearing it? If you do not have a reason to keep going today, what would it look like to choose to stay anyway, just for today, without needing to feel anything about it?
-
-Job told God the truth from the centre of his pain and God did not turn away. What would you say to God right now if you were allowed to be completely honest?
+When did the numbness start, and is there one honest thing you have been afraid to say out loud because you were not sure God could handle hearing it? If you do not have a reason to keep going today, what would it look like to choose to stay anyway, just for today, without needing to feel anything about it? Job told God the truth from the centre of his pain and God did not turn away. What would you say to God right now if you were allowed to be completely honest?
 
 ## Prayer.
 

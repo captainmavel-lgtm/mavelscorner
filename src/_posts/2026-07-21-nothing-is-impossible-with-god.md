@@ -16,9 +16,7 @@ That decision felt like wisdom at the time. It felt like maturity. Like you were
 
 > *"For with God nothing will be impossible."  Luke 1:37 (NKJV)*
 
-Angel Gabriel spoke those words to a teenage girl who had just been told she was going to carry the Son of God. Mary had not made this request. She had not petitioned heaven with such a bold prayer. She had simply been going about her life and into the middle of her ordinary day, God inserted the impossible.
-
-The angel's declaration was not a motivational phrase but a statement of God's nature. He does not operate inside the boundaries of what is humanly achievable. He is not limited by what your situation looks like from the outside, by what the doctors said, by what your bank account reads, by how long this has been going on.
+Angel Gabriel spoke those words to a teenage girl who had just been told she was going to carry the Son of God. Mary had not made this request. She had not petitioned heaven with such a bold prayer. She had simply been going about her life and into the middle of her ordinary day, God inserted the impossible. The angel's declaration was not a motivational phrase but a statement of God's nature. He does not operate inside the boundaries of what is humanly achievable. He is not limited by what your situation looks like from the outside, by what the doctors said, by what your bank account reads, by how long this has been going on.
 
 That is not a promise He made only to Mary. That is who God is and who He is does not change depending on the century or the person He is speaking to.
 

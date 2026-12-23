@@ -13,9 +13,7 @@ excerpt: "Abraham bound his son, raised his knife and shortly after, the angel
 tags: []
 featured_image: /images/uploads/037-jehovah-jireh-god-our-provider.webp
 ---
-Abraham bound his son, raised his knife and shortly after, the angel of the Lord called out from heaven and a ram appeared caught in the thicket or bushes behind him, Abraham looked at what God had done and named the place Jehovah Jireh: The Lord Will Provide.
-
-He did not name it for what he had feared, but for what he had witnessed. And even to this day, it is said in Genesis 22:14, "And Abraham called the name of the place, The-LORD-Will-Provide; as it is said to this day, 'In the Mount of the LORD it shall be provided.'"
+Abraham bound his son, raised his knife and shortly after, the angel of the Lord called out from heaven and a ram appeared caught in the thicket or bushes behind him, Abraham looked at what God had done and named the place Jehovah Jireh: The Lord Will Provide. He did not name it for what he had feared, but for what he had witnessed. And even to this day, it is said in Genesis 22:14, "And Abraham called the name of the place, The-LORD-Will-Provide; as it is said to this day, 'In the Mount of the LORD it shall be provided.'"
 
 That moment is not just history, it is a declaration still standing over every season of lack, delay, and uncertainty you will ever face.
 

@@ -34,9 +34,7 @@ And the serpent's strategy in your garden is the same, as it was in Adam and Eve
 
 Think about a young man who felt clearly called by God to something. He stepped out in faith, things did not go according to plan, and now a voice in his head replays every failure as evidence that he was wrong about the calling. Did God really say that about your life? Are you sure that was Him and not just your own ambition? You probably did not hear Him well or you were never meant for that.
 
-Think about a young woman who has come back to God after a season of walking away. She knows in her heart she is forgiven but there is a voice that keeps revisiting her past. Did God really say there is no condemnation for those in Christ?
-
-Because look at what you did. Look at how long you were away. Look at who you were when you were not living for Him. These are not new lies, they are ancient ones wearing a modern face and the answer to them has not changed either.
+Think about a young woman who has come back to God after a season of walking away. She knows in her heart she is forgiven but there is a voice that keeps revisiting her past. Did God really say there is no condemnation for those in Christ? Because look at what you did. Look at how long you were away. Look at who you were when you were not living for Him. These are not new lies, they are ancient ones wearing a modern face and the answer to them has not changed either.
 
 > *"The thief comes only to steal and kill and destroy; I have come that they may have life, and have it to the full."
 > — John 10:10*
@@ -49,9 +47,7 @@ God spoke over you before you were born. He called you known. He called you chos
 
 The enemy has no new material and he has been running the same playbook since Genesis: question God's goodness, reframe His words, make His promises feel like they apply to everyone except you specifically and if that does not work, he reminds you of your failures until you lose your grip on the truth entirely.
 
-Here is the thing about Adam and Eve's story that we do not talk about enough. God came looking for them after the fall. He called out into the garden asking where are you, not because He did not know but because He was giving them a chance to come back to Him.
-
-That is still what He is doing today. He is calling into whatever garden you are hiding in right now, asking where you are, not to condemn you but to come and find you.
+Here is the thing about Adam and Eve's story that we do not talk about enough. God came looking for them after the fall. He called out into the garden asking where are you, not because He did not know but because He was giving them a chance to come back to Him. That is still what He is doing today. He is calling into whatever garden you are hiding in right now, asking where you are, not to condemn you but to come and find you.
 
 > *"Therefore, there is now no condemnation for those who are in Christ Jesus."
 > — Romans 8:1*
@@ -76,14 +72,10 @@ Take a quiet moment with these. Be honest about what you have been hearing.
 
 ## A Prayer For the One Listening to the Wrong Voice
 
-*God, I want to be honest with You about the voices I have been letting speak loudest in my life, and most of them have not been Yours. I have believed things about myself and about Your feelings toward me that I am starting to realise do not line up with Your Word.
-
-Today I am asking You to help me recognise Your voice above every other one. Remind me of who You say I am, not who my failures say I am. I choose to believe that Your words over my life are truer than anything the enemy has whispered in my ear in Jesus mighty name, Amen.*
+*God, I want to be honest with You about the voices I have been letting speak loudest in my life, and most of them have not been Yours. I have believed things about myself and about Your feelings toward me that I am starting to realise do not line up with Your Word. Today I am asking You to help me recognise Your voice above every other one. Remind me of who You say I am, not who my failures say I am. I choose to believe that Your words over my life are truer than anything the enemy has whispered in my ear in Jesus mighty name, Amen.*
 
 ## Your Challenge This Week
 
 **Write God's voice down and read it back to yourself.**
 
-This week, take one lie you have been believing about yourself or about God's feelings toward you and find the Scripture that directly contradicts it. Write both of them down side by side. The lie on one side. God's Word on the other. Read God's Word out loud over yourself every morning before your day starts.
-
-You are not doing this to conjure a feeling, you are doing it to reorient your mind toward God’s truth concerning His promises over your life. Do this for seven days and pay attention to what starts to shift. The voice you rehearse is the voice that grows. Make sure it is the right one.
+This week, take one lie you have been believing about yourself or about God's feelings toward you and find the Scripture that directly contradicts it. Write both of them down side by side. The lie on one side. God's Word on the other. Read God's Word out loud over yourself every morning before your day starts. You are not doing this to conjure a feeling, you are doing it to reorient your mind toward God’s truth concerning His promises over your life. Do this for seven days and pay attention to what starts to shift. The voice you rehearse is the voice that grows. Make sure it is the right one.

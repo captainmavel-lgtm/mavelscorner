@@ -19,9 +19,7 @@ That feeling is more common than anyone admits and whether it feels like it righ
 
 ## The World Offers Answers That Do Not Last
 
-When we feel behind, the world hands us a list of solutions: work harder, optimise your routine, find a better strategy. Compare yourself to successful people and reverse engineer what they did and to be fair, none of those things are entirely wrong. Hard work matters, likewise discipline but here is what nobody tells you when you are grinding at midnight trying to close the gap between your reality and your goals.
-
-None of those strategies can touch the deeper question underneath the striving. The question is not really how do I get to where I want to be. The real question, the one keeping you up at two in the morning, is: does my life have a purpose, and is that purpose still accessible to me after everything I have been through?
+When we feel behind, the world hands us a list of solutions: work harder, optimise your routine, find a better strategy. Compare yourself to successful people and reverse engineer what they did and to be fair, none of those things are entirely wrong. Hard work matters, likewise discipline but here is what nobody tells you when you are grinding at midnight trying to close the gap between your reality and your goals. None of those strategies can touch the deeper question underneath the striving. The question is not really how do I get to where I want to be. The real question, the one keeping you up at two in the morning, is: does my life have a purpose, and is that purpose still accessible to me after everything I have been through?
 
 **That question does not have a productivity answer. It has only one answer, and that answer is God.**
 
@@ -32,9 +30,7 @@ None of those strategies can touch the deeper question underneath the striving. 
 
 Seeking God is not a religious activity reserved for people who have their lives together. It is not lighting candles and sitting in silence for an hour every morning before a perfectly made cup of coffee. That image of spiritual life is lovely for a social media post and completely disconnected from the reality of most young adults trying to navigate a complicated world.
 
-Seeking God looks like turning to Him first when you get the news that changes everything. It looks like being honest with Him in the car on the way to a job you are not sure about anymore.
-
-It looks like opening His Word not to perform devotion but because you genuinely need something to hold on to today. It looks like telling Him the truth about the comparison and the frustration and the exhaustion, because He already knows and He is not waiting for a sanitised version of your prayers before He responds.
+Seeking God looks like turning to Him first when you get the news that changes everything. It looks like being honest with Him in the car on the way to a job you are not sure about anymore. It looks like opening His Word not to perform devotion but because you genuinely need something to hold on to today. It looks like telling Him the truth about the comparison and the frustration and the exhaustion, because He already knows and He is not waiting for a sanitised version of your prayers before He responds.
 
 Jeremiah 29:13 does not say you will find God when you seek Him perfectly. It says you will find Him when you seek Him with all your heart. That means the whole messy, tired, confused, comparing heart that opened Instagram this morning. He meets that heart. He is not repelled by where you actually are.
 
@@ -64,9 +60,7 @@ None of these shows up on Instagram but all of it matters more than the highligh
 
 The path He makes straight is not always the fastest one but it is the one that gets you where you were actually created to go, fully formed and fully ready, rather than arriving early and unprepared for what was waiting.
 
-Seek Him not as a last resort after everything else has failed, not as a religious duty that earns you better circumstances. Seek Him because He is the only one who knows the full picture of your life and loves you completely within it.
-
-Seek Him because the answers He carries are the only ones that will actually hold when the pressure comes. Seek Him because you are not behind. Know that you are being prepared and what He is preparing you for is worth every day of the process.
+Seek Him not as a last resort after everything else has failed, not as a religious duty that earns you better circumstances. Seek Him because He is the only one who knows the full picture of your life and loves you completely within it. Seek Him because the answers He carries are the only ones that will actually hold when the pressure comes. Seek Him because you are not behind. Know that you are being prepared and what He is preparing you for is worth every day of the process.
 
 ## Something To Think About
 
@@ -80,14 +74,10 @@ Take a quiet moment with these. No performance required. Just honesty.
 
 ## A Prayer For the One Who Feels Stuck
 
-God, I am going to be honest with You. I have been feeling behind and I have been carrying that weight on my own for too long. Today I choose to seek You first, not because I have figured everything out but because I trust that You have.
-
-Help me to stop measuring my progress by everyone else's highlight reel and start trusting the preparation You are doing in me right now. I believe that what You have promised for my life is still on its way. And I choose to keep walking toward it with You. Amen.
+God, I am going to be honest with You. I have been feeling behind and I have been carrying that weight on my own for too long. Today I choose to seek You first, not because I have figured everything out but because I trust that You have. Help me to stop measuring my progress by everyone else's highlight reel and start trusting the preparation You are doing in me right now. I believe that what You have promised for my life is still on its way. And I choose to keep walking toward it with You. Amen.
 
 ## Your Challenge This Week
 
 **Seek before you scroll.**
 
-Every morning this week, before you open any social media app, spend five minutes with God first. It does not have to be structured or long. Talk to Him about the day ahead. Read one verse. Sit quietly for a moment and let Him be the first voice you give your attention to.
-
-Do this for seven days and pay attention to what shifts in how you see your life and your season. God does not compete for your attention. But when He gets it first, everything else tends to find its proper size.
+Every morning this week, before you open any social media app, spend five minutes with God first. It does not have to be structured or long. Talk to Him about the day ahead. Read one verse. Sit quietly for a moment and let Him be the first voice you give your attention to. Do this for seven days and pay attention to what shifts in how you see your life and your season. God does not compete for your attention. But when He gets it first, everything else tends to find its proper size.

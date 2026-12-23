@@ -48,13 +48,9 @@ Notice what else the king said, they were walking around unbound. The ropes that
 
 This is where this story stops being an ancient history and starts being about your life today.
 
-Think about the young woman who just lost her job and does not know how she is going to make rent next month. Think about the young man whose marriage is falling apart in the first year and every conversation with his wife feels like another argument he does not know how to finish.
+Think about the young woman who just lost her job and does not know how she is going to make rent next month. Think about the young man whose marriage is falling apart in the first year and every conversation with his wife feels like another argument he does not know how to finish. Think about the student who gave up a full scholarship to pursue what they believed was a God-given calling and now the calling is not producing anything visible and everyone around them is asking when they are going to do something sensible.
 
-Think about the student who gave up a full scholarship to pursue what they believed was a God-given calling and now the calling is not producing anything visible and everyone around them is asking when they are going to do something sensible.
-
-Those are furnaces. They are real, tthey are consuming and they feel impossible from inside them but here is what the story of Shadrach, Meshach and Abednego declares over every one of those situations: you are not in there alone.
-
-The same Jesus who walked into a physical furnace in Babylon walks into your furnace today. He is not observing your fire from a safe distance. He is in it with you and His very Presence in the fire changes everything about what the fire can and cannot do to you.
+Those are furnaces. They are real, tthey are consuming and they feel impossible from inside them but here is what the story of Shadrach, Meshach and Abednego declares over every one of those situations: you are not in there alone. The same Jesus who walked into a physical furnace in Babylon walks into your furnace today. He is not observing your fire from a safe distance. He is in it with you and His very Presence in the fire changes everything about what the fire can and cannot do to you.
 
 > *"When you pass through the waters, I will be with you; and when you pass through the rivers, they will not sweep over you. When you walk through the fire, you will not be burned; the flames will not set you ablaze."
 > — Isaiah 43:2*
@@ -77,14 +73,10 @@ Take a moment with these questions. Be honest with yourself and with God.
 
 ## A Prayer For the One in the Fire
 
-*God, I will not pretend this is not hard. This season has been one of the most difficult things I have ever faced and some days I have genuinely wondered where You are in the middle of it.
-
-But today I choose to believe what Your Word says: that You are in this fire with me, that You have not left, and that what is meant to destroy me does not get to have the final say. Give me the kind of faith that trusts You even when I cannot see what You are doing. And remind me, in the hardest moments, that I am not in here alone. Amen.*
+*God, I will not pretend this is not hard. This season has been one of the most difficult things I have ever faced and some days I have genuinely wondered where You are in the middle of it. But today I choose to believe what Your Word says: that You are in this fire with me, that You have not left, and that what is meant to destroy me does not get to have the final say. Give me the kind of faith that trusts You even when I cannot see what You are doing. And remind me, in the hardest moments, that I am not in here alone. Amen.*
 
 ## Your Challenge This Week
 
 **Name The Fourth Man in your fire.**
 
-This week, find a quiet moment and write down the specific thing that feels like your furnace right now. Be honest and specific. Then write this underneath it: the fourth man is in here with me. Read Isaiah 43:2 over that situation out loud.
-
-Not because saying it out loud is magic but because there is something powerful about giving voice to a truth that your circumstances are working hard to drown. Let God's Word speak louder than the heat this week. He is already in the fire. You just need to look for Him there.
+This week, find a quiet moment and write down the specific thing that feels like your furnace right now. Be honest and specific. Then write this underneath it: the fourth man is in here with me. Read Isaiah 43:2 over that situation out loud. Not because saying it out loud is magic but because there is something powerful about giving voice to a truth that your circumstances are working hard to drown. Let God's Word speak louder than the heat this week. He is already in the fire. You just need to look for Him there.

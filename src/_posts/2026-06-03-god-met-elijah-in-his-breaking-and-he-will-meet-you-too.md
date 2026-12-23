@@ -12,9 +12,7 @@ excerpt: Nobody around you knew that you kept going to work, answering messages,
 tags: []
 featured_image: /images/uploads/011-god-met-elijah-in-his-breaking-and-he-will-meet-you-too.webp
 ---
-Nobody around you knew that you kept going to work, answering messages, laughing at the right moments, looking completely fine on the outside but somewhere in the quiet, when the weight of everything became too heavy to carry, you folded your hands or bowed your head and asked God to take you.
-
-Not in anger or rebellion but you were just completely tired of life. You were tired in a way that sleep could not touch, and in that moment, leaving this earth felt like the only door that made sense.
+Nobody around you knew that you kept going to work, answering messages, laughing at the right moments, looking completely fine on the outside but somewhere in the quiet, when the weight of everything became too heavy to carry, you folded your hands or bowed your head and asked God to take you. Not in anger or rebellion but you were just completely tired of life. You were tired in a way that sleep could not touch, and in that moment, leaving this earth felt like the only door that made sense.
 
 If that has ever been you, this is not a space for shame. This is a space for honesty and the honest truth is that more people than you know have sat in that exact place, whispering the exact same prayer. The silence around it does not mean you are alone. It means people are afraid to say it out loud. So let us say it out loud today.
 
@@ -23,9 +21,7 @@ The prophet Elijah once sat under a tree and asked God to let him die. He was sp
 > *"It is enough! Now, Lord, take my life, for I am no better than my fathers!" 1 Kings 19:4*
 >
 
-What happens next in that story has always moved something deep in me. God did not rebuke Elijah. He did not lecture him or remind him of how much he still had to do with regards to fulfilling his purpose.
-
-He sent an angel to touch him and give him food and water. After this, he let him rest and then He spoke, not in the earthquake nor  fire but in a still, small voice. God met Elijah in his breaking, not after it and that is Who He is.
+What happens next in that story has always moved something deep in me. God did not rebuke Elijah. He did not lecture him or remind him of how much he still had to do with regards to fulfilling his purpose. He sent an angel to touch him and give him food and water. After this, he let him rest and then He spoke, not in the earthquake nor  fire but in a still, small voice. God met Elijah in his breaking, not after it and that is Who He is.
 
 The world tells you that feeling this way is weakness. Religion sometimes tells you it is sin but neither of those responses is what God gives in Scripture. What the Word shows us is a God who draws near to the broken hearted, who does not despise a crushed spirit, and who is present in the exact places where we feel most unravelled.
 

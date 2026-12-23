@@ -14,9 +14,7 @@ featured_image: /images/uploads/005-have-you-actually-asked-him.webp
 ---
 There is a particular kind of exhaustion that comes from carrying something heavy for a long time without telling anyone. You have been managing it, you have been keeping the pieces together from the outside while quietly falling apart on the inside and if someone asked you how you were doing, you would probably say fine because fine is easier than explaining everything that fine is covering up.
 
-A lot of us do this with God too. We carry our questions and our fears and our unmet longings and we assume He already knows, so there is no point bringing it up.
-
-Sometimes we also assume the request is too small to bother Him with or we assume the thing we want most is the thing we are least likely to receive, so we protect ourselves by never fully asking for it. We hover at the edge of prayer without ever quite stepping into it.
+A lot of us do this with God too. We carry our questions and our fears and our unmet longings and we assume He already knows, so there is no point bringing it up. Sometimes we also assume the request is too small to bother Him with or we assume the thing we want most is the thing we are least likely to receive, so we protect ourselves by never fully asking for it. We hover at the edge of prayer without ever quite stepping into it.
 
 Jesus had something very specific to say about that way of living and it is simpler and more generous than most of us have allowed ourselves to believe.
 
@@ -27,17 +25,13 @@ In Matthew chapter 7, Jesus gives one of the most direct invitations in all of t
 > *"Ask and it will be given to you; seek and you will find; knock and the door will be opened to you. For everyone who asks receives; the one who seeks finds; and to the one who knocks, the door will be opened."
 > — Matthew 7:7 to 8*
 
-Notice that Jesus does not say ask nicely and it might be given to you. He does not say seek if you feel worthy and you will find. He says everyone who asks receives. Everyone who seeks finds. To the one who knocks, the door will be opened. That word everyone is doing a lot of work in that sentence.
-
-It includes you on your worst day. It includes you after the thing you did that you have not forgiven yourself for yet. It includes you in the middle of doubt, in the middle of confusion, in the middle of the season where you are not even sure what you believe anymore.
+Notice that Jesus does not say ask nicely and it might be given to you. He does not say seek if you feel worthy and you will find. He says everyone who asks receives. Everyone who seeks finds. To the one who knocks, the door will be opened. That word everyone is doing a lot of work in that sentence. It includes you on your worst day. It includes you after the thing you did that you have not forgiven yourself for yet. It includes you in the middle of doubt, in the middle of confusion, in the middle of the season where you are not even sure what you believe anymore.
 
 Everyone is not a small word. It is the most generous word Jesus could have chosen, and He chose it deliberately.
 
 ## What It Actually Looks Like to Ask
 
-Here is something worth sitting with. In the original Greek, the words ask, seek and knock are written in a continuous tense. They do not mean do this once and wait. They mean keep asking, keep seeking, keep knocking.
-
-This is an invitation to persistence not because God needs convincing, but because the posture of persistent prayer does something in us. It keeps us oriented toward Him. It keeps us from closing up and going silent. It keeps the conversation open even when the answer has not arrived yet.
+Here is something worth sitting with. In the original Greek, the words ask, seek and knock are written in a continuous tense. They do not mean do this once and wait. They mean keep asking, keep seeking, keep knocking. This is an invitation to persistence not because God needs convincing, but because the posture of persistent prayer does something in us. It keeps us oriented toward Him. It keeps us from closing up and going silent. It keeps the conversation open even when the answer has not arrived yet.
 
 Think about the difference between a child who runs to their parent with every question and a child who has learned to stop asking because asking felt pointless. The first child grows up with a secure sense that the relationship can hold whatever they bring to it. The second child grows up managing things alone, quietly convinced that their needs are too much or too inconvenient.
 
@@ -48,9 +42,7 @@ God is not raising you to be the second child. He is inviting you to be the firs
 
 ## For the Person Who Stopped Asking
 
-Let me speak to the person who gave up on prayer somewhere along the way. May be it happened gradually. You prayed for something with everything you had and the answer did not come the way you needed it to be.
-
-You watched someone else receive what you had been asking for and the silence from Heaven felt less like a delay and more like a verdict. So you stopped bringing the big things to God. You kept it surface level. You prayed in general terms for general blessings while tucking the real requests away somewhere quiet inside you where disappointment could not reach them.
+Let me speak to the person who gave up on prayer somewhere along the way. May be it happened gradually. You prayed for something with everything you had and the answer did not come the way you needed it to be. You watched someone else receive what you had been asking for and the silence from Heaven felt less like a delay and more like a verdict. So you stopped bringing the big things to God. You kept it surface level. You prayed in general terms for general blessings while tucking the real requests away somewhere quiet inside you where disappointment could not reach them.
 
 **That is one of the most understandable things a person can do. It is also one of the loneliest.**
 
@@ -81,14 +73,10 @@ Ask, keep asking and trust that The One who made the promise to you is more than
 
 ## A Prayer For the One Who Stopped Asking
 
-*God, I have to be honest. I stopped asking because it started to feel pointless, and I did not want to keep getting my hopes up. But today I am choosing to bring it back to You, all of it, the things I stopped saying out loud and the things I never had the courage to say at all.
-
-I trust that You hear me and that You are good even when I cannot see what You are doing. Help me to keep knocking even when the door looks closed. Amen!*
+*God, I have to be honest. I stopped asking because it started to feel pointless, and I did not want to keep getting my hopes up. But today I am choosing to bring it back to You, all of it, the things I stopped saying out loud and the things I never had the courage to say at all. I trust that You hear me and that You are good even when I cannot see what You are doing. Help me to keep knocking even when the door looks closed. Amen!*
 
 ## Your Challenge This Week
 
 **Write the request you stopped making.**
 
-This week, find a quiet moment and write down the one thing you have stopped asking God for. The dream you set aside, the need you stopped voicing, the door you stopped knocking on.
-
-Write it down specifically and then pray it out loud, exactly as it is, without cleaning it up or making it sound more spiritual than it feels. Do this every day for seven days. You are not pestering God. You are practicing the persistent faith He invited you into. Keep knocking. The door is not as closed as it looks.
+This week, find a quiet moment and write down the one thing you have stopped asking God for. The dream you set aside, the need you stopped voicing, the door you stopped knocking on. Write it down specifically and then pray it out loud, exactly as it is, without cleaning it up or making it sound more spiritual than it feels. Do this every day for seven days. You are not pestering God. You are practicing the persistent faith He invited you into. Keep knocking. The door is not as closed as it looks.

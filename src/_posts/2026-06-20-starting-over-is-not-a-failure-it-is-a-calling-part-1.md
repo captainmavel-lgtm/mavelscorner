@@ -31,9 +31,7 @@ Before you can embrace what starting over actually is, you need to dismantle wha
 
 It is not proof that you wasted your time. Every season you have lived through, including the ones that ended in ways you did not choose, shaped something in you. The skills you built, the lessons you learned, the character that was formed under pressure, none of that disappears when a chapter closes. God is never wasteful, He recycles everything for a purpose.
 
-It is not a sign that God left. A change of direction is not the same as divine abandonment. Sometimes, God closes a door not because He is done with you but because He is protecting you from settling for something smaller than what He has prepared. The closed door is not rejection, it is redirection.
-
-And it is not a step backwards either. Progress does not always look linear. Sometimes the path forward requires you to step sideways, or even to pause entirely, before the real momentum builds. What looks like regression from the outside may be exactly the kind of repositioning God needs to do before He launches you forward.
+It is not a sign that God left. A change of direction is not the same as divine abandonment. Sometimes, God closes a door not because He is done with you but because He is protecting you from settling for something smaller than what He has prepared. The closed door is not rejection, it is redirection. And it is not a step backwards either. Progress does not always look linear. Sometimes the path forward requires you to step sideways, or even to pause entirely, before the real momentum builds. What looks like regression from the outside may be exactly the kind of repositioning God needs to do before He launches you forward.
 
 > *"Through the Lord's mercies we are not consumed, because His compassions fail not. They are new every morning; great is Your faithfulness."  Lamentations 3:22-23 (NKJV)*
 
@@ -59,9 +57,7 @@ What would change about how you see your current season if you genuinely believe
 
 ## Prayer.
 
-Lord, I have carried so much shame about where I am starting from, and I am tired of the weight of it. I choose today to believe that You are not finished with me and that this new beginning is not a punishment but a gift.
-
-Help me to release what is behind me without bitterness and to reach toward what is ahead without fear. I trust that Your mercies are new today, and that is enough to take the next step. Lead me forward Lord in Jesus’ mighty name, Amen.
+Lord, I have carried so much shame about where I am starting from, and I am tired of the weight of it. I choose today to believe that You are not finished with me and that this new beginning is not a punishment but a gift. Help me to release what is behind me without bitterness and to reach toward what is ahead without fear. I trust that Your mercies are new today, and that is enough to take the next step. Lead me forward Lord in Jesus’ mighty name, Amen.
 
 ## Challenge.
 

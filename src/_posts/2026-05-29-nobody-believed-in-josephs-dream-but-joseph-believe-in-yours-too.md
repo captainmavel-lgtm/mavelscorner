@@ -29,9 +29,7 @@ What makes this verse powerful is its timing. Joseph was sold by his own blood b
 
 ## WHEN LIFE LOOKS NOTHING LIKE THE PROMISE
 
-Here is where this gets personal for someone reading this today. You have a dream that God placed in you. It could be a business, a calling to preach God’s word to save the lost, a desire to lead, to heal, to build something that helps people but right now, your reality looks nothing like that dream.
-
-You are working a job you did not plan for. You are in a season that feels like a detour. People who were supposed to support you have walked away or spoken against you.
+Here is where this gets personal for someone reading this today. You have a dream that God placed in you. It could be a business, a calling to preach God’s word to save the lost, a desire to lead, to heal, to build something that helps people but right now, your reality looks nothing like that dream. You are working a job you did not plan for. You are in a season that feels like a detour. People who were supposed to support you have walked away or spoken against you.
 
 It is easy in that moment to decide that the dream was wrong. That you misheard God or that probably, it was just your own ambition dressed up in spiritual language but Joseph's story asks you a different question. What if the pit is not the end of the dream? What if it is part of the path to it?
 
@@ -61,9 +59,7 @@ Do not walk away from what God put in your heart just because the timeline looks
 
 ## PRAYER
 
-*Lord, I confess that there are moments I have almost let go of what You placed in me. The wait has been hard and I have grown tired of holding on to something I cannot yet see. Forgive me for every time I let the voices around me speak louder than Yours.
-
-I choose today to believe that You are still at work, that the dream You gave me has not expired, and that Your timing is not a mistake. Help me to be faithful in this season the way Joseph was faithful in his, in Jesus mighty name, Amen!*
+*Lord, I confess that there are moments I have almost let go of what You placed in me. The wait has been hard and I have grown tired of holding on to something I cannot yet see. Forgive me for every time I let the voices around me speak louder than Yours. I choose today to believe that You are still at work, that the dream You gave me has not expired, and that Your timing is not a mistake. Help me to be faithful in this season the way Joseph was faithful in his, in Jesus mighty name, Amen!*
 
 ## YOUR CHALLENGE THIS WEEK
 

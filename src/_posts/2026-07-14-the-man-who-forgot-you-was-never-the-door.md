@@ -41,9 +41,7 @@ The cupbearer was never the door; he was a corridor. A temporary passage that Go
 
 ## When The Person Who Was Supposed To Help You Disappeared.
 
-Perhaps you are waiting on someone right now. A mentor who said they would guide you and then went quiet. A manager who dangled a promotion and never came back to it. A friend who was supposed to be in your corner and simply stopped showing up.
-
-A connection who opened a door just far enough for you to see the possibility on the other side, and then closed it without a word. The waiting on a person who has forgotten you carries a particular kind of loneliness, because it is not just about the opportunity. It is about what their forgetting seems to say about your value.
+Perhaps you are waiting on someone right now. A mentor who said they would guide you and then went quiet. A manager who dangled a promotion and never came back to it. A friend who was supposed to be in your corner and simply stopped showing up. A connection who opened a door just far enough for you to see the possibility on the other side, and then closed it without a word. The waiting on a person who has forgotten you carries a particular kind of loneliness, because it is not just about the opportunity. It is about what their forgetting seems to say about your value.
 
 Here is what it actually says. Nothing about your value. A person forgetting you reflects the limits of their own attention, the distractions of their own life, and the simple reality that human beings are not reliable vessels for divine promises. It does not mean the promise itself has expired. The door was never theirs to open in the first place. God was letting you see that, so that when the right door finally opens you will know with complete clarity exactly who to thank.
 
@@ -55,13 +53,9 @@ Whatever has been forgotten about you by people who should have remembered, God 
 
 ## The One Who Actually Holds Your Door Has Not Moved.
 
-Two years is a long time to wait on a man who has forgotten your name. But the moment Pharaoh had his dream and the cupbearer's memory was finally stirred, everything that had been building in the silence rushed to the surface all at once. Joseph was not presented to Pharaoh as a prisoner with an unusual skill.
+Two years is a long time to wait on a man who has forgotten your name. But the moment Pharaoh had his dream and the cupbearer's memory was finally stirred, everything that had been building in the silence rushed to the surface all at once. Joseph was not presented to Pharaoh as a prisoner with an unusual skill. He was presented as a man whose word could be trusted, whose character had been proven in conditions that would have broken most people. The forgetting had not diminished him. The waiting had refined him and when the moment came, Joseph was precisely and completely ready for it.
 
-He was presented as a man whose word could be trusted, whose character had been proven in conditions that would have broken most people. The forgetting had not diminished him. The waiting had refined him and when the moment came, Joseph was precisely and completely ready for it.
-
-If the person you were counting on has gone quiet, if the connection has cooled, if the door you were watching has not opened despite everything you were told, hear this clearly, the one who forgot you was never the source.
-
-God is the source and God does not forget. He does not misplace promises or lose track of people He has called. He works on a timeline that is perfectly calibrated to the moment you are most ready to receive what He has been building toward on your behalf.
+If the person you were counting on has gone quiet, if the connection has cooled, if the door you were watching has not opened despite everything you were told, hear this clearly, the one who forgot you was never the source. God is the source and God does not forget. He does not misplace promises or lose track of people He has called. He works on a timeline that is perfectly calibrated to the moment you are most ready to receive what He has been building toward on your behalf.
 
 Stop measuring your progress by what the people who forgot you have or have not done. Measure it by the faithfulness you have held through their absence. Because that faithfulness is what God has been watching, and it is exactly what He will use when He opens the door that no human forgetfulness could ever permanently block.
 

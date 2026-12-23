@@ -63,9 +63,7 @@ He does not start what He will not finish. The same faithfulness that brought yo
 
 If God is faithful in the way Lamentations and 1 Corinthians describe Him, then doubt is not the most honest response available to you when life goes hard. Recall is. The move Jeremiah made from inside the ashes is the same one offered to you every time your circumstances try to rewrite your understanding of God. Call it back to mind. Who He is. What He has already done. What He has promised and cannot unsay.
 
-Begin tomorrow by acknowledging Him before you reach for your phone, because the mercy for that day will already have arrived ahead of you. Write down what He has done, so that the record you keep in a good season becomes the thing you read in a hard one.
-
-Refuse to let a question you cannot answer become your definition of a God you already know. And say it out loud, the way Jeremiah wrote it down and Paul declared it, because naming His faithfulness has a way of resizing everything standing in front of you.
+Begin tomorrow by acknowledging Him before you reach for your phone, because the mercy for that day will already have arrived ahead of you. Write down what He has done, so that the record you keep in a good season becomes the thing you read in a hard one. Refuse to let a question you cannot answer become your definition of a God you already know. And say it out loud, the way Jeremiah wrote it down and Paul declared it, because naming His faithfulness has a way of resizing everything standing in front of you.
 
 He is not a God who almost came through. He is not a God who tried and got close. His compassions held you through last night, they will meet you again in the morning, and He is far too faithful to fail you now.
 

@@ -23,9 +23,7 @@ That was exactly the position Israel found themselves in and exactly the positio
 
 Exodus 14 opens with God directing Moses to turn back and camp before the sea. He tells Moses plainly that Pharaoh will pursue them, and that He will be honoured through Pharaoh and through his army. God knew what was coming before the first chariot wheel turned. The pursuit was not a crisis that caught Him off guard, it was all part of the plan.
 
-When Pharaoh was told that Israel had fled, he changed his mind. He took six hundred choice chariots, along with all the other chariots of Egypt, with officers over every one of them, and he pursued the children of Israel.
-
-Israel lifted their eyes and saw the Egyptians marching after them, and they were very afraid. They cried out to the Lord and then turned on Moses, asking him whether there were no graves in Egypt, saying he had brought them out to die in the wilderness.
+When Pharaoh was told that Israel had fled, he changed his mind. He took six hundred choice chariots, along with all the other chariots of Egypt, with officers over every one of them, and he pursued the children of Israel. Israel lifted their eyes and saw the Egyptians marching after them, and they were very afraid. They cried out to the Lord and then turned on Moses, asking him whether there were no graves in Egypt, saying he had brought them out to die in the wilderness.
 
 That is the human side of the moment. Real fear from real people who had genuinely followed God, now standing at the edge of a sea with an army closing behind them, wondering whether they had made a terrible mistake.
 
