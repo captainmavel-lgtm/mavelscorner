@@ -16,7 +16,9 @@ featured_image: /images/uploads/029-the-egyptians-you-see-today-you-shall-see-no
 ---
 Israel had barely left Egypt when Pharaoh changed his mind. The man who had watched ten plagues devastate his nation, who had buried his firstborn son, who had personally told Moses to take the people and go, he changed his mind. He took six hundred choice chariots and every chariot in Egypt and pursued them. By the time Israel looked up, Pharaoh's entire army was bearing down on them. The sea was in front of them and every route of escape had closed.
 
-What happened next is important to read carefully. The people did not pray, they did not worship but turned on Moses and said: was it because there were no graves in Egypt that you brought us here to die in the wilderness? We told you to leave us alone. We told you it was better to serve the Egyptians than to die out here. That is who God was working with at the Red Sea. Not a people of great faith but a people who, at the first sign of danger after the greatest deliverance in their history, concluded that slavery would have been preferable.
+What happened next is important to read carefully. The people did not pray, they did not worship but turned on Moses and said: was it because there were no graves in Egypt that you brought us here to die in the wilderness? We told you to leave us alone.
+
+We told you it was better to serve the Egyptians than to die out here. That is who God was working with at the Red Sea. Not a people of great faith but a people who, at the first sign of danger after the greatest deliverance in their history, concluded that slavery would have been preferable.
 
 And Moses, standing in front of a terrified and accusing crowd with a sea at his back, said this:
 
@@ -24,7 +26,9 @@ And Moses, standing in front of a terrified and accusing crowd with a sea at his
 
 Stand still. Those two words sit in the middle of a military emergency with a kind of authority that is almost startling. Not because they are passive but because they require something harder than fighting. The willingness to stop, to trust, and to wait on God to move when everything in you is screaming to do something. That is what Moses asked of Israel and it is the same thing God asks when the army is behind you and the sea is in front.
 
-What makes this more than a single moment in history is that God said the same thing again. Centuries after the Red Sea, King Jehoshaphat received word that three armies were marching against Judah at once. The Bible says he was afraid. He did not hide that. He called a fast across the nation and stood before the people and said plainly that he did not know what to do. That honesty is worth pausing on. The king of Judah, in front of everyone, admitted he had no answer.
+What makes this more than a single moment in history is that God said the same thing again. Centuries after the Red Sea, King Jehoshaphat received word that three armies were marching against Judah at once. The Bible says he was afraid. He did not hide that.
+
+He called a fast across the nation and stood before the people and said plainly that he did not know what to do. That honesty is worth pausing on. The king of Judah, in front of everyone, admitted he had no answer.
 
 God responded through the Prophet Jahaziel with words so close to Exodus 14 that they cannot be accidental:
 
@@ -34,7 +38,9 @@ Jehoshaphat did not organise a military response, He appointed singers to go out
 
 That is not a coincidence of history. That is God's character on display twice, centuries apart, making the same point: He fought for His people, they standing still was the instruction and the battle was His.
 
-The question the two passages together are asking is a straightforward one. What is pursuing you? Not metaphorically, but actually. What has followed you out of one season into the next and has not let go? The financial pressure that showed up the moment things seemed to be turning around. The old habit that came back when the stress got high enough. The grief that seemed manageable until it was not. The relationship wound that healed on the surface but still pulls underneath. Whatever it is that has been gaining on you, the word at the Red Sea is also the word over it.
+The question the two passages together are asking is a straightforward one. What is pursuing you? Not metaphorically, but actually. What has followed you out of one season into the next and has not let go? The financial pressure that showed up the moment things seemed to be turning around.
+
+The old habit that came back when the stress got high enough. The grief that seemed manageable until it was not. The relationship wound that healed on the surface but still pulls underneath. Whatever it is that has been gaining on you, the word at the Red Sea is also the word over it.
 
 God does not ask you to have it figured out. Jehoshaphat stood before his people and said he did not know what to do, and God still moved. Israel stood at the Red Sea accusing Moses, and God still parted the water. The people in both stories were not models of composure. They were afraid, they were angry, and in Israel's case they were ready to go back to the thing that had enslaved them and God moved anyway.
 

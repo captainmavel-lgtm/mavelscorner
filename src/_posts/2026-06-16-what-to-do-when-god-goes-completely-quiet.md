@@ -22,6 +22,7 @@ You are not the first person to feel this, and you are not abandoned. But unders
 > *"Truly You are a God who hides Yourself, O God of Israel, the Savior."  Isaiah 45:15 (NKJV)*
 
 This verse is startling the first time you really sit with it. Isaiah was not speaking in despair, he was speaking in awe. He had just witnessed God doing something extraordinary in an unlikely way, through a foreign king named Cyrus, and his response was to recognise something profound about how God operates. God sometimes works and moves behind the curtain, in the unseen places, in ways that are invisible to us until the moment He wants to reveal comes.
+
 The silence you are sitting in right now is not a sign that God has stopped working. It may be the very season in which He is working the hardest, just not in the way you can currently see.
 
 **What The Silence Is Not**
@@ -46,12 +47,16 @@ Your silent season may be doing the same thing. It is not a pause on your purpos
 
 > *"For the vision is yet for an appointed time; but at the end it will speak, and it will not lie. Though it tarries, wait for it; because it will surely come, it will not tarry."  Habakkuk 2:3 (NKJV)*
 
-Habakkuk wrote this standing at his watchtower, waiting for an answer he had not yet received but God did not rebuke him for asking. God met him in the waiting and gave him a word that has carried countless believers through seasons of silence ever since. That vision of yours that you are carrying, has an appointed time. It is never lost, neither is late nor forgotten. It is being kept and God has not given up on you. The quiet is not His way of telling you that your story is finished. It is often His way of preparing you for the next chapter, the one that will require more of you than the last one did. Hold on, for your appointed time will show up soon.
+Habakkuk wrote this standing at his watchtower, waiting for an answer he had not yet received but God did not rebuke him for asking. God met him in the waiting and gave him a word that has carried countless believers through seasons of silence ever since. That vision of yours that you are carrying, has an appointed time. It is never lost, neither is late nor forgotten.
+
+It is being kept and God has not given up on you. The quiet is not His way of telling you that your story is finished. It is often His way of preparing you for the next chapter, the one that will require more of you than the last one did. Hold on, for your appointed time will show up soon.
 
 ## Something To Think About.
 
 When did God last feel close to you, and what was different about that season compared to where you are now?
+
 Is there anything you have been avoiding sitting with in the quiet, something God may be trying to surface in the silence?
+
 What would it look like to trust God this week not because of how He feels, but because of who He has proven Himself to be?
 
 ## Prayer.

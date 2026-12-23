@@ -13,7 +13,9 @@ excerpt: "Abraham bound his son, raised his knife and shortly after, the angel
 tags: []
 featured_image: /images/uploads/037-jehovah-jireh-god-our-provider.webp
 ---
-Abraham bound his son, raised his knife and shortly after, the angel of the Lord called out from heaven and a ram appeared caught in the thicket or bushes behind him, Abraham looked at what God had done and named the place Jehovah Jireh: The Lord Will Provide. He did not name it for what he had feared, but for what he had witnessed. And even to this day, it is said in Genesis 22:14, "And Abraham called the name of the place, The-LORD-Will-Provide; as it is said to this day, 'In the Mount of the LORD it shall be provided.'"
+Abraham bound his son, raised his knife and shortly after, the angel of the Lord called out from heaven and a ram appeared caught in the thicket or bushes behind him, Abraham looked at what God had done and named the place Jehovah Jireh: The Lord Will Provide.
+
+He did not name it for what he had feared, but for what he had witnessed. And even to this day, it is said in Genesis 22:14, "And Abraham called the name of the place, The-LORD-Will-Provide; as it is said to this day, 'In the Mount of the LORD it shall be provided.'"
 
 That moment is not just history, it is a declaration still standing over every season of lack, delay, and uncertainty you will ever face.
 
@@ -68,6 +70,7 @@ Do not run from what is opposing you, stand and watch what God does in the prese
 The name means more than provision in the way we typically think of it. The root of Jireh is the Hebrew word ra'ah, meaning to see. Jehovah Jireh is the God who sees ahead and provides accordingly. He does not react to your crisis. He has already moved before your crisis arrived.
 
 Abraham did not know the ram was in the thicket or bushes before he climbed the mountain. He only knew that God had spoken and that He was faithful. When he named that place, he was not celebrating what had happened only to him. He was declaring what God would do for every generation that called on His name.
+
 That declaration stands over your life today. Through people, through miracle, through the work of your hands and through the reversal of what your enemies intended for harm.
 
 He sees you, He has already provided and in the Mount of the Lord, it shall be provided.

@@ -41,12 +41,14 @@ This is where we will pause for now, but it is not where Joseph's story ends, an
 ## Something To Think About.
 
 What is the version of the pit in your own life, the moment that felt like an ending rather than a beginning?
+
 Where have you been measuring God's faithfulness by how quickly your situation changed instead of by what He is building underneath it?
+
 What would it look like to hold both truths Joseph held, naming what happened as wrong while still trusting God with what comes next?
 
 ## Prayer.
 
-Lord, there are parts of my story that still feel like a pit, and I do not always see how You could use them for good. Help me trust You the way Joseph did, holding the pain honestly while still believing 
+Lord, there are parts of my story that still feel like a pit, and I do not always see how You could use them for good. Help me trust You the way Joseph did, holding the pain honestly while still believing
 
 You are working underneath it. Bring my appointed time to pass the way You brought Joseph’s, in Jesus mighty name, Amen.
 

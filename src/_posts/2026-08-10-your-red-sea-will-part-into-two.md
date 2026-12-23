@@ -23,17 +23,19 @@ That was exactly the position Israel found themselves in and exactly the positio
 
 Exodus 14 opens with God directing Moses to turn back and camp before the sea. He tells Moses plainly that Pharaoh will pursue them, and that He will be honoured through Pharaoh and through his army. God knew what was coming before the first chariot wheel turned. The pursuit was not a crisis that caught Him off guard, it was all part of the plan.
 
-When Pharaoh was told that Israel had fled, he changed his mind. He took six hundred choice chariots, along with all the other chariots of Egypt, with officers over every one of them, and he pursued the children of Israel. Israel lifted their eyes and saw the Egyptians marching after them, and they were very afraid. They cried out to the Lord and then turned on Moses, asking him whether there were no graves in Egypt, saying he had brought them out to die in the wilderness.
+When Pharaoh was told that Israel had fled, he changed his mind. He took six hundred choice chariots, along with all the other chariots of Egypt, with officers over every one of them, and he pursued the children of Israel.
+
+Israel lifted their eyes and saw the Egyptians marching after them, and they were very afraid. They cried out to the Lord and then turned on Moses, asking him whether there were no graves in Egypt, saying he had brought them out to die in the wilderness.
 
 That is the human side of the moment. Real fear from real people who had genuinely followed God, now standing at the edge of a sea with an army closing behind them, wondering whether they had made a terrible mistake.
 
-And into all of that, Moses answered the people: 
+And into all of that, Moses answered the people:
 
 > *"Do not be afraid. Stand still, and see the salvation of the Lord, which He will accomplish for you today. For the Egyptians whom you see today, you shall see again no more forever. The Lord will fight for you, and you shall hold your peace." (Exodus 14:13-14, NKJV)*
 
 God then told Moses to stretch out his hand over the sea and divide it. Moses stretched out his hand, and the Lord caused the sea to go back by a strong east wind all that night and made the sea into dry land and the waters were divided.
 
-Verses 21 and 22 record it plainly: 
+Verses 21 and 22 record it plainly:
 
 > *"And Moses stretched out his hand over the sea; and the Lord caused the sea to go back by a strong east wind all that night, and made the sea into dry land, and the waters were divided. So the children of Israel went into the midst of the sea on the dry ground, and the waters were a wall to them on their right hand and on their left." (Exodus 14:21-22, NKJV)*
 
@@ -69,7 +71,7 @@ Standing still means refusing to let fear make the next decision. It means choos
 
 Notice what Exodus 14 does not record. It does not say Moses devised a strategy at the water's edge. It does not say Israel summoned enough courage to attempt the crossing themselves. The text says God caused the sea to go back. God made the sea into dry land. God divided the waters. God troubled the Egyptian army. God took off their chariot wheels. God returned the sea to its full depth. Every miracle belongs to God.
 
-Israel's role was to walk through what God opened. The only requirement for walking through a parted sea is that you are standing at the shore when God moves. This is what faith over fear actually means in practice; not the absence of it. 
+Israel's role was to walk through what God opened. The only requirement for walking through a parted sea is that you are standing at the shore when God moves. This is what faith over fear actually means in practice; not the absence of it.
 
 Israel was frightened when Moses told them to stand still. Not the pretending that nothing is wrong. The sea was real, so was the army and the situation looked impossible. Faith over fear means looking at what is in front of you and choosing to believe that the God who brought you to this shore already knows what He is going to do on the other side of it.
 

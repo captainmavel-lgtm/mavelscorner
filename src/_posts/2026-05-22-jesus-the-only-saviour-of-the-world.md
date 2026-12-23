@@ -13,7 +13,9 @@ featured_image: /images/uploads/008-jesus-the-only-saviour-of-the-world.webp
 ---
 Have you ever sat in a room full of people and felt completely alone? Not because no one was there but because you were carrying something so heavy and so private that you could not imagine saying it out loud to any of them. Who knows, may be it was shame from something you had done wrong, the sadness you could not explain or the growing, quiet fear that you were too broken for anyone to reach you, including God.
 
-That feeling is more common than the people around you are letting on. Most of us have sat with that weight at some point and some of us are sitting with it right now and what makes it heavier is the idea, the assumption we carry without even realising it, that Jesus came for a certain kind of person. The person who is faithful enough, clean enough, put together enough. The person who did not make the mistakes you made or go as far in the wrong direction as you went.
+That feeling is more common than the people around you are letting on. Most of us have sat with that weight at some point and some of us are sitting with it right now and what makes it heavier is the idea, the assumption we carry without even realising it, that Jesus came for a certain kind of person.
+
+The person who is faithful enough, clean enough, put together enough. The person who did not make the mistakes you made or go as far in the wrong direction as you went.
 
 That assumption is one of the most damaging lies ever told about who Jesus is and why He came into this world to die for you and I, and Scripture dismantles it completely.
 
@@ -47,7 +49,9 @@ That is what it means to call Him Saviour of the world, not Saviour of the peopl
 
 ## For the One Who Thinks It Is Too Late
 
-Let me speak directly to someone for a moment. You have been telling yourself a story about your life that goes something like this: there was a window for you to get things right with God and you missed it. You were in church as a child and you walked away or you made a commitment once and you broke it so many times that it stopped feeling real, the things you may have done since then are so serious that coming back now would feel dishonest, like showing up to a relationship you already destroyed and pretending the damage is not there.
+Let me speak directly to someone for a moment. You have been telling yourself a story about your life that goes something like this: there was a window for you to get things right with God and you missed it.
+
+You were in church as a child and you walked away or you made a commitment once and you broke it so many times that it stopped feeling real, the things you may have done since then are so serious that coming back now would feel dishonest, like showing up to a relationship you already destroyed and pretending the damage is not there.
 
 The thief on the cross had no more time left than the conversation he had with Jesus in his final hours. He did not have time to clean up his life, make restitution for what he had done, or build a track record of good behaviour. He had nothing to offer except an honest acknowledgement of who Jesus was and Jesus said to him: today you will be with me in paradise.
 
@@ -67,7 +71,6 @@ You do not need to be fixed to come to Him. You come to Him so He can fix you. T
 ## 
 Something To Think About
 
-
 Take a moment with these questions. No performance needed. Just honesty.
 
 • When you think about Jesus, do you instinctively feel like He is Someone Who came for you specifically or for a different kind of person? Where did that belief come from and does it hold up against what Scripture actually says?
@@ -78,11 +81,14 @@ Take a moment with these questions. No performance needed. Just honesty.
 
 ## A Prayer For the One Who Feels Unreachable
 
+*Jesus, I have been living as though You came for everyone except me, and I want to be honest about that today. I have used my own failures as a reason to keep my distance from You but Your Word says You came to seek and save the lost, and I qualify.
 
-*Jesus, I have been living as though You came for everyone except me, and I want to be honest about that today. I have used my own failures as a reason to keep my distance from You but Your Word says You came to seek and save the lost, and I qualify. I come to You right now, not because I have fixed anything but because I finally believe that fixing things was never the condition. Thank You for not waiting until I was ready. I receive You as my Saviour today and forever, Amen!*
+I come to You right now, not because I have fixed anything but because I finally believe that fixing things was never the condition. Thank You for not waiting until I was ready. I receive You as my Saviour today and forever, Amen!*
 
 ## Your Challenge This Week
 
-
 Tell Him the thing you have been keeping from Him.
-This week, find a quiet moment and bring the thing to Jesus that you have been convinced disqualifies you from His love. Say it out loud to Him. Not a polished version of it. The real, unedited, honest thing. Then read Romans 5:8 over it. Let His Word be the last thing spoken over that situation. You are not confessing to earn forgiveness. You are simply coming to a Saviour who already knows and already paid the price. That conversation, honest and unguarded, is where healing tends to begin.
+
+This week, find a quiet moment and bring the thing to Jesus that you have been convinced disqualifies you from His love. Say it out loud to Him. Not a polished version of it. The real, unedited, honest thing. Then read Romans 5:8 over it.
+
+Let His Word be the last thing spoken over that situation. You are not confessing to earn forgiveness. You are simply coming to a Saviour who already knows and already paid the price. That conversation, honest and unguarded, is where healing tends to begin.

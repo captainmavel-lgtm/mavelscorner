@@ -37,14 +37,18 @@ This is the part so many people miss when they carry shame about their doubt. Yo
 
 **Living With Honest Faith.**
 
-If you are in a season of doubt right now, the most faith filled thing you can do is not to fake certainty you do not feel. It is to bring the doubt to God directly the way that father did, the way Peter eventually did once he was back in the boat. Tell God exactly where you are stuck. Ask Him all the questions you have been afraid to say out loud. He is not intimidated by your honesty, and He is not keeping score against you for asking.
+If you are in a season of doubt right now, the most faith filled thing you can do is not to fake certainty you do not feel. It is to bring the doubt to God directly the way that father did, the way Peter eventually did once he was back in the boat.
+
+Tell God exactly where you are stuck. Ask Him all the questions you have been afraid to say out loud. He is not intimidated by your honesty, and He is not keeping score against you for asking.
 
 God has not given up on you because you have questions. He has not moved away from you because some mornings your faith feels thinner than it did a year ago. He is the same God who reached for Peter mid sink and the same God who healed a boy while his father admitted his unbelief out loud. He is reaching for you in the same way, with all your doubts.
 
 ## Something To Think About.
 
 What is one honest question about your faith you have been afraid to bring directly to God?
+
 Where have you been performing certainty instead of admitting where you genuinely struggle to believe?
+
 What would it look like to trust that God can hold both your faith and your doubt at the same time?
 
 ## Prayer.

@@ -15,7 +15,9 @@ excerpt: "Do you know there is something about waiting that does something to
 tags: []
 featured_image: /images/uploads/014-tomorrow-by-this-time-declares-the-lord.webp
 ---
-Do you know there is something about waiting that does something to you? It is not the brief kind of waiting, like a few minutes for a reply or a few days for a result. The deep kind, that kind where months turn into years, where you have prayed the same prayer so many times that you can barely bring yourself to say it again. The kind where you have watched people around you receive what you have been believing for, and you smiled for them but something inside you quietly whispered, why not me. If you have been living in that kind of wait, this word is for you today.
+Do you know there is something about waiting that does something to you? It is not the brief kind of waiting, like a few minutes for a reply or a few days for a result. The deep kind, that kind where months turn into years, where you have prayed the same prayer so many times that you can barely bring yourself to say it again.
+
+The kind where you have watched people around you receive what you have been believing for, and you smiled for them but something inside you quietly whispered, why not me. If you have been living in that kind of wait, this word is for you today.
 
 In 2 Kings 7, the city of Samaria was under siege, there was no food and mothers were doing the unthinkable just to survive. The famine was so severe that a donkey's head sold for eighty pieces of silver. The people were not just hungry, they were broken. They had been in the middle of an impossible situation for so long that they had stopped imagining and believing things could change.
 
@@ -52,7 +54,9 @@ Your tomorrow is coming. Do not let the length of the wait convince you to walk 
 **Something To Think About.**
 
 Have you allowed the length of your wait to quietly replace your trust in God's promise with resignation?
+
 Is there a specific word God has spoken over your life that you have stopped expecting to see come to pass?
+
 What would it look like for you to hold on for one more season, trusting that God has already set the time for your breakthrough?
 
 **Prayer.**

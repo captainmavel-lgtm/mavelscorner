@@ -33,7 +33,9 @@ All things, including the betrayal, the sale, the journey to Egypt in chains, an
 
 ## The Transfer They Thought Was A Transaction.
 
-What Joseph's brothers intended as a transaction, God treated as a transfer. They thought they were disposing of a problem, erasing a dreamer whose vision made them uncomfortable. But from where God was standing, they were simply moving Joseph closer to the place he needed to be. That is not a small theological point. It is a declaration about the nature of sovereignty itself. It means that even when human beings make choices driven by jealousy or cruelty, God does not lose the thread. He does not panic. He works within the mess, around the mess, and sometimes directly through it to bring His purpose to completion.
+What Joseph's brothers intended as a transaction, God treated as a transfer. They thought they were disposing of a problem, erasing a dreamer whose vision made them uncomfortable. But from where God was standing, they were simply moving Joseph closer to the place he needed to be. That is not a small theological point.
+
+It is a declaration about the nature of sovereignty itself. It means that even when human beings make choices driven by jealousy or cruelty, God does not lose the thread. He does not panic. He works within the mess, around the mess, and sometimes directly through it to bring His purpose to completion.
 
 The brothers thought they were closing a chapter, instead, they were turning a new page for Joseph.
 
@@ -43,11 +45,13 @@ You may not have been sold into slavery, but you may know what it feels like to 
 
 What makes betrayal from someone close so disorienting is that it rewrites what you thought was true. You replay conversations in your mind, you look for the moment you missed, you wonder what was real and what was the fake smiles. Underneath all of that is the quiet, terrifying question: if they could do this to me, what does that say about my worth? What does that say about my future?
 
-Here is what it says, nothing. It means nothing about your worth and nothing about your future, because the person who betrayed you never had the authority to determine either of those things. 
+Here is what it says, nothing. It means nothing about your worth and nothing about your future, because the person who betrayed you never had the authority to determine either of those things.
 
 ## God Has Not Lost The Record.
 
-When you are betrayed, it can feel as though something irreplaceable has been taken from you. A relationship, a season, a version of your future you had started to believe in, and the enemy will use that feeling to convince you that the damage is permanent, that you are now less than you were before it happened. But God keeps a different kind of record. Every promise He has spoken over your life is still on file. Every dream He placed in you before other people decided it was inconvenient is still intact. The twenty pieces of silver did not cancel the coat. The sale did not silence the dream, and whatever has been taken from you by someone who should have protected you has not cancelled what God has already spoken.
+When you are betrayed, it can feel as though something irreplaceable has been taken from you. A relationship, a season, a version of your future you had started to believe in, and the enemy will use that feeling to convince you that the damage is permanent, that you are now less than you were before it happened. But God keeps a different kind of record.
+
+Every promise He has spoken over your life is still on file. Every dream He placed in you before other people decided it was inconvenient is still intact. The twenty pieces of silver did not cancel the coat. The sale did not silence the dream, and whatever has been taken from you by someone who should have protected you has not cancelled what God has already spoken.
 
 ## What They Sold Was Never Theirs To Take.
 

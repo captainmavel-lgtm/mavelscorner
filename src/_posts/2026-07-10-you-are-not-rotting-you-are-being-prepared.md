@@ -14,7 +14,9 @@ excerpt: "It is a Friday morning and nothing seem to have changed. The same
 tags: []
 featured_image: /images/uploads/022-you-are-not-rotting-you-are-being-prepared.webp
 ---
-It is a Friday morning and nothing seem to have changed. The same inbox with no replies, the same situation with no way out, the same prayers going up and the same silence coming back down. You are not in crisis exactly, you are just tired in the specific way that comes from holding on longer than you planned, from doing the right thing in a season that has not rewarded it yet, from waking up faithful to a God whose timeline you cannot see and whose movement you cannot feel right now.
+It is a Friday morning and nothing seem to have changed. The same inbox with no replies, the same situation with no way out, the same prayers going up and the same silence coming back down.
+
+You are not in crisis exactly, you are just tired in the specific way that comes from holding on longer than you planned, from doing the right thing in a season that has not rewarded it yet, from waking up faithful to a God whose timeline you cannot see and whose movement you cannot feel right now.
 
 This is not a dramatic season, it is a quiet one and quiet seasons have a way of wearing you down more thoroughly than the loud ones because there is nothing obvious to point to, and nothing to brace against. Just the long, undramatic stretch of a life that is not moving the way you expected it to by now.
 
@@ -38,25 +40,33 @@ This tells us the prison was not a permanent address, it was rather a corridor w
 
 ## The Difference Between Rotting And Ripening.
 
-There is a version of a hard season where you go in and come out exactly as you entered, just older and more exhausted. That is what happens when a season is simply endured without any internal movement. You survive it but you are not genuinely changed by it. Joseph's prison was not that kind of season. Something was forming in him that could not have formed anywhere else. The weight of being falsely accused without becoming bitter. The discipline of faithfulness when no one important was watching. 
+There is a version of a hard season where you go in and come out exactly as you entered, just older and more exhausted. That is what happens when a season is simply endured without any internal movement. You survive it but you are not genuinely changed by it.
+
+Joseph's prison was not that kind of season. Something was forming in him that could not have formed anywhere else. The weight of being falsely accused without becoming bitter. The discipline of faithfulness when no one important was watching.
 
 The quietness of trusting God when the silence stretched far longer than felt comfortable and none of those qualities grow in ease. They grow in exactly the conditions Joseph was living in. The prison was not rotting him, it was ripening him for something his current circumstances were not yet large enough to contain.
 
 ## When You Are Paying For Someone Else's Lie.
 
-There is a particular tiredness that settles in when you are carrying consequences that are not yours. When a colleague takes credit and you absorb the blame. When a relationship ends because of someone else's choices and you are the one rebuilding alone. When a system, an organisation, or simply life itself hands you an outcome you did not earn and did not deserve. The injustice has a way of wearing you down not just emotionally but spiritually, because it starts to raise quiet questions about whether your integrity actually matters, whether doing the right thing counts for anything when the results say otherwise.
+There is a particular tiredness that settles in when you are carrying consequences that are not yours. When a colleague takes credit and you absorb the blame. When a relationship ends because of someone else's choices and you are the one rebuilding alone.
+
+When a system, an organisation, or simply life itself hands you an outcome you did not earn and did not deserve. The injustice has a way of wearing you down not just emotionally but spiritually, because it starts to raise quiet questions about whether your integrity actually matters, whether doing the right thing counts for anything when the results say otherwise.
 
 It counts and it always does, not always visibly, not always on the timeline you would have chosen, but every act of faithfulness you are maintaining in a season that feels pointless is building something in you that your next chapter is going to need. You cannot see it from where you are yet, but the construction is real, and it is ongoing.
 
 ## God Has Not Moved Out Of The Prison.
 
-The most important thing to understand about Joseph's prison season is not that it ended, though it did. It is that God was present and active inside it the entire time. The Lord was with Joseph and that was as true in the prison as it had been in Potiphar's house, and as true in Potiphar's house as it had been before he ever arrived in Egypt. His address changed but God’s presence did not. If your season feels like confinement right now, whether that is a dead-end role, a prolonged illness, a relationship in limbo, or simply a stretch of life where nothing is shifting the way you expected, God has not relocated. He is as near in your waiting room as He was in every season that felt more like otherwise.
+The most important thing to understand about Joseph's prison season is not that it ended, though it did. It is that God was present and active inside it the entire time. The Lord was with Joseph and that was as true in the prison as it had been in Potiphar's house, and as true in Potiphar's house as it had been before he ever arrived in Egypt.
+
+His address changed but God’s presence did not. If your season feels like confinement right now, whether that is a dead-end role, a prolonged illness, a relationship in limbo, or simply a stretch of life where nothing is shifting the way you expected, God has not relocated. He is as near in your waiting room as He was in every season that felt more like otherwise.
 
 ## Something Is Growing That You Cannot See Yet.
 
 You may feel like you are going backwards in life. The days may be long, the progress invisible, and the gap between where you are and where you thought you would be by now may feel wider than you can comfortably look at. But feeling like you are rotting and actually rotting are two entirely different things, and Joseph's story is the evidence.
 
-Fruit ripens in conditions that do not look productive from the outside. The process is quiet, slow, and almost entirely hidden until the moment everything is ready, and then it is undeniably, unmistakably ready. What God is doing in you right now is exactly that kind of work. The season that looks like stagnation from where you are standing is the season of your deepest formation. You are not falling behind. You are being built for a weight of responsibility that your current circumstances are quietly and carefully preparing you to carry.
+Fruit ripens in conditions that do not look productive from the outside. The process is quiet, slow, and almost entirely hidden until the moment everything is ready, and then it is undeniably, unmistakably ready. What God is doing in you right now is exactly that kind of work.
+
+The season that looks like stagnation from where you are standing is the season of your deepest formation. You are not falling behind. You are being built for a weight of responsibility that your current circumstances are quietly and carefully preparing you to carry.
 
 Stay faithful where you are planted because until the appointed time that God’s word comes to pass, every day you hold on inside this season is a day that counts, a day that builds, a day God is using in ways you will only fully understand when you are standing on the other side of it.
 

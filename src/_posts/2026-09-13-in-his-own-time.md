@@ -12,13 +12,13 @@ excerpt: "When Mary and Martha sent word to Jesus that Lazarus was sick, the
 tags: []
 featured_image: /images/uploads/036-in-his-own-time.webp
 ---
-When Mary and Martha sent word to Jesus that Lazarus was sick, the message they sent carried an urgency that is hard to miss. Lord, behold, he whom You love is sick. They used the word love. They were not making a general prayer request. They were reminding Jesus of the relationship, of how close He and Lazarus were, of what that closeness should mean in a crisis, and John's account of what happened next is one of the most quietly startling verses in the Gospels.
+When Mary and Martha sent word to Jesus that Lazarus was sick, the message they sent carried an urgency that is hard to miss. Lord, behold, he whom You love is sick. They used the word love. They were not making a general prayer request.
 
-Jesus heard the message, He knew exactly what was happening and He stayed where He was for two more days. This was not because He did not care. 
+They were reminding Jesus of the relationship, of how close He and Lazarus were, of what that closeness should mean in a crisis, and John's account of what happened next is one of the most quietly startling verses in the Gospels.
 
-John 11:5 states Jesus loved Martha and her sister and Lazarus not because He had missed the urgency of Lazurus situation, He stayed because He was operating on a timeline that had nothing to do with the one Mary and Martha were watching. And what He walked into four days later, when Lazarus had already been in the tomb, was something no one in that story could have prayed for, because no one had yet understood the scale of what God intended.
+Jesus heard the message, He knew exactly what was happening and He stayed where He was for two more days. This was not because He did not care. John 11:5 states Jesus loved Martha and her sister and Lazarus not because He had missed the urgency of Lazurus situation, He stayed because He was operating on a timeline that had nothing to do with the one Mary and Martha were watching. And what He walked into four days later, when Lazarus had already been in the tomb, was something no one in that story could have prayed for, because no one had yet understood the scale of what God intended.
 
-## WHAT THE WORD SAYS. 
+## WHAT THE WORD SAYS.
 
 Ecclesiastes 3 opens with one of the most recognised passages in Scripture. A time for everything, a season for every activity under heaven. What often gets quoted is the poetry of that list. What often gets missed is what Solomon says at the end of the reflection.
 
@@ -26,7 +26,9 @@ Ecclesiastes 3 opens with one of the most recognised passages in Scripture. A ti
 
 Beautiful in its time, not beautiful in spite of the delay, but beautiful specifically because of when it arrives. The word Solomon uses points to a completeness, a rightness, a fitness of the moment that could not have been achieved earlier. The thing that God is building in your life has a moment appointed for it, and that moment is not late. It is the exact point at which what He is doing becomes fully what He intended it to be.
 
-The second half of that verse carries the tension honestly. He has set eternity in the human heart, yet no one can fathom what God has done from beginning to end. You were made to sense that something larger is at work. That longing in you for resolution, for the thing to finally come through, for the season to turn, is not impatience. It is eternity pressing against time inside you. But the same verse that names that longing also names its limit. You cannot see the full arc from where you stand. God can, and He is working from that vantage point, not yours.
+The second half of that verse carries the tension honestly. He has set eternity in the human heart, yet no one can fathom what God has done from beginning to end. You were made to sense that something larger is at work. That longing in you for resolution, for the thing to finally come through, for the season to turn, is not impatience.
+
+It is eternity pressing against time inside you. But the same verse that names that longing also names its limit. You cannot see the full arc from where you stand. God can, and He is working from that vantage point, not yours.
 
 ## THE TWO DAYS THAT CHANGED EVERYTHING.
 
@@ -36,16 +38,21 @@ When Jesus finally told His disciples it was time to go to Lazarus, He said some
 
 Jesus was glad, because the two days He waited were precision. If He had gone immediately, Lazarus would have been healed and the story would have ended there. Something they had already seen many times before. What Jesus was moving toward was a resurrection, something that would produce a quality of faith in the people present that a healing could not have generated. The delay was not the absence of love, it was the depth of it.
 
-Mary and Martha could not have known that while they were grieving. They could not have prayed for what Jesus was about to do, because it was outside the frame of what they thought was still possible. By the time Jesus arrived, Lazarus had been in the tomb four days. Martha said to Him, Lord, if You had been here, my brother would not have died. She was right about what He could have done. She had not yet understood what He was still going to do.
+Mary and Martha could not have known that while they were grieving. They could not have prayed for what Jesus was about to do, because it was outside the frame of what they thought was still possible. By the time Jesus arrived, Lazarus had been in the tomb four days.
+
+Martha said to Him, Lord, if You had been here, my brother would not have died. She was right about what He could have done. She had not yet understood what He was still going to do.
 
 ## WHEN GOD SEEMS TO ARRIVE LATE.
 
 Most seasons of waiting feel exactly like the gap between the message Mary and Martha sent and the moment Jesus arrived at the tomb, you know He heard you, you know He loves you and you cannot understand why He has not moved yet. That gap is where faith is either built into something that will hold the weight of what God is about to do, or abandoned before the full picture arrives.
+
 Isaiah 60:22 carries a promise that speaks directly into that gap.
 
 > *"A little one shall become a thousand, and a small one a strong nation. I, the Lord, will hasten it in its time." Isaiah 60:22 NKJV*
 
-In its time is His time. Not in your time, not in the time you calculated when you first brought the request to God, but in the time God has already set for it. And when that time comes, the same verse says He will hasten it. There is no slowness in the arrival once the appointed moment comes. What felt delayed in the waiting becomes sudden in the release. Lazarus walked out of the tomb. The stone was rolled away. People who had come to mourn left having seen something they would never stop talking about.
+In its time is His time. Not in your time, not in the time you calculated when you first brought the request to God, but in the time God has already set for it. And when that time comes, the same verse says He will hasten it.
+
+There is no slowness in the arrival once the appointed moment comes. What felt delayed in the waiting becomes sudden in the release. Lazarus walked out of the tomb. The stone was rolled away. People who had come to mourn left having seen something they would never stop talking about.
 
 The delay you are living in right now is not the end of the story. It is the setting being prepared for the scale of what God has planned. You cannot see it from inside the waiting. Mary and Martha could not see it from inside their grief, but Jesus already knew exactly what He was walking toward when He stayed those two extra days.
 
