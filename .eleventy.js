@@ -116,8 +116,12 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.addFilter("verseData", (arr, slugs) => {
     const usable = (p) => p.data.scripture_text && p.data.scripture_text.length <= 230;
     const list = (slugs && slugs.length) ? arr.filter((p) => slugs.some((v) => matches(p, v))) : arr;
-    return list.filter(usable).map((p) => ({ t: p.data.scripture_text, r: (p.data.scripture || "").replace(/^[\u2014\u2013-]\s*/, ""), u: p.url }));
+    // Display only: turn straight quotation marks around the verse into curly ones, like the rest of the site.
+    const curly = (t) => t.trim().replace(/^"/, "\u201C").replace(/"$/, "\u201D");
+    return list.filter(usable).map((p) => ({ t: curly(p.data.scripture_text), r: (p.data.scripture || "").replace(/^[\u2014\u2013-]\s*/, ""), u: p.url }));
   });
+  // Display only: straight quotation marks around a verse become curly ones. The stored text is not changed.
+  eleventyConfig.addFilter("curlyQuotes", (t) => String(t || "").trim().replace(/^"/, "\u201C").replace(/"$/, "\u201D"));
   eleventyConfig.addFilter("jsonSafe", (v) => JSON.stringify(v).replace(/</g, "\\u003c"));
   eleventyConfig.addFilter("head", (arr, n) => arr.slice(0, n));
   eleventyConfig.addFilter("concat", (a, b) => a.concat(b));

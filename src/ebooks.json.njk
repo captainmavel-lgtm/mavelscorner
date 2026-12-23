@@ -18,7 +18,7 @@ eleventyExcludeFromCollections: true
     "page_count": {{ ebook.data.page_count | default("") | dump | safe }},
     "featured": {{ ebook.data.featured | default(false) | dump | safe }},
     "tags": {{ ebook.data.tags | default([]) | dump | safe }},
-    "url": {{ ebook.url | dump | safe }},
+    "url": {{ (ebook.url or ("/_ebooks/" + (ebook.inputPath | replace("./src/_ebooks/", "") | replace(".md", "")) + "/")) | dump | safe }},
     "body_html": {{ ebook.templateContent | default("") | dump | safe }}
   }{% if not loop.last %},{% endif %}
 {% endfor %}
