@@ -142,7 +142,10 @@ module.exports = function(eleventyConfig) {
   });
 
   eleventyConfig.addCollection("devotional", function(collectionApi) {
-    return collectionApi.getFilteredByGlob("src/_devotionals/*.md");
+    // Preview-only sample (never on the live site): added only for Netlify branch deploys.
+    const globs = ["src/_devotionals/*.md"];
+    if (process.env.CONTEXT === "branch-deploy" || process.env.MC_PREVIEW_SAMPLES === "1") globs.push("src/_preview-samples/*.md");
+    return collectionApi.getFilteredByGlob(globs);
   });
 
   eleventyConfig.addCollection("testimony", function(collectionApi) {

@@ -14,7 +14,7 @@ function read(dir) {
 }
 const today = new Date().toISOString().slice(0, 10);
 const pages = [
-  { key: "devotionals", label: "Devotionals", url: "/devotionals/", live: read("_devotionals").length >= 2 },
+  { key: "devotionals", label: "Devotionals", url: "/devotionals/", live: read("_devotionals").length + ((process.env.CONTEXT === "branch-deploy" || process.env.MC_PREVIEW_SAMPLES === "1") ? read("_preview-samples").length : 0) >= 2 },
   { key: "ebooks", label: "Ebooks", url: "/ebooks/", live: read("_ebooks").length >= 2 },
   { key: "events", label: "Events", url: "/events/", live: read("_events").filter((e) => e.event_date && new Date(e.event_date).toISOString().slice(0, 10) >= today).length >= 1 },
   { key: "quotes", label: "Quotes", url: "/quotes/", live: read("_quotes").length >= 2 },
