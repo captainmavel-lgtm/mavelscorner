@@ -166,12 +166,9 @@ body.mc-locked { overflow: hidden; }
 .mc-chip-btn:hover { background: rgba(200,151,58,.16); border-color: rgba(200,151,58,.8); }
 .mc-chip-btn:active { transform: scale(.97); }
 .mc-chip-btn .mc-icon { width: 22px; height: 22px; stroke-width: 1.6; }
-.mc-listen-btn { color: var(--mc-gold-soft); }
-.mc-listen-btn .mc-icon { color: var(--mc-gold); transition: transform var(--mc-t-base) var(--mc-ease); }
-.mc-listen-btn:hover .mc-icon { transform: translateY(-1px) scale(1.06); }
-.mc-mic-icon { color: #ECE6DE; fill: #ECE6DE; height: 32px; width: auto; aspect-ratio: 720 / 1128; display: block; flex: none; transition: transform var(--mc-t-base) var(--mc-ease); }
-.mc-listen-btn:hover .mc-mic-icon { transform: translateY(-1px) scale(1.06); }
-.mc-listen-label { display: none; }
+.mc-listen-btn { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 44px; height: 44px; min-width: 44px; padding: 0; border-radius: 50%; cursor: pointer; color: #F3EFE7; background: rgba(255,255,255,.03); border: 1px solid rgba(200,151,58,.30); transition: color 200ms ease, border-color 200ms ease; }
+.mc-listen-btn:hover, .mc-listen-btn:active, .mc-listen-btn[aria-expanded="true"] { color: #E3C07A; border-color: #E3C07A; }
+.mc-mic-icon { width: 22px; height: 22px; display: block; flex: none; fill: currentColor; }
 .mc-close { width: 44px; padding: 0; border-radius: 50%; }
 
 /* ── Header ───────────────────────────────────────── */
@@ -196,10 +193,6 @@ header.mc-header nav.mc-nav { display: none; margin-inline: auto; }
 .mc-nav-link:hover::after, .mc-nav-link[aria-current="page"]::after { transform: scaleX(1); }
 .mc-nav-link[aria-current="page"] { color: var(--mc-gold); font-weight: 600; }
 .mc-actions { display: flex; align-items: center; gap: var(--mc-space-2); margin-left: auto; }
-@media (min-width: 640px) {
-  .mc-listen-label { display: inline; }
-  .mc-listen-btn { padding: 0 18px 0 14px; }
-}
 @media (min-width: 768px) { .mc-logo img { height: 46px; } }
 @media (min-width: 1024px) {
   header.mc-header nav.mc-nav { display: flex; align-items: center; height: 100%; }
