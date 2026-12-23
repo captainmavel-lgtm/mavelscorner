@@ -97,7 +97,7 @@ permalink: /blog/index.html
     var filtering = !!(term || cat);
     more.hidden = filtering || match <= shown;
     empty.hidden = match !== 0;
-    count.textContent = match === 0 ? 'No articles found' : (filtering ? match + (match === 1 ? ' article' : ' articles') : 'Showing ' + Math.min(visible, match) + ' of ' + match + ' more articles');
+    count.textContent = match === 0 ? 'No articles found' : (filtering ? match + (match === 1 ? ' article' : ' articles') : Math.min(visible, match) + ' of ' + match + ' more articles shown');
   }
   chips.forEach(function (c) {
     c.addEventListener('click', function () {

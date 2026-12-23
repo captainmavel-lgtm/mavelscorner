@@ -26,39 +26,35 @@
     var scriptureText = get("scripture_text");
     var imagePath = get("featured_image");
     var image = imagePath ? props.getAsset(imagePath) : null;
-    var tags = get("tags");
-    var tagList = tags && tags.toJS ? tags.toJS() : [];
-    tagList = tagList.filter(function (t) { return t && t !== "post"; });
 
-    var meta = [];
-    if (category) { meta.push(h("span", { className: "pv-category", key: "c" }, category)); }
-    if (date) { meta.push(h("span", { className: "pv-date", key: "d" }, date)); }
-
-    var hero = h("header", { className: "pv-hero" },
-      h("div", { className: "pv-hero-inner" },
-        meta.length ? h("div", { className: "pv-meta" }, meta) : null,
-        h("h1", { className: "pv-title" }, title || "Untitled post"),
-        subtitle ? h("p", { className: "pv-subtitle" }, subtitle) : null
-      )
-    );
+    var metaLine = date ? [date] : [];
+    var photo = image
+      ? h("figure", { className: "pv-photo" }, h("div", { className: "pv-photo-frame" }, h("img", { src: image.toString(), alt: "" })))
+      : null;
 
     var scriptureBlock = (scripture || scriptureText)
-      ? h("figure", { className: "pv-scripture" },
-          scriptureText ? h("blockquote", null, scriptureText) : null,
-          scripture ? h("figcaption", null, scripture) : null
+      ? h("figure", { className: "pv-verse", style: { marginInline: 0 } },
+          scriptureText ? h("p", null, scriptureText) : null,
+          scripture ? h("cite", null, scripture) : null
         )
       : null;
 
-    var article = h("article", { className: "pv-article" },
-      h("div", { className: "pv-article-inner" },
-        image ? h("figure", { className: "pv-image" }, h("img", { src: image.toString(), alt: title || "" })) : null,
-        tagList.length ? h("div", { className: "pv-tags" }, tagList.map(function (t) { return h("span", { className: "pv-tag", key: t }, "#" + t); })) : null,
-        scriptureBlock,
-        h("div", { className: "pv-body" }, props.widgetFor("body") || h("p", { className: "pv-empty" }, "Start writing"))
-      )
+    var header = h("header", null,
+      h("div", { className: "pv-col" },
+        h("p", { className: "pv-top" }, h("span", { className: "pv-category" }, category || "Category")),
+        h("h1", { className: "pv-title" }, title || "Untitled post"),
+        subtitle ? h("p", { className: "pv-subtitle" }, subtitle) : null,
+        metaLine.length ? h("p", { className: "pv-meta" }, metaLine.join(" ")) : null
+      ),
+      photo
     );
 
-    return h("div", { className: "pv-page" }, hero, article);
+    var body = h("article", { className: "pv-col" },
+      scriptureBlock,
+      h("div", { className: "pv-body" }, props.widgetFor("body") || h("p", { className: "pv-empty" }, "Start writing to see your message here."))
+    );
+
+    return h("div", { className: "pv-page" }, header, body);
   }
 
   CMS.registerPreviewTemplate("blog", BlogPreview);

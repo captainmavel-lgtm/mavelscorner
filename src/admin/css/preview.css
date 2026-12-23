@@ -1,63 +1,60 @@
-/* Preview pane styles for the blog post live preview.
-   Mirrors the live article page (src/_includes/post.njk plus
-   src/assets/css/typography.css): navy hero, white article, gold scripture
-   rules. Colours, weights and sizes are copied from the public page so the
-   preview matches what readers see. */
-@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&display=swap");
+/* Live preview for the Blog posts collection.
+   Mirrors the redesigned public article (src/_includes/post.njk with
+   editorial.css): warm paper page, teal category label, Plus Jakarta Sans
+   title, Cormorant Garamond italic Scripture and blockquotes, a 16:10 photo,
+   a 46rem reading column and a drop cap. Colours and sizes are copied from
+   the public design tokens. These styles load only inside the preview pane,
+   never in the administration interface. */
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,600;0,700;0,800;1,400&family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap");
 
 :root {
   --font-primary: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
   --font-editorial: "Cormorant Garamond", Georgia, serif;
-  --teal: #1B9AAA; --teal-light: #22b8cc; --white: #FFFFFF; --navy: #0D2B30; --gold: #C8973A; --cream: #FBF8F3;
-  --text-mid: #3d4f52; --text-light: #6b7c7f;
+  --navy: #0D2B30; --navy-soft: #173C41; --teal-dark: #126F66; --gold: #C8973A; --gold-dark: #805A16;
+  --paper: #FAF8F4; --text-secondary: #526567; --border: #E7E1D7; --prose: #1B3A3F;
+  --gutter: clamp(20px, 4vw, 48px);
 }
 *, *::before, *::after { box-sizing: border-box; }
-html, body { margin: 0; background: #fff; }
-.pv-page { font-family: var(--font-primary); color: #1a1a2e; line-height: 1.7; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
-.pv-page h1, .pv-page h2, .pv-page h3 { font-family: var(--font-primary); }
+html, body { margin: 0; background: var(--paper); }
+.pv-page { font-family: var(--font-primary); color: var(--navy); -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; padding: clamp(28px, 5vw, 72px) 0 clamp(40px, 6vw, 80px); }
+.pv-col { max-width: 46rem; margin-inline: auto; padding-inline: var(--gutter); }
 
-/* Hero (.post-page-hero) */
-.pv-hero { position: relative; background: var(--navy); padding: 3.5rem 2rem 3.5rem; overflow: hidden; }
-.pv-hero::before { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse 70% 60% at 20% 50%, rgba(27,154,170,0.14) 0%, transparent 60%), radial-gradient(ellipse 40% 50% at 80% 30%, rgba(200,151,58,0.08) 0%, transparent 55%); }
-.pv-hero-inner { position: relative; max-width: 780px; margin: 0 auto; }
-.pv-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; margin-bottom: 1.5rem; }
-.pv-category { display: inline-block; font-size: 0.65rem; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: var(--teal); background: rgba(27,154,170,0.1); padding: 0.25rem 0.65rem; border-radius: 2px; }
-.pv-date { font-size: 0.75rem; color: rgba(255,255,255,0.4); letter-spacing: 0.08em; }
-.pv-title { margin: 0 0 1rem; color: var(--white); font-weight: 800; line-height: 1.15; font-size: clamp(1.75rem, 1.2rem + 2.4vw, 3rem); text-wrap: balance; overflow-wrap: anywhere; }
-.pv-subtitle { margin: 0; font-size: 1.1rem; color: rgba(255,255,255,0.6); font-style: italic; font-family: var(--font-editorial); line-height: 1.7; }
+.pv-top { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; margin: 0 0 20px; }
+.pv-category { font: 700 0.75rem/1 var(--font-primary); letter-spacing: .14em; text-transform: uppercase; color: var(--teal-dark); }
+.pv-title { margin: 0 0 20px; font: 800 clamp(1.875rem, 1.2rem + 3vw, 3.5rem)/1.1 var(--font-primary); letter-spacing: -.028em; color: var(--navy); text-wrap: balance; overflow-wrap: break-word; }
+.pv-subtitle { margin: 0 0 24px; font: italic 500 clamp(1.3rem, 1.1rem + .9vw, 1.75rem)/1.35 var(--font-editorial); color: var(--gold-dark); text-wrap: balance; }
+.pv-meta { margin: 0 0 32px; font-size: .875rem; color: var(--text-secondary); }
 
-/* Article (.article-body) */
-.pv-article { background: var(--white); padding: 3rem 2rem 4rem; }
-.pv-article-inner { max-width: 720px; margin: 0 auto; }
-.pv-image { margin: 0 0 2.25rem; }
-.pv-image img { display: block; width: 100%; height: auto; border-radius: 8px; }
-.pv-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 2rem; }
-.pv-tag { font-size: 0.65rem; background: rgba(27,154,170,0.08); color: var(--teal); border: 1px solid rgba(27,154,170,0.2); padding: 0.2rem 0.55rem; border-radius: 2px; }
+.pv-photo { margin: 0 auto 32px; max-width: 64rem; padding-inline: var(--gutter); }
+.pv-photo-frame { position: relative; aspect-ratio: 16 / 10; width: min(100%, 860px); margin-inline: auto; overflow: hidden; border-radius: 8px; background: var(--navy-soft); }
+.pv-photo-frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 
-/* Scripture reference and text, shown above the body in the preview */
-.pv-scripture { margin: 0 0 2.25rem; border-left: 3px solid var(--gold); background: rgba(200,151,58,0.06); border-radius: 0 8px 8px 0; padding: 1.5rem 2rem; }
-.pv-scripture blockquote { margin: 0 0 0.5rem; font-family: var(--font-editorial); font-style: italic; color: var(--navy); font-size: clamp(1.45rem, 1.15rem + 1.2vw, 2rem); line-height: 1.4; }
-.pv-scripture figcaption { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); }
+.pv-verse { margin: 0 0 40px; padding: 24px 0 24px 24px; border-left: 3px solid var(--gold); }
+.pv-verse p { margin: 0; font: italic 500 clamp(1.4375rem, 1.15rem + 1.3vw, 2.25rem)/1.35 var(--font-editorial); color: var(--navy); text-wrap: balance; }
+.pv-verse cite { display: block; margin-top: 12px; font: 700 .75rem/1.2 var(--font-primary); letter-spacing: .14em; text-transform: uppercase; color: var(--gold-dark); font-style: normal; }
 
-.pv-body p, .pv-body li { font-size: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem); color: var(--text-mid); line-height: 1.75; }
-.pv-body p { margin: 0 0 1.5rem; }
-.pv-body h2 { font-size: clamp(1.5rem, 1.25rem + 1vw, 2rem); line-height: 1.25; color: var(--navy); margin: 2.75rem 0 1.1rem; font-weight: 700; text-wrap: balance; }
-.pv-body h3 { font-size: 1.25rem; color: var(--navy); margin: 2rem 0 0.8rem; font-weight: 700; }
-.pv-body a { color: var(--teal); text-decoration: underline; text-underline-offset: 3px; }
-.pv-body ul, .pv-body ol { padding-left: 1.4rem; margin: 0 0 1.5rem; }
-.pv-body li { margin-bottom: 0.4rem; }
-.pv-body img { max-width: 100%; height: auto; border-radius: 8px; }
-.pv-body blockquote { border-left: 3px solid var(--gold); background: rgba(200,151,58,0.06); border-radius: 0 8px 8px 0; padding: 1.5rem 2rem; margin: 2.25rem 0; }
-.pv-body blockquote p { font-family: var(--font-editorial); font-style: italic; font-size: clamp(1.4rem, 1.15rem + 1vw, 1.75rem); color: var(--navy); line-height: 1.45; margin-bottom: 0.5rem; }
-.pv-body blockquote p:last-child { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); font-style: normal; font-family: var(--font-primary); margin-bottom: 0; }
-.pv-empty { color: var(--text-light); font-style: italic; }
+.pv-body { font-size: clamp(1.0625rem, 1rem + 0.25vw, 1.25rem); line-height: 1.78; color: var(--prose); overflow-wrap: break-word; }
+.pv-body > * + * { margin-top: 1.5em; }
+.pv-body p { margin: 0; }
+.pv-body > div > p:first-child:not(.pv-empty)::first-letter, .pv-body > p:first-child:not(.pv-empty)::first-letter { font: 700 3.4em/.85 var(--font-primary); float: left; padding: .08em .1em 0 0; color: var(--teal-dark); }
+.pv-body h2, .pv-body h3, .pv-body h4 { color: var(--navy); line-height: 1.2; letter-spacing: -.015em; font-weight: 800; font-family: var(--font-primary); text-wrap: balance; }
+.pv-body h2 { font-size: clamp(1.5rem, 1.2rem + 1.2vw, 2.125rem); margin-top: 2.2em; }
+.pv-body h3 { font-size: clamp(1.25rem, 1.1rem + .6vw, 1.5rem); margin-top: 1.9em; }
+.pv-body a { color: var(--teal-dark); text-decoration: underline; text-underline-offset: 3px; font-weight: 600; }
+.pv-body strong { color: var(--navy); font-weight: 700; }
+.pv-body ul, .pv-body ol { padding-left: 1.4em; }
+.pv-body li::marker { color: var(--gold-dark); font-weight: 700; }
+.pv-body blockquote { margin: 2em 0; padding: .4em 0 .4em 1.25em; border-left: 3px solid var(--gold); }
+.pv-body blockquote p { font: italic 500 clamp(1.4rem, 1.15rem + 1vw, 1.875rem)/1.4 var(--font-editorial); color: var(--navy); }
+.pv-body blockquote p + p { margin-top: .6em; }
+.pv-body blockquote p:last-child:not(:first-child) { font: 700 .75rem/1.4 var(--font-primary); letter-spacing: .12em; text-transform: uppercase; color: var(--gold-dark); font-style: normal; }
+.pv-body img, .pv-body video { max-width: 100%; height: auto; border-radius: 8px; display: block; margin-inline: auto; }
+.pv-body iframe { max-width: 100%; border: 0; border-radius: 8px; }
+.pv-body hr { border: 0; height: 1px; background: var(--border); margin-block: 2.5em; }
+.pv-empty, .pv-placeholder { color: var(--text-secondary); font-style: italic; }
 
-@media (max-width: 767px) {
-  .pv-hero { padding: 2.5rem 1.25rem 2.5rem; }
-  .pv-article { padding: 2rem 1.25rem 3rem; }
-  .pv-scripture, .pv-body blockquote { padding: 1.25rem 1.25rem; }
-}
+@media (max-width: 767px) { .pv-body > div > p:first-child:not(.pv-empty)::first-letter, .pv-body > p:first-child:not(.pv-empty)::first-letter { font-size: 3em; } }
 
 /* Other collections use Decap's default preview: give it the same type and spacing */
-body:not(:has(.pv-page)) { font-family: var(--font-primary); color: #1a1a2e; padding: 1.5rem; line-height: 1.7; background: #fff; }
+body:not(:has(.pv-page)) { font-family: var(--font-primary); color: var(--navy); padding: 1.5rem; line-height: 1.7; background: #fff; }
 body:not(:has(.pv-page)) h1, body:not(:has(.pv-page)) h2, body:not(:has(.pv-page)) h3 { font-family: var(--font-primary); font-weight: 800; color: var(--navy); line-height: 1.2; }

@@ -40,7 +40,7 @@ permalink: false
   </div>
   {% if hasPhoto %}
   <figure class="ed-article-photo">
-    <div class="ed-photo-frame"><img src="{{ featured_image | imgsrc }}" srcset="{{ featured_image | imgw(640) }} 640w, {{ featured_image | imgw(1000) }} 1000w, {{ featured_image | imgw(1400) }} 1400w" sizes="(min-width: 1024px) 1000px, 100vw" alt="" width="1600" height="1000" fetchpriority="high" decoding="async"></div>
+    <div class="ed-photo-frame"><img src="{{ featured_image | imgsrc }}" srcset="{{ featured_image | imgw(640) }} 640w, {{ featured_image | imgw(800) }} 800w, {{ featured_image | imgw(1000) }} 1000w, {{ featured_image | imgw(1400) }} 1400w" sizes="(min-width: 1024px) 1000px, 100vw" alt="" width="1600" height="1000" fetchpriority="high" decoding="async"></div>
   </figure>
   {% endif %}
 </header>
@@ -52,7 +52,7 @@ permalink: false
 
   {% if scripture and scripture_text %}
   <figure class="ed-article-verse" style="margin-inline:0">
-    <p>{{ scripture_text }}</p>
+    <p>{{ scripture_text | curlyQuotes }}</p>
     <cite>{{ scripture | ref }}</cite>
   </figure>
   {% endif %}

@@ -12,7 +12,7 @@ eleventyExcludeFromCollections: true
     "date": {{ devotional.data.date | dump | safe }},
     "date_display": {{ devotional.data.date | readableDate | dump | safe }},
     "featured_image": {{ devotional.data.featured_image | default("") | dump | safe }},
-    "url": {{ devotional.url | dump | safe }},
+    "url": {{ (devotional.url or ("/_devotionals/" + (devotional.inputPath | replace("./src/_devotionals/", "") | replace(".md", "")) + "/")) | dump | safe }},
     "body_html": {{ devotional.templateContent | default("") | dump | safe }}
   }{% if not loop.last %},{% endif %}
 {% endfor %}

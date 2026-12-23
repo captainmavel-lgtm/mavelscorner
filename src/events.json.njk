@@ -21,7 +21,7 @@ eleventyExcludeFromCollections: true
     "cost_amount": {{ event.data.cost_amount | default("") | dump | safe }},
     "contact_info": {{ event.data.contact_info | default("") | dump | safe }},
     "featured": {{ event.data.featured | default(false) | dump | safe }},
-    "url": {{ event.url | dump | safe }},
+    "url": {{ (event.url or ("/_events/" + (event.inputPath | replace("./src/_events/", "") | replace(".md", "")) + "/")) | dump | safe }},
     "body_html": {{ event.templateContent | default("") | dump | safe }}
   }{% if not loop.last %},{% endif %}
 {% endfor %}

@@ -328,3 +328,9 @@ a.ed-card-art:hover img, a.ed-feat-art:hover img { transform: scale(1.03); }
   .ed-hero-art:not(.ed-hero-art--photo) .ed-type-art-text { font-size: clamp(1.9rem, 2.9vw, 2.8rem); line-height: 1.25; }
   .ed-hero-verse-text { font-size: clamp(1.3rem, 2vw, 1.8rem); }
 }
+
+/* Narrow phones: the dots between date, reading time and Audio can end up alone at the end of a line, so they give way to spacing. */
+@media (max-width: 479px) {
+  .ed-meta > span[aria-hidden="true"] { display: none; }
+  .ed-meta { column-gap: 14px; }
+}

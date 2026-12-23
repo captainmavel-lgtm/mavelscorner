@@ -59,6 +59,7 @@ body.feed-ready .ed-meta .needs-feed { display: inline; }
 .ab-prose { max-width: var(--mc-read); }
 .ab-prose p { margin: 0 0 1.4em; font-size: var(--mc-fs-body-article); line-height: 1.75; }
 .ab-prose .ed-article-verse { margin-block: var(--mc-space-10); }
+.ab-prose .ed-article-verse p { margin: 0; font: italic 500 var(--mc-fs-scripture)/1.35 var(--mc-font-serif); }
 @media (min-width: 1024px) {
   .ab-story { grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: clamp(40px, 6vw, 96px); }
   .ab-story-head { position: sticky; top: calc(var(--mc-header-h) + 32px); align-self: start; }
@@ -152,3 +153,8 @@ body.feed-ready .ed-meta .needs-feed { display: inline; }
 .pg-ep-art img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .pg-ep-main { flex: 1; }
 @media (min-width: 640px) { .pg-ep-art { width: 88px; height: 88px; } }
+
+/* Category labels that wrap onto two lines need room between the lines (episode rows). */
+.pg-ep-main .mc-category { line-height: 1.35; }
+
+.fm-group select { text-overflow: ellipsis; }

@@ -391,3 +391,29 @@ collections:
               search_fields: ["title"]
               value_field: "{{slug}}"
               display_fields: ["title"]
+
+          - label: "Scripture of the moment: articles to draw from"
+            name: "scripture_articles"
+            widget: "list"
+            required: false
+            hint: "Optional. The homepage Scripture changes each week and uses the verse of these articles, in order. Leave empty to use the verse of every article."
+            field:
+              label: "Article"
+              name: "article"
+              widget: "relation"
+              collection: "blog"
+              search_fields: ["title"]
+              value_field: "{{slug}}"
+              display_fields: ["title"]
+
+          - label: "Scripture of the moment: choose your own verse"
+            name: "scripture_text"
+            widget: "text"
+            required: false
+            hint: "Optional. Type a verse here to show it on the homepage instead of the weekly one. Leave empty to go back to the weekly Scripture."
+
+          - label: "Scripture of the moment: reference for your own verse"
+            name: "scripture_reference"
+            widget: "string"
+            required: false
+            hint: "For example, Isaiah 41:10. Needed only when you type your own verse above."
