@@ -44,7 +44,9 @@ God has not given up on you because you have questions. He has not moved away fr
 ## Something To Think About.
 
 What is one honest question about your faith you have been afraid to bring directly to God?
+
 Where have you been performing certainty instead of admitting where you genuinely struggle to believe?
+
 What would it look like to trust that God can hold both your faith and your doubt at the same time?
 
 ## Prayer.

@@ -41,7 +41,9 @@ This is where we will pause for now, but it is not where Joseph's story ends, an
 ## Something To Think About.
 
 What is the version of the pit in your own life, the moment that felt like an ending rather than a beginning?
+
 Where have you been measuring God's faithfulness by how quickly your situation changed instead of by what He is building underneath it?
+
 What would it look like to hold both truths Joseph held, naming what happened as wrong while still trusting God with what comes next?
 
 ## Prayer.

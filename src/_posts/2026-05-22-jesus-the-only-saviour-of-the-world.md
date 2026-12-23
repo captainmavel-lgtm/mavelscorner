@@ -84,5 +84,7 @@ Take a moment with these questions. No performance needed. Just honesty.
 ## Your Challenge This Week
 
 
+
 Tell Him the thing you have been keeping from Him.
+
 This week, find a quiet moment and bring the thing to Jesus that you have been convinced disqualifies you from His love. Say it out loud to Him. Not a polished version of it. The real, unedited, honest thing. Then read Romans 5:8 over it. Let His Word be the last thing spoken over that situation. You are not confessing to earn forgiveness. You are simply coming to a Saviour who already knows and already paid the price. That conversation, honest and unguarded, is where healing tends to begin.

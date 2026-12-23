@@ -48,7 +48,9 @@ But for those who have come through that season and are standing on the other si
 **Something To Think About**
 
 Have you ever allowed yourself to be fully honest with God about the pain you have carried in private, or have you kept a version of it hidden even in prayer?
+
 When you think about the moments you almost did not make it through, what or who held you? Are you able to see any part of God's hand in that now?
+
 What would it mean for you to believe, even slightly, that the fact you are still here is not an accident?
 
 **Prayer**

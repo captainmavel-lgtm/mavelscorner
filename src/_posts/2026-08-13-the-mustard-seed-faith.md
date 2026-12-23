@@ -45,6 +45,7 @@ This is the pattern of Kingdom faith, it does not begin impressively but honestl
 ## Trusting God With What Feels Like Not Enough.
 
 You may have been living with a quiet, persistent belief that your faith is not enough to qualify you for what you have been praying about but the mustard seed does not qualify by its size, it qualifies by its nature. A seed contains within it everything it needs to become what it was designed to be. The information for the tree is already inside the seed. The capacity for the impossible is already inside the faith God has given you, however thin it feels right now.
+
 Hebrews 11:1 says that faith is the substance of things hoped for, the evidence of things not seen. Substance and evidence. God is looking for something real enough to plant. Something honest enough to go down into hard ground and keep going before it sees any light.
 
 That is the kind of faith God works with. Not the kind that has never doubted, but the kind that doubted and showed up anyway. Not the kind that feels enormous and unshakeable, but the kind that is genuinely, quietly, stubbornly in the ground.

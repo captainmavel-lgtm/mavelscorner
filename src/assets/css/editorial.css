@@ -249,7 +249,9 @@ a.ed-card-art:hover img, a.ed-feat-art:hover img { transform: scale(1.03); }
 
 .ed-prose { font-size: var(--mc-fs-body-article); line-height: 1.78; color: #1B3A3F; overflow-wrap: break-word; }
 .ed-prose > * + * { margin-top: 1.5em; }
-.ed-prose p { margin: 0; }
+.ed-prose p { margin-bottom: 0; }
+.ed-prose > :first-child { margin-top: 0; }
+.ed-prose li p, .ed-prose blockquote p { margin: 0; }
 .ed-prose > p:first-child::first-letter { font: 700 3.4em/.85 var(--mc-font); float: left; padding: .08em .1em 0 0; color: var(--mc-teal-dark); }
 .ed-prose h2, .ed-prose h3, .ed-prose h4 { color: var(--mc-navy); line-height: 1.2; letter-spacing: -.015em; font-weight: 800; text-wrap: balance; }
 .ed-prose h2 { font-size: clamp(1.5rem, 1.2rem + 1.2vw, 2.125rem); margin-top: 2.2em; }
