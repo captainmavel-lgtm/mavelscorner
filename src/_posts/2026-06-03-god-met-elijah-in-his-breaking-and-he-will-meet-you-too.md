@@ -10,6 +10,7 @@ excerpt: Nobody around you knew that you kept going to work, answering messages,
   carry, you folded your hands or bowed your head and asked God to take you. Not
   in anger or rebellion but you were just completely tired of life.
 tags: []
+featured_image: /images/uploads/011-god-met-elijah-in-his-breaking-and-he-will-meet-you-too.webp
 ---
 Nobody around you knew that you kept going to work, answering messages, laughing at the right moments, looking completely fine on the outside but somewhere in the quiet, when the weight of everything became too heavy to carry, you folded your hands or bowed your head and asked God to take you. Not in anger or rebellion but you were just completely tired of life. You were tired in a way that sleep could not touch, and in that moment, leaving this earth felt like the only door that made sense.
 

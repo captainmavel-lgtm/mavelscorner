@@ -10,6 +10,7 @@ excerpt: Some stories are too painful to have made sense while they were
   happening. Joseph's brothers stripped him of his favourite coat, threw him
   into a pit, and sold him into slavery, all before he turned eighteen.
 tags: []
+featured_image: /images/uploads/020-the-pit-did-not-end-josephs-story.webp
 ---
 Some stories are too painful to have made sense while they were happening. Joseph's brothers stripped him of his favourite coat, threw him into a pit, and sold him into slavery, all before he turned eighteen. If you had asked Joseph in that pit what God was doing, he would not have had an answer. There was no version of that moment that looked like the beginning of anything good.
 

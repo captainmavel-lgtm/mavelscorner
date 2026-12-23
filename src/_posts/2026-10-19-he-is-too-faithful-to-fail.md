@@ -9,6 +9,7 @@ excerpt: "The book of Lamentations was written over a city that no longer
   existed. Jerusalem had been besieged, breached, and emptied. The temple, which
   had stood as the dwelling place of God among His people, lay in ashes. "
 tags: []
+featured_image: /images/uploads/040-he-is-too-faithful-to-fail.webp
 ---
 ### And Jeremiah Sat Down In The Ruins Of Jerusalem.
 

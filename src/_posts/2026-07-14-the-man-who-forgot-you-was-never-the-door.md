@@ -9,6 +9,7 @@ excerpt: He said he would put in a word. He had seen what you were capable of,
   watched you work with the kind of clarity and faithfulness that does not go
   unnoticed, and when the moment came he told you he would remember you.
 tags: []
+featured_image: /images/uploads/023-the-man-who-forgot-you-was-never-the-door.webp
 ---
 He said he would put in a word. He had seen what you were capable of, watched you work with the kind of clarity and faithfulness that does not go unnoticed, and when the moment came he told you he would remember you. He seemed genuine. You had no reason not to believe him. So you waited, not with obsessive attention but with the quiet confidence of someone who had been seen by the right person at the right time.
 

@@ -11,6 +11,7 @@ excerpt: "There is a widow in the Bible who had nothing left. Her husband was
   as payment for a debt she could not clear. That was the whole of what 2 Kings
   4:1 gives us. "
 tags: []
+featured_image: /images/uploads/038-your-tomorrow-is-guaranteed.webp
 ---
 There is a widow in the Bible who had nothing left. Her husband was dead, her sons were gone, and a creditor was on his way to take her children as payment for a debt she could not clear. That was the whole of what 2 Kings 4:1 gives us. No backstory, no explanation of how she got here. Just a woman at the absolute end of everything she had, standing in a doorway, crying out to Elisha.
 

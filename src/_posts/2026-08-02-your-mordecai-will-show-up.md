@@ -13,6 +13,7 @@ excerpt: Nobody warned Esther nor sat her down to explain what the next few
   was an ordinary Jewish girl living under the roof of her older cousin. The
   next, she was queen of Persia.
 tags: []
+featured_image: /images/uploads/028-your-mordecai-will-show-up.webp
 ---
 Nobody warned Esther nor sat her down to explain what the next few years would look like when she walked through the palace gates. One day she was an ordinary Jewish girl living under the roof of her older cousin. The next, she was queen of Persia, not because she campaigned for it or because she had a plan but because God had already decided that she needed to be in a room she could not have gotten into on her own and He needed someone to help her get there.
 

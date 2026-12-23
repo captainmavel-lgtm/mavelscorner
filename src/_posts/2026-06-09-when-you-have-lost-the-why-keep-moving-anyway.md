@@ -9,6 +9,7 @@ excerpt: You have heard all the right things from all the right people and not
   and received nothing and somewhere along the way, you stopped being angry
   about it.
 tags: []
+featured_image: /images/uploads/013-when-you-have-lost-the-why-keep-moving-anyway.webp
 ---
 You have heard all the right things from all the right people and not one word of it has landed. You have prayed and felt nothing. You have waited and received nothing and somewhere along the way, you stopped being angry about it. You stopped feeling much of anything. That quiet numbness, the kind where you are going through the motions of being alive but you cannot actually feel yourself living, that is where you are, and you cannot find a single reason to keep going.
 

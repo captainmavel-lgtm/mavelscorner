@@ -12,6 +12,7 @@ excerpt: "Israel had barely left Egypt when Pharaoh changed his mind. The man
   son, who had personally told Moses to take the people and go, he changed his
   mind. "
 tags: []
+featured_image: /images/uploads/029-the-egyptians-you-see-today-you-shall-see-no-more.webp
 ---
 Israel had barely left Egypt when Pharaoh changed his mind. The man who had watched ten plagues devastate his nation, who had buried his firstborn son, who had personally told Moses to take the people and go, he changed his mind. He took six hundred choice chariots and every chariot in Egypt and pursued them. By the time Israel looked up, Pharaoh's entire army was bearing down on them. The sea was in front of them and every route of escape had closed.
 

@@ -9,6 +9,7 @@ scripture_text: “For the Lord your God has blessed you in all the work of your
 excerpt: You may not have been told by anybody that following God could lead you
   somewhere this quiet and this dry
 tags: []
+featured_image: /images/uploads/019-god-will-not-abandon-you-in-the-desert.webp
 ---
 You may not have been told by anybody that following God could lead you somewhere this quiet and this dry, this far from the green pastures everyone talks about in church, because the truth is, you expected the promise to come with a little more scenery along the way. Instead, you have been walking through what feels like sand for months now, watching the horizon stay exactly the same distance away no matter how many steps you take, wondering whether you missed a turn somewhere or whether this barren stretch was always part of the plan.
 

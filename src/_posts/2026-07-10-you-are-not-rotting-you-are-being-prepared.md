@@ -12,6 +12,7 @@ excerpt: "It is a Friday morning and nothing seem to have changed. The same
   inbox with no replies, the same situation with no way out, the same prayers
   going up and the same silence coming back down. "
 tags: []
+featured_image: /images/uploads/022-you-are-not-rotting-you-are-being-prepared.webp
 ---
 It is a Friday morning and nothing seem to have changed. The same inbox with no replies, the same situation with no way out, the same prayers going up and the same silence coming back down. You are not in crisis exactly, you are just tired in the specific way that comes from holding on longer than you planned, from doing the right thing in a season that has not rewarded it yet, from waking up faithful to a God whose timeline you cannot see and whose movement you cannot feel right now.
 
