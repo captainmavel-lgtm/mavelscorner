@@ -169,8 +169,8 @@ body.mc-locked { overflow: hidden; }
 .mc-listen-btn { color: var(--mc-gold-soft); }
 .mc-listen-btn .mc-icon { color: var(--mc-gold); transition: transform var(--mc-t-base) var(--mc-ease); }
 .mc-listen-btn:hover .mc-icon { transform: translateY(-1px) scale(1.06); }
-.mc-mic { height: 36px; width: auto; display: block; transition: transform var(--mc-t-base) var(--mc-ease); }
-.mc-listen-btn:hover .mc-mic { transform: translateY(-1px) scale(1.06); }
+.mc-podcast-icon { color: var(--mc-on-navy); width: 20px; height: 20px; fill: currentColor; display: block; flex: none; transition: transform var(--mc-t-base) var(--mc-ease), color var(--mc-t-base) var(--mc-ease); }
+.mc-listen-btn:hover .mc-podcast-icon { color: var(--mc-gold); transform: translateY(-1px) scale(1.06); }
 .mc-listen-label { display: none; }
 .mc-close { width: 44px; padding: 0; border-radius: 50%; }
 
