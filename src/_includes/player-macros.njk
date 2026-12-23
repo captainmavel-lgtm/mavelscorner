@@ -1,8 +1,8 @@
 {# Shared listening player markup. Wired by assets/js/mc-player.js, styled by assets/css/player.css.
    mode "article": the audio is prepared the first time someone presses play (the existing read aloud service).
    mode "feed": the latest episode is read from the podcast feed in the browser. #}
-{%- macro player(id, mode, title, page, label, dark, noplatforms) -%}
-<section class="mcp{% if dark %} mcp-dark{% endif %}" data-mc-player data-mode="{{ mode }}" data-state="idle" data-id="{{ id }}" data-title="{{ title }}" data-page="{{ page }}" aria-label="{{ label }}">
+{%- macro player(id, mode, title, page, label, dark, noplatforms, art) -%}
+<section class="mcp{% if dark %} mcp-dark{% endif %}" data-mc-player data-mode="{{ mode }}" data-state="idle" data-id="{{ id }}" data-title="{{ title }}" data-page="{{ page }}"{% if art %} data-art="{{ art | imgsq(512) }}"{% endif %} aria-label="{{ label }}">
   <div class="mcp-main">
     <button type="button" class="mcp-play" data-act="play" aria-label="Play {{ title }}">
       <svg class="mcp-i mcp-i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg>

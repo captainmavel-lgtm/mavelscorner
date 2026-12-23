@@ -137,7 +137,7 @@ permalink: /index.html
 <section class="ed-listen ed-navy ed-grain on-dark mc-on-dark" data-feed-host aria-labelledby="listen-title">
   <div class="ed-wrap">
     <div class="ed-listen-grid">
-      <div class="ed-listen-cover"><img src="/images/brand/podcast-cover-960.jpg" srcset="/images/brand/podcast-cover-480.jpg 480w, /images/brand/podcast-cover-960.jpg 960w" sizes="(min-width: 768px) 40vw, 360px" width="960" height="960" alt="Mavel's Corner podcast artwork" loading="lazy" decoding="async"></div>
+      <div class="ed-listen-cover">{% if hero.data.featured_image | imageOk %}<img src="{{ hero.data.featured_image | imgsq(720) }}" srcset="{{ hero.data.featured_image | imgsq(480) }} 480w, {{ hero.data.featured_image | imgsq(720) }} 720w, {{ hero.data.featured_image | imgsq(960) }} 960w" sizes="(min-width: 768px) 40vw, 360px" width="960" height="960" alt="" loading="lazy" decoding="async">{% else %}<img src="/images/brand/podcast-cover-960.jpg" srcset="/images/brand/podcast-cover-480.jpg 480w, /images/brand/podcast-cover-960.jpg 960w" sizes="(min-width: 768px) 40vw, 360px" width="960" height="960" alt="Mavel's Corner podcast artwork" loading="lazy" decoding="async">{% endif %}</div>
       <div class="ed-listen-copy">
         <p class="mc-eyebrow">The podcast</p>
         <h2 class="mc-section-heading" id="listen-title">Faith you can listen to.</h2>
@@ -148,7 +148,7 @@ permalink: /index.html
           <p class="ed-meta"><span data-feed-date>{{ hero.data.date | readableDate }}</span><span data-feed-dur hidden></span></p>
         </div>
         {% from "player-macros.njk" import player %}
-        {{ player("home-latest", "feed", hero.data.title, hero.url, "Listen to the latest episode", true, true) }}
+        {{ player("home-latest", "feed", hero.data.title, hero.url, "Listen to the latest episode", true, true, hero.data.featured_image if (hero.data.featured_image | imageOk) else "") }}
         <div class="ed-actions">
           <a class="mc-btn mc-btn-primary feed-fallback" href="{{ hero.url }}#listen">Listen to this message</a>
           <a class="mc-btn mc-btn-primary needs-feed" href="/podcast/">Explore all episodes</a>

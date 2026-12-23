@@ -104,6 +104,9 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.addFilter("imgsrc", (p) => "/.netlify/images?url=" + encodeURIComponent(p) + "&w=1000&fm=webp&q=80");
   eleventyConfig.addFilter("ogimg", (p) => "https://mavelscorner.blog/.netlify/images?url=" + encodeURIComponent(p) + "&w=1200&fm=jpg&q=80");
 
+  // Square copy of an article photograph (centre crop) for episode artwork on the website and phone lock screens.
+  eleventyConfig.addFilter("imgsq", (p, w) => "/.netlify/images?url=" + encodeURIComponent(p) + "&w=" + w + "&h=" + w + "&fit=cover&fm=webp&q=80");
+
   // Show a Scripture reference without a leading dash (display only; the article is untouched).
   eleventyConfig.addFilter("ref", (s) => (s || "").replace(/^[\u2014\u2013-]\s*/, ""));
 
