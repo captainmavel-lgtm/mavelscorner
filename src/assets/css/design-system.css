@@ -343,7 +343,10 @@ header.mc-header nav.mc-nav { display: none; margin-inline: auto; }
 .mc-footer-brand, .mc-footer-listen { grid-column: 1 / -1; }
 .mc-footer-logo { display: inline-block; line-height: 0; }
 .mc-footer-logo img { height: 52px; width: auto; display: block; }
-.mc-footer-statement { margin: var(--mc-space-6) 0 var(--mc-space-3); font: italic 500 clamp(1.75rem, 1.35rem + 1.6vw, 2.625rem)/1.1 var(--mc-font-serif); color: var(--mc-gold); }
+.mc-footer-brand { container-type: inline-size; }
+.mc-footer-statement { margin: var(--mc-space-6) 0 var(--mc-space-3); font: italic 500 clamp(1.75rem, 1.35rem + 1.6vw, 2.625rem)/1.1 var(--mc-font-serif); color: var(--mc-gold); white-space: nowrap; }
+/* Keep the tagline on one line: never larger than the column it sits in */
+@supports (font-size: 1cqw) { .mc-footer-statement { font-size: min(clamp(1.75rem, 1.35rem + 1.6vw, 2.625rem), 8.6cqw); } }
 .mc-footer-note { margin: 0; max-width: 46ch; font-size: 0.9375rem; line-height: 1.7; color: var(--mc-on-navy-muted); }
 .mc-footer-listen {
   display: flex; align-items: center; gap: var(--mc-space-5); width: 100%; padding: 14px; text-align: left; cursor: pointer; color: inherit; font: inherit;
