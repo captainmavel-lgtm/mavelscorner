@@ -22,7 +22,6 @@ You are not the first person to feel this, and you are not abandoned. But unders
 > *"Truly You are a God who hides Yourself, O God of Israel, the Savior."  Isaiah 45:15 (NKJV)*
 
 This verse is startling the first time you really sit with it. Isaiah was not speaking in despair, he was speaking in awe. He had just witnessed God doing something extraordinary in an unlikely way, through a foreign king named Cyrus, and his response was to recognise something profound about how God operates. God sometimes works and moves behind the curtain, in the unseen places, in ways that are invisible to us until the moment He wants to reveal comes.
-
 The silence you are sitting in right now is not a sign that God has stopped working. It may be the very season in which He is working the hardest, just not in the way you can currently see.
 
 **What The Silence Is Not**
@@ -52,9 +51,7 @@ Habakkuk wrote this standing at his watchtower, waiting for an answer he had not
 ## Something To Think About.
 
 When did God last feel close to you, and what was different about that season compared to where you are now?
-
 Is there anything you have been avoiding sitting with in the quiet, something God may be trying to surface in the silence?
-
 What would it look like to trust God this week not because of how He feels, but because of who He has proven Himself to be?
 
 ## Prayer.

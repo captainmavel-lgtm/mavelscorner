@@ -67,6 +67,7 @@ You do not need to be fixed to come to Him. You come to Him so He can fix you. T
 ## 
 Something To Think About
 
+
 Take a moment with these questions. No performance needed. Just honesty.
 
 • When you think about Jesus, do you instinctively feel like He is Someone Who came for you specifically or for a different kind of person? Where did that belief come from and does it hold up against what Scripture actually says?
@@ -77,10 +78,11 @@ Take a moment with these questions. No performance needed. Just honesty.
 
 ## A Prayer For the One Who Feels Unreachable
 
+
 *Jesus, I have been living as though You came for everyone except me, and I want to be honest about that today. I have used my own failures as a reason to keep my distance from You but Your Word says You came to seek and save the lost, and I qualify. I come to You right now, not because I have fixed anything but because I finally believe that fixing things was never the condition. Thank You for not waiting until I was ready. I receive You as my Saviour today and forever, Amen!*
 
 ## Your Challenge This Week
 
-Tell Him the thing you have been keeping from Him.
 
+Tell Him the thing you have been keeping from Him.
 This week, find a quiet moment and bring the thing to Jesus that you have been convinced disqualifies you from His love. Say it out loud to Him. Not a polished version of it. The real, unedited, honest thing. Then read Romans 5:8 over it. Let His Word be the last thing spoken over that situation. You are not confessing to earn forgiveness. You are simply coming to a Saviour who already knows and already paid the price. That conversation, honest and unguarded, is where healing tends to begin.

@@ -11,7 +11,7 @@ excerpt: "Praying “Your will be done LORD” is not giving up. Giving up says 
 tags: []
 featured_image: /images/uploads/041-your-will-be-done-lord.webp
 ---
-On the night He was betrayed, Jesus crossed the Brook Kidron with His disciples and came to a garden called Gethsemane. Matthew records that He left most of them near the entrance, took Peter and the two sons of Zebedee a little farther in, and began to be sorrowful and deeply distressed. He told those three plainly what was happening within Him, that His soul was exceedingly sorrowful, even to death, and He asked them to stay in that place and watch with Him.
+On the night He was betrayed, Jesus crossed the Brook Kidron with His disciples and came to a garden called Gethsemane. Matthew records that He left most of them near the entrance, took Peter and the two sons of Zebedee a little farther in, and began to be sorrowful and deeply distressed. He told those three plainly what was happening within Him, that His soul was exceedingly sorrowful, even to death, and He asked them to stay in that place and watch with Him. 
 
 Then He went a little farther still, fell on His face, and prayed. The same Jesus who had stilled a storm with His voice and called a dead man out of a tomb lay face down on the ground of a garden, asking His Father whether the hours ahead of Him could go another way.
 
@@ -24,7 +24,6 @@ Matthew tells us what followed. Jesus came back to the three disciples and found
 Many of us know how to pray the first half of that prayer. We can ask with everything in us for the healing, the open door, the restored family, the end of a season that has dragged on far longer than we ever expected. The second half costs more. Saying nevertheless means admitting that God may answer in a way we would never choose, and choosing Him anyway.
 
 Some of you have prayed the same prayer three times, thirty times, three hundred times. The answer has not come in the shape you asked for, and the silence has started to feel personal. You have begun to wonder whether your prayers reach anyone at all, or whether God simply moved on and forgot to mention it to you.
-
 Look closely at what Jesus actually did in that garden, because it corrects two things we often get wrong about surrender.
 
 Surrender never begins with pretending. Jesus did not stand up and announce that the cross felt manageable. He named the weight, He told His friends how deeply it was pressing on Him, and He asked His Father for another route but honesty came first. Whatever you have been afraid to say to God about your situation, He already knows it, and the garden proves He can receive it from you.
@@ -39,13 +38,13 @@ Years later, the writer of Hebrews looked back at that night and recorded someth
 
 Three words in that passage carry more comfort than most of us realise. Jesus was heard when He prayed and the cries came out with tears, the request was answered with no, and heaven still received every syllable of it. Being heard and being spared turned out to be two different things, and only one of them was ever promised.
 
-So when your situation has not shifted, understand what that silence actually means. It does not mean God stopped listening. It does not mean He grew tired of you or decided your case had become too much trouble. Our God and Father who heard His Son, Jesus Christ, weeping in the garden of Gethsemane hears you in whatever room you are praying in. God has not given up on you.
+So when your situation has not shifted, understand what that silence actually means. It does not mean God stopped listening. It does not mean He grew tired of you or decided your case had become too much trouble. Our God and Father who heard His Son, Jesus Christ, weeping in the garden of Gethsemane hears you in whatever room you are praying in. God has not given up on you. 
 
 The answer to your prayer is still forming, God shall surely send you His strength through His holy angels and it will arrive soon, and also know that His love for you has never once wavered.
 
 ### God Heard Every Word You Could Not Finish.
 
-The prayer you gave up on halfway through reached Him. The one you prayed with your face in your hands, the one that turned into crying before you got to the end of a sentence, the one you were too ashamed to repeat out loud the next morning.
+The prayer you gave up on halfway through reached Him. The one you prayed with your face in your hands, the one that turned into crying before you got to the end of a sentence, the one you were too ashamed to repeat out loud the next morning. 
 
 Heaven received all of it and you were not ignored. Jesus went into that garden ahead of you so that your worst night would already carry His footprints, and He came out of it still trusting His Father and He will bring you out too. Whatever cup you are holding, you do not drink it alone, and you will not drink it forever.
 

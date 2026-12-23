@@ -23,7 +23,7 @@ But what if being prepared for His coming is less about watching the skies and m
 
 ## Readiness Is More Than A Checklist
 
-Think about someone who genuinely believes they are going to see someone they love after a long time apart. They do not just wait passively, they prepare. They get things in order, they reconnect with what matters and they mend what they let drift. That is the picture Jesus was painting when He spoke about readiness, not fear. Preparation that comes from love of His second coming.
+Think about someone who genuinely believes they are going to see someone they love after a long time apart. They do not just wait passively, they prepare. They get things in order, they reconnect with what matters and they mend what they let drift. That is the picture Jesus was painting when He spoke about readiness, not fear. Preparation that comes from love of His second coming. 
 
 Paul writes in ***1 Thessalonians 4:16 through 17, "For the Lord Himself will descend from heaven with a shout, with the voice of an archangel, and with the trumpet of God. And the dead in Christ will rise first. Then we who are alive and remain shall be caught up together with them in the clouds to meet the Lord in the air."*** That passage is not written to terrify. It is written so that a generation who has seen too much heartbreak, too much disappointment, and too much uncertainty would know that there is a moment coming when everything broken gets made whole.
 

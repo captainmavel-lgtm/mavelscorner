@@ -41,9 +41,7 @@ God has not given up on you and the silence you feel is not His absence. It is t
 **Something To Think About.**
 
 When did you first start going quiet, and is there one person in your life who deserves to know the honest answer to that question?
-
 What would it look like to stay, not for a year or a month, but just for today?
-
 If God met Elijah in his exhaustion with gentleness and food rather than correction, what does that tell you about what He thinks of you right now?
 
 **Prayer.**

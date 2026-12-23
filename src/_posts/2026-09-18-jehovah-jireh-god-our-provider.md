@@ -68,7 +68,6 @@ Do not run from what is opposing you, stand and watch what God does in the prese
 The name means more than provision in the way we typically think of it. The root of Jireh is the Hebrew word ra'ah, meaning to see. Jehovah Jireh is the God who sees ahead and provides accordingly. He does not react to your crisis. He has already moved before your crisis arrived.
 
 Abraham did not know the ram was in the thicket or bushes before he climbed the mountain. He only knew that God had spoken and that He was faithful. When he named that place, he was not celebrating what had happened only to him. He was declaring what God would do for every generation that called on His name.
-
 That declaration stands over your life today. Through people, through miracle, through the work of your hands and through the reversal of what your enemies intended for harm.
 
 He sees you, He has already provided and in the Mount of the Lord, it shall be provided.

@@ -47,7 +47,7 @@ Speaking to the mountain is not a technique. It is an act of faith that declares
 
 The battle for faith is almost never fought in the open. It is fought in the quiet of your own heart, in the space between what you believe God can do and what you are willing to declare out loud. The doubt Jesus warns against is the kind that talks you out of what you already know, that takes the size of the mountain and uses it to shrink your confidence in the God who made the ground the mountain stands on.
 
-## GOD HAS NOT CHANGED THE TERMS.
+## GOD HAS NOT CHANGED THE TERMS. 
 
 The command Jesus gave at the withered fig tree was not a first-century instruction that has softened with time. It is the same word over your life today, so have faith in God. Not because your situation is easy or because the outcome is already visible, but because the God who spoke those words is the same God who parted the Red Sea, shut the mouths of lions, and brought dead men out of sealed tombs. The terms of faith have not changed, neither has the God behind them changed.
 

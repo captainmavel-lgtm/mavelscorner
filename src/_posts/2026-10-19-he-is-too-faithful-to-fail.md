@@ -44,7 +44,6 @@ Notice also what Jeremiah does immediately before the famous verses. He writes i
 ### Faithful Is What He Is, Not What He Does.
 
 Centuries later Paul writes to a church in Corinth that was, by every visible measure, a mess. They were divided over which leader to follow. They were tolerating open immorality. They were confused and competitive about spiritual gifts. If any congregation had given God reason to withdraw, it was this one.
-
 Paul opens the letter by telling them that God is faithful, and that He called them into the fellowship of His Son, Jesus Christ our Lord.
 
 Read the grammar carefully, because the whole weight of the verse sits in it. Paul does not write that God acts faithfully, which would make faithfulness a behaviour God chooses to perform when the circumstances suit Him. He writes that God is faithful. Faithfulness is a property of His being. He can no more be unfaithful than He can lie or cease to exist.

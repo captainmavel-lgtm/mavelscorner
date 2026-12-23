@@ -78,5 +78,4 @@ Ask, keep asking and trust that The One who made the promise to you is more than
 ## Your Challenge This Week
 
 **Write the request you stopped making.**
-
 This week, find a quiet moment and write down the one thing you have stopped asking God for. The dream you set aside, the need you stopped voicing, the door you stopped knocking on. Write it down specifically and then pray it out loud, exactly as it is, without cleaning it up or making it sound more spiritual than it feels. Do this every day for seven days. You are not pestering God. You are practicing the persistent faith He invited you into. Keep knocking. The door is not as closed as it looks.

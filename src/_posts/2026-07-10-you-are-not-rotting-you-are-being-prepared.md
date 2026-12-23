@@ -38,7 +38,7 @@ This tells us the prison was not a permanent address, it was rather a corridor w
 
 ## The Difference Between Rotting And Ripening.
 
-There is a version of a hard season where you go in and come out exactly as you entered, just older and more exhausted. That is what happens when a season is simply endured without any internal movement. You survive it but you are not genuinely changed by it. Joseph's prison was not that kind of season. Something was forming in him that could not have formed anywhere else. The weight of being falsely accused without becoming bitter. The discipline of faithfulness when no one important was watching.
+There is a version of a hard season where you go in and come out exactly as you entered, just older and more exhausted. That is what happens when a season is simply endured without any internal movement. You survive it but you are not genuinely changed by it. Joseph's prison was not that kind of season. Something was forming in him that could not have formed anywhere else. The weight of being falsely accused without becoming bitter. The discipline of faithfulness when no one important was watching. 
 
 The quietness of trusting God when the silence stretched far longer than felt comfortable and none of those qualities grow in ease. They grow in exactly the conditions Joseph was living in. The prison was not rotting him, it was ripening him for something his current circumstances were not yet large enough to contain.
 

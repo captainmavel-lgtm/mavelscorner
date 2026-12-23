@@ -43,7 +43,7 @@ You may not have been sold into slavery, but you may know what it feels like to 
 
 What makes betrayal from someone close so disorienting is that it rewrites what you thought was true. You replay conversations in your mind, you look for the moment you missed, you wonder what was real and what was the fake smiles. Underneath all of that is the quiet, terrifying question: if they could do this to me, what does that say about my worth? What does that say about my future?
 
-Here is what it says, nothing. It means nothing about your worth and nothing about your future, because the person who betrayed you never had the authority to determine either of those things.
+Here is what it says, nothing. It means nothing about your worth and nothing about your future, because the person who betrayed you never had the authority to determine either of those things. 
 
 ## God Has Not Lost The Record.
 

@@ -62,7 +62,7 @@ What is the mountain you have been standing in front of for so long that some pa
 
 Has this season of waiting changed you in ways that surprised you? If so, could some of those changes be exactly what God wanted for you?
 
-What is one small sign that God has been at work in your story even during the season that felt most silent? Is it possible He has been moving in ways you have not yet stopped to name?
+ What is one small sign that God has been at work in your story even during the season that felt most silent? Is it possible He has been moving in ways you have not yet stopped to name?
 
 ##  **A Prayer**
 

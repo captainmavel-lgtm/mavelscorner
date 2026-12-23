@@ -40,7 +40,7 @@ Joseph was seventeen when his brothers threw him in the pit. He was thirty when 
 
 ## What You Are Becoming While You Wait.
 
-It is easy in the middle of a prolonged season to feel like nothing is happening. Especially when the circumstances look the same, the opportunities you are seeking have not appeared yet, when the breakthrough has not come and it becomes so tempting to conclude that the waiting is simply a wasted time, a gap between where you are and where you are supposed to be, with nothing of value filling the space in between. But Joseph's story dismantles that conclusion entirely.
+It is easy in the middle of a prolonged season to feel like nothing is happening. Especially when the circumstances look the same, the opportunities you are seeking have not appeared yet, when the breakthrough has not come and it becomes so tempting to conclude that the waiting is simply a wasted time, a gap between where you are and where you are supposed to be, with nothing of value filling the space in between. But Joseph's story dismantles that conclusion entirely. 
 
 The waiting was not empty but full of character being formed, trust being deepened, and capacity being built that the next chapter of his life would demand. If God had handed Joseph the palace at seventeen, fresh from his father's house with none of the formation that followed, the responsibility would have undone him. The waiting was not the obstacle to his purpose but the pathway into it.
 
@@ -48,7 +48,7 @@ Whatever season you are walking through right now, whatever feels unresolved and
 
 ## God's Restoration Arrives Suddenly.
 
-One of the most important things Joseph's story teaches about the way God works is that His restoration do not always arrive gradually. Sometimes they arrive in a single morning with a completeness that takes your breath away. The dungeon to the throne room was not a slow climb. It was sudden, total, and unmistakably the hand of God at work. The people watching it happen, Pharaoh's entire court, had no natural explanation for it, which is exactly the point. God has not given up on you.
+One of the most important things Joseph's story teaches about the way God works is that His restoration do not always arrive gradually. Sometimes they arrive in a single morning with a completeness that takes your breath away. The dungeon to the throne room was not a slow climb. It was sudden, total, and unmistakably the hand of God at work. The people watching it happen, Pharaoh's entire court, had no natural explanation for it, which is exactly the point. God has not given up on you. 
 
 The wait has been long and the silence has been real and the weight of it has cost you more than most people around you will ever understand. But here comes the good news, none of that means the promise has expired. It means you are still in the season of preparation, and the God who moved for Joseph in one morning holds your story in the same hands today.
 

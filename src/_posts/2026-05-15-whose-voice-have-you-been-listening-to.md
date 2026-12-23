@@ -77,5 +77,4 @@ Take a quiet moment with these. Be honest about what you have been hearing.
 ## Your Challenge This Week
 
 **Write God's voice down and read it back to yourself.**
-
 This week, take one lie you have been believing about yourself or about God's feelings toward you and find the Scripture that directly contradicts it. Write both of them down side by side. The lie on one side. God's Word on the other. Read God's Word out loud over yourself every morning before your day starts. You are not doing this to conjure a feeling, you are doing it to reorient your mind toward God’s truth concerning His promises over your life. Do this for seven days and pay attention to what starts to shift. The voice you rehearse is the voice that grows. Make sure it is the right one.

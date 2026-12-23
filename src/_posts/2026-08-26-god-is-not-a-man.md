@@ -48,7 +48,6 @@ The word that was spoken over your life, whether through Scripture, a season of 
 What changes is your proximity to the promise He made to you, disappointments may pull you away from it, fear reframes it and time makes it feel somehow distant. But none of those things reach the word itself. It is exactly where He left it, held in a nature that does not lie and does not relent, waiting for the moment He has already appointed to bring it to pass.
 
 Stop measuring His faithfulness by your timeline because He works in His own time.
-
 You may have carried a version of God in your mind that is more human than He actually is. A God who gets impatient. A God who updates His promises based on what you do. A God who said something once but might be persuaded to take it back. That is not the God of Numbers 23:19. The God of that verse does not operate on the logic of men, He speaks and it stands. He promises and He fulfills. Whatever He has told you, He will do it. He has spoken, and He will make it good. Therefore, whatever He has spoken over your life belongs to that category, so rest in it.
 
 Today's post was titled God Is Not A Man. Share it with someone close to you now. God bless you!

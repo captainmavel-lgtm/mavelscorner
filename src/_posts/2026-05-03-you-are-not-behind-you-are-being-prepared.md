@@ -65,11 +65,8 @@ Seek Him not as a last resort after everything else has failed, not as a religio
 ## Something To Think About
 
 Take a quiet moment with these. No performance required. Just honesty.
-
 •	When life feels stuck or slow, where do you naturally turn first? What does that pattern reveal about where you are actually placing your trust?
-
 •	Is there a dream or a promise you have quietly started to let go of because the timeline did not look the way you expected? What would it mean to hand that back to God today and trust His preparation process?
-
 •	What might God be building in you right now in this season that could not be built any faster without breaking something important?
 
 ## A Prayer For the One Who Feels Stuck
@@ -79,5 +76,4 @@ God, I am going to be honest with You. I have been feeling behind and I have bee
 ## Your Challenge This Week
 
 **Seek before you scroll.**
-
 Every morning this week, before you open any social media app, spend five minutes with God first. It does not have to be structured or long. Talk to Him about the day ahead. Read one verse. Sit quietly for a moment and let Him be the first voice you give your attention to. Do this for seven days and pay attention to what shifts in how you see your life and your season. God does not compete for your attention. But when He gets it first, everything else tends to find its proper size.

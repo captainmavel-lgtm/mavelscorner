@@ -52,9 +52,7 @@ Your tomorrow is coming. Do not let the length of the wait convince you to walk 
 **Something To Think About.**
 
 Have you allowed the length of your wait to quietly replace your trust in God's promise with resignation?
-
 Is there a specific word God has spoken over your life that you have stopped expecting to see come to pass?
-
 What would it look like for you to hold on for one more season, trusting that God has already set the time for your breakthrough?
 
 **Prayer.**

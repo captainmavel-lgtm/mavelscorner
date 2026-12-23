@@ -14,7 +14,7 @@ featured_image: /images/uploads/039-yahweh-the-covenant-keeping-god.webp
 ---
 Moses stood on holy ground with his sandals off and his heart hammering when he asked the question that had no precedent in human history. He had just heard a voice from a burning bush that consumed nothing. The fire burned and the bush was never consumed and then God said: go back to Egypt. Go back to the place you fled as a wanted man. Go back and tell Pharaoh to let my people go. And Moses asked: who shall I say sent me?
 
-The answer God gave was not a title but a name. And the name was a declaration of nature and of covenant. "I AM WHO I AM," He said. "Thus you shall say to the children of Israel: I AM has sent me to you." Then He continued:
+The answer God gave was not a title but a name. And the name was a declaration of nature and of covenant. "I AM WHO I AM," He said. "Thus you shall say to the children of Israel: I AM has sent me to you." Then He continued: 
 
 > *"The LORD God of your fathers, the God of Abraham, the God of Isaac, and the God of Jacob, has sent me to you. This is My name forever, and this is My memorial to all generations" (Exodus 3:14-15, NKJV).*
 
@@ -28,11 +28,11 @@ But here is the weight of it. When God told Moses this was His name forever, He 
 
 ### His Word Does Not Expire.
 
-In Psalm 89, God made a statement through the psalmist David that cuts through every lie about His reliability:
+In Psalm 89, God made a statement through the psalmist David that cuts through every lie about His reliability: 
 
 > *"My covenant I will not break, nor alter the word that has gone out of My lips" (Psalm 89:34, NKJV).*
 
-He did not say He would not break it unless circumstances changed. He did not say He would keep it as long as everything remained convenient. He said He would not break it.
+ He did not say He would not break it unless circumstances changed. He did not say He would keep it as long as everything remained convenient. He said He would not break it.
 
 The word covenant in Hebrew is berith. It speaks of a binding agreement cut with blood, sealed with finality. In the ancient world, covenants were the most serious thing two parties could enter. They were not cancelled, neither were they renegotiated when one party grew tired. And when God enters a covenant, He does not do it as one equal party to another. He comes as the One whose nature is the guarantee. Yahweh, the self-existing God, puts His own name on the line.
 
