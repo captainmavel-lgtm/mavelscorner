@@ -8,8 +8,9 @@ permalink: /index.html
 {%- set lead = (all | without([hero]))[0] -%}
 {%- set recent = all | without([hero]) | head(5) -%}
 {%- set shown = [hero] | concat(recent) -%}
-{%- set verses = all | verseData -%}
+{%- set verses = all | verseData(home.scripture_articles) -%}
 {%- set verse = verses[verses.length | weekIndex] -%}
+{%- set fixedVerse = home.scripture_text and home.scripture_reference -%}
 {%- set journeyList = journeys | liveJourneys(all) -%}
 {%- set picks = (all | pickPosts(home.picks)) | without(shown) -%}
 {%- set pageTitle = "Mavel's Corner: Faith. Hope. Second Chances." -%}
@@ -98,15 +99,16 @@ permalink: /index.html
   <div class="ed-wrap">
     <div class="ed-scripture-inner">
       <p class="mc-eyebrow mc-eyebrow-gold" id="scripture-label" style="color:var(--mc-gold-dark)">Scripture of the moment</p>
-      <blockquote class="ed-verse" id="verse-text" style="margin:0">{{ verse.t }}</blockquote>
-      <p class="ed-verse-ref"><a id="verse-link" href="{{ verse.u }}">{{ verse.r }}</a></p>
+      <blockquote class="ed-verse" id="verse-text" style="margin:0">{{ home.scripture_text if fixedVerse else verse.t }}</blockquote>
+      <p class="ed-verse-ref">{% if fixedVerse %}{{ home.scripture_reference }}{% else %}<a id="verse-link" href="{{ verse.u }}">{{ verse.r }}</a>{% endif %}</p>
     </div>
   </div>
 </section>
 <script>
 /* Scripture of the moment: rotates weekly through the verses of the published articles. */
 (function () {
-  var v = {{ all | verseData | jsonSafe | safe }};
+  {% if fixedVerse %}return;{% endif %}
+  var v = {{ verses | jsonSafe | safe }};
   if (!v.length) return;
   var item = v[Math.floor(Date.now() / 604800000) % v.length];
   var t = document.getElementById('verse-text'), l = document.getElementById('verse-link');

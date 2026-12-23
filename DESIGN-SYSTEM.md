@@ -184,3 +184,10 @@ The seven podcast platform buttons in the listening menu are fully rounded pills
 - Tested with Chrome's forced dark mode on (`WebContentsForceDark`) at 390px: home, article, podcast, prayer, both menus, the player. Before the change the platform logos vanished; after it nothing changes.
 - Contrast: gold (#C8973A) is only for large text on navy or decoration. On white or ivory use `--mc-gold-dark`. Form placeholders are #5F6B6D.
 - The CMS at /admin/ is not covered by this.
+
+## Phase 4: quality pass and CMS integration
+
+- **Homepage Scripture.** `verseData` in `.eleventy.js` now takes the list `scripture_articles` from `src/_data/home.json`. The weekly Scripture rotates only through those articles' verses (16 hopeful ones are set). With an empty list every article is used, as before. `scripture_text` plus `scripture_reference` in the same file show one chosen verse instead, with no rotation.
+- **CMS article preview** (`src/admin/js/preview.js`, `src/admin/css/preview.css`) now mirrors the redesigned article: paper background, teal category label, Plus Jakarta Sans title, Cormorant Garamond italic subtitle, Scripture and blockquotes, 16:10 photo, 46rem reading column, drop cap. It loads only inside the preview pane, has no audio or external services beyond Google Fonts, and shows placeholders for empty drafts.
+- **Fonts.** Plus Jakarta Sans 300 and italic 600 are no longer requested on the public site (nothing used them).
+- **Checks run.** Automated accessibility scan with axe-core (WCAG 2.2 A/AA and best practices, reduced motion) on 8 pages at 390 and 1280 px: no violations. Keyboard test of the Listen selector and mobile menu: focus moves in, stays inside, Escape closes, focus returns. No horizontal scroll at 13 widths from 320 to 1920 px on 8 pages (simulated Chromium viewports). All 2,175 internal links in the built site resolve.

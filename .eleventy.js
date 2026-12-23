@@ -111,7 +111,13 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.addFilter("ref", (s) => (s || "").replace(/^[\u2014\u2013-]\s*/, ""));
 
   // Scripture list for the weekly rotation on the homepage.
-  eleventyConfig.addFilter("verseData", (arr) => arr.filter((p) => p.data.scripture_text && p.data.scripture_text.length <= 230).map((p) => ({ t: p.data.scripture_text, r: (p.data.scripture || "").replace(/^[\u2014\u2013-]\s*/, ""), u: p.url })));
+  // Verses for "Scripture of the moment". With a list of article slugs (CMS: Homepage selections) only
+  // those articles are used, in the order given; with none, every article with a short verse is used.
+  eleventyConfig.addFilter("verseData", (arr, slugs) => {
+    const usable = (p) => p.data.scripture_text && p.data.scripture_text.length <= 230;
+    const list = (slugs && slugs.length) ? arr.filter((p) => slugs.some((v) => matches(p, v))) : arr;
+    return list.filter(usable).map((p) => ({ t: p.data.scripture_text, r: (p.data.scripture || "").replace(/^[\u2014\u2013-]\s*/, ""), u: p.url }));
+  });
   eleventyConfig.addFilter("jsonSafe", (v) => JSON.stringify(v).replace(/</g, "\\u003c"));
   eleventyConfig.addFilter("head", (arr, n) => arr.slice(0, n));
   eleventyConfig.addFilter("concat", (a, b) => a.concat(b));
