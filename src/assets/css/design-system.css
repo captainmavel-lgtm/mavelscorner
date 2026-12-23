@@ -368,6 +368,7 @@ header.mc-header nav.mc-nav { display: none; margin-inline: auto; }
 .mc-social { flex-wrap: nowrap; }
 .mc-footer-follow .mc-social { margin-top: var(--mc-space-2); }
 .mc-footer-bottom { padding-top: var(--mc-space-6); display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--mc-space-2) var(--mc-space-6); }
+.mc-footer-copyright-nkjv { flex: 1 0 100%; margin: 0; font-size: .8125rem; opacity: .75; line-height: 1.5; }
 .mc-footer .mavelog-credit { color: var(--mc-on-navy-muted); opacity: 1; text-decoration: none; }
 .mc-footer .mavelog-brand {
   /* Same animated colour sweep as the credit on the agency's other client sites, with the purple and coral lifted slightly so they stay readable on navy */
