@@ -41,6 +41,7 @@ Mary and Martha could not have known that while they were grieving. They could n
 ## WHEN GOD SEEMS TO ARRIVE LATE.
 
 Most seasons of waiting feel exactly like the gap between the message Mary and Martha sent and the moment Jesus arrived at the tomb, you know He heard you, you know He loves you and you cannot understand why He has not moved yet. That gap is where faith is either built into something that will hold the weight of what God is about to do, or abandoned before the full picture arrives.
+
 Isaiah 60:22 carries a promise that speaks directly into that gap.
 
 > *"A little one shall become a thousand, and a small one a strong nation. I, the Lord, will hasten it in its time." Isaiah 60:22 NKJV*

@@ -16,6 +16,7 @@ featured_image: /images/uploads/038-your-tomorrow-is-guaranteed.webp
 There is a widow in the Bible who had nothing left. Her husband was dead, her sons were gone, and a creditor was on his way to take her children as payment for a debt she could not clear. That was the whole of what 2 Kings 4:1 gives us. No backstory, no explanation of how she got here. Just a woman at the absolute end of everything she had, standing in a doorway, crying out to Elisha.
 
 She was not crying out with a theological argument. She was not presenting her case with composure. She was a woman with nothing to offer and nowhere else to go, and that is exactly where God showed up.
+
 If you are reading this today and something in your life feels like it has already ended, this post is for you.
 
 ### The Oil That Would Not Stop.

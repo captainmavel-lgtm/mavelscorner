@@ -22,11 +22,13 @@ God has never been afraid of a fresh start. In fact, throughout the Bible, some 
 > *"Do not remember the former things, nor consider the things of old. Behold, I will do a new thing, now it shall spring forth; shall you not know it? I will even make a road in the wilderness and rivers in the desert."  Isaiah 43:18-19 (NKJV)*
 
 God spoke these words to a people who were stuck in their past, who kept measuring their present circumstances against what they had experienced before, and His response was not to minimise what they had been through. It was to redirect their attention entirely. He was not asking them to pretend the old season did not happen. He was telling them that something new was already beginning, and they were going to miss it if they kept looking backwards.
+
 Starting over is not God abandoning His plan for your life, but often God advancing it.
 
 **What Starting Over Is Not**
 
 Before you can embrace what starting over actually is, you need to dismantle what it is not.
+
 It is not proof that you wasted your time. Every season you have lived through, including the ones that ended in ways you did not choose, shaped something in you. The skills you built, the lessons you learned, the character that was formed under pressure, none of that disappears when a chapter closes. God is never wasteful, He recycles everything for a purpose.
 
 It is not a sign that God left. A change of direction is not the same as divine abandonment. Sometimes, God closes a door not because He is done with you but because He is protecting you from settling for something smaller than what He has prepared. The closed door is not rejection, it is redirection. And it is not a step backwards either. Progress does not always look linear. Sometimes the path forward requires you to step sideways, or even to pause entirely, before the real momentum builds. What looks like regression from the outside may be exactly the kind of repositioning God needs to do before He launches you forward.
@@ -48,7 +50,9 @@ But if starting over is truly a calling and not a failure, what does it actually
 ## Something To Think About.
 
 What is the story you have been telling yourself about what your starting over means, and where did that story actually come from?
+
 Is there a door God may have closed in your life that you are still trying to reopen, when He may be waiting for you to turn and see the new one?
+
 What would change about how you see your current season if you genuinely believed that starting over was God's idea and not your failure?
 
 ## Prayer.

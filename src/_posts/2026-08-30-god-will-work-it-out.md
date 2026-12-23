@@ -42,6 +42,7 @@ Which is exactly why the second scripture matters as much as the first.
 > *"Be anxious for nothing, but in everything by prayer and supplication, with thanksgiving, let your requests be made known to God; and the peace of God, which surpasses all understanding, will guard your hearts and minds through Christ Jesus." Philippians 4:6-7 NKJV*
 
 Paul is not telling you to stop feeling but rather, he is telling you where to bring those feelings. The anxiety, the pressure is real and he is not dismissing it. What he is saying is, do not let it sit alone in your chest but rather bring it to God. Lay it out in prayer, not with perfectly crafted theological language, but with supplication, which is simply honest, earnest asking. Tell Him what you need, let Him what is scaring you, tell Him what you do not understand and then add thanksgiving, not because everything feels fine, but because you are speaking to a God who has never once failed and has no intention of starting with you.
+
 And when you do that, something happens that Paul says will defy your ability to explain it. The peace of God, which surpasses all understanding, will stand guard over your heart and your mind. Not because your circumstances changed, but because God stepped into them with you.
 
 ## HE IS NOT FINISHED YET.

@@ -34,7 +34,9 @@ So if you find yourself in a desert season right now, be it financial, relationa
 ## Something To Think About.
 
 What has this current season of waiting been teaching you that you might not have learned any other way, even if you cannot fully see the purpose of it yet?
+
 Where have you mistaken God's quietness for God's absence, and what would change in how you walk through this season if you believed He was present in the silence rather than missing from it?
+
 Who walked through their own desert season and came out the other side, and what would it look like to reach out to them this week instead of carrying this alone?
 
 ## Prayer.

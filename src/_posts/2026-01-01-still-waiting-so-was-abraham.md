@@ -67,8 +67,11 @@ Jeremiah 29:11 is not just a verse for Instagram. It is the lived reality of a G
 ## Something To Think About
 
 Take a moment with these questions. Be honest. God can handle it.
+
 •	What promise or dream have you quietly stopped believing in because the wait has been so long? What would it look like to hand it back to God today, not to abandon it, but to trust Him with it?
+
 •	In what ways might God be doing something in you during this season that you have been too frustrated to notice? What might the roots look like that He is building right now?
+
 •	If a close friend came to you with the exact situation you are in, what would you tell them about God's faithfulness? Can you extend that same grace to yourself today?
 
 ## A Prayer For The Waiting
@@ -78,6 +81,7 @@ Lord, I will be honest. The wait has been hard. Some days I have not understood 
 ## Your Challenge This Week
 
 Write it down.
+
 Find a quiet moment this week and write down the promise or dream you have been waiting on. Then write Habakkuk 2:3 underneath it. Put it somewhere you will see it every day, your mirror, your phone screen, your journal. Let it be your daily reminder that the vision is for an appointed time. It has not been cancelled. It has not been forgotten. It is simply not yet the time for God to manifest the blessing, and not yet is not the same as never.
 
 - - -

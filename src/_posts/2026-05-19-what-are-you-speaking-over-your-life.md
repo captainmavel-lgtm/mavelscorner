@@ -70,8 +70,11 @@ You are not too far gone. You are not too broken. You are not the sum of everyth
 **SOMETHING TO THINK ABOUT**
 
 
+
 What words have you been speaking over your life that you would never say out loud to someone you love?
+
 Is there a story about yourself that you have been rehearsing for so long it feels like truth, even though what God says about you sounds completely different?
+
 What is one promise God has given you that you quietly stopped declaring, and what would it mean to start speaking it again?
 
 **PRAYER**

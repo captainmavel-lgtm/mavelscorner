@@ -49,7 +49,9 @@ God has not given up on you. He did not call you to a new season just to abandon
 ## Something To Think About.
 
 What is one small, specific action you have been putting off because you do not yet have the whole picture?
+
 Where have you been waiting for certainty that God may never have promised before the first step?
+
 What would it look like to grieve what ended without letting that grief talk you out of moving forward?
 
 ## Prayer.
