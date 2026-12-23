@@ -8,7 +8,7 @@
  *
  * Podcast audio is saved as: blog-{slug}--podcast-default.mp3
  *
- * For existing files: saves real file size (fast HEAD request), duration 0:00
+ * For existing files: saves real file size (fast HEAD request), duration left out (the feed measures it)
  * For new files:      saves real file size AND real duration (buffer in memory)
  *
  * Metadata is saved to podcast-metadata.json in R2 after EACH episode
@@ -111,8 +111,8 @@ exports.handler = async function (event) {
           R2_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY,
           R2_BUCKET_NAME, fileName
         );
-        // Use 0:00 duration for existing files — platforms read real duration from audio anyway
-        metadata[post.slug] = { size: fileSize, duration: '0:00' };
+        // Size only. A made-up duration is worse than none: the feed measures it when missing.
+        metadata[post.slug] = { size: fileSize };
 
         // Save metadata immediately after each episode
         await saveMetadata(

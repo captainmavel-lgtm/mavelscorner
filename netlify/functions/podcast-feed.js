@@ -8,6 +8,15 @@ const crypto = require('crypto');
 
 const METADATA_FILE_NAME = 'podcast-metadata.json';
 
+const factsCache = new Map();
+const FACTS_TTL_MS = 60 * 60 * 1000;
+let factsCheckedAt = 0;
+
+function audioUrlFor(base, slug) {
+  const safe = slug.replace(/[^a-z0-9-]/g, '-').replace(/-+/g, '-').substring(0, 80);
+  return base + '/blog-' + safe + '--en-ca-claraneural.mp3';
+}
+
 exports.handler = async function (event) {
   const SITE_URL  = (process.env.SITE_URL      || 'https://mavelscorner.blog').replace(/\/$/, '');
   const R2_PUBLIC = (process.env.R2_PUBLIC_URL  || '').replace(/\/$/, '');
@@ -48,23 +57,54 @@ exports.handler = async function (event) {
     audioMeta = {};
   }
 
+  /* ── MEASURE THE REAL FILES ──
+     The size and length stored in R2's podcast-metadata.json are not
+     reliable (some episodes were regenerated afterwards, others never had a
+     duration), so the files themselves are the source of truth. Results are
+     kept in memory for an hour, so most requests make no calls at all, and a
+     file is only re-read when its ETag changes. A value that cannot be
+     measured falls back to the stored one if that looks real, and is left
+     out otherwise, never guessed. */
+  if (R2_PUBLIC && Date.now() - factsCheckedAt > FACTS_TTL_MS) {
+    await Promise.all(posts.filter(p => p.slug).map(async (p) => {
+      const url = audioUrlFor(R2_PUBLIC, p.slug);
+      try {
+        const head = await httpRequest(url, { method: 'HEAD' }, 4000);
+        const size = parseInt(head.headers['content-length'], 10);
+        const etag = head.headers['etag'] || '';
+        if (head.status !== 200 || !(size > 0)) return;
+        const known = factsCache.get(url);
+        if (known && known.etag === etag && known.size === size) return;
+        const duration = await probeDuration(url, size);
+        factsCache.set(url, { etag, size, duration });
+      } catch (e) { /* keep whatever is already known */ }
+    }));
+    factsCheckedAt = Date.now();
+  }
+  posts.filter(p => p.slug).forEach((p) => {
+    const m = audioMeta[p.slug] || {};
+    const f = factsCache.get(audioUrlFor(R2_PUBLIC, p.slug)) || {};
+    audioMeta[p.slug] = {
+      size:     f.size > 0 ? f.size : (m.size > 0 ? m.size : 0),
+      duration: isRealDuration(f.duration) ? f.duration : (isRealDuration(m.duration) ? m.duration : null)
+    };
+  });
+
   /* ── BUILD RSS ITEMS ── */
   const items = posts
     .filter(p => p.slug)
     .map(p => {
-      const safeSlug = p.slug.replace(/[^a-z0-9-]/g, '-').replace(/-+/g, '-').substring(0, 80);
-
       // Match actual R2 filenames: blog-{slug}--en-ca-claraneural.mp3
-      // Falls back to --podcast-default.mp3 for any future new files
-      const audioUrl = R2_PUBLIC + '/blog-' + safeSlug + '--en-ca-claraneural.mp3';
+      const audioUrl = audioUrlFor(R2_PUBLIC, p.slug);
       const postUrl  = SITE_URL + '/blog/' + p.slug + '/';
 
       // Parse date safely — handles "12 September 2026" format from readableDate filter
       const pubDate = parsePubDate(p.date);
 
       const meta     = audioMeta[p.slug] || {};
-      const fileSize = meta.size     || 0;
-      const duration = meta.duration || '0:00';
+      const fileSize = meta.size > 0 ? meta.size : 0;
+      const durationTag = isRealDuration(meta.duration)
+        ? `\n      <itunes:duration>${meta.duration}</itunes:duration>` : '';
 
       return `
     <item>
@@ -76,8 +116,7 @@ exports.handler = async function (event) {
       <enclosure url="${audioUrl}" length="${fileSize}" type="audio/mpeg"/>
       <itunes:title>${escapeXml(p.title)}</itunes:title>
       <itunes:author>Emmanuel Avleshie</itunes:author>
-      <itunes:summary>${escapeXml(p.excerpt || p.title)}</itunes:summary>
-      <itunes:duration>${duration}</itunes:duration>
+      <itunes:summary>${escapeXml(p.excerpt || p.title)}</itunes:summary>${durationTag}
       <itunes:explicit>false</itunes:explicit>
     </item>`;
     })
@@ -88,7 +127,7 @@ exports.handler = async function (event) {
 <rss version="2.0"
   xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
   xmlns:content="http://purl.org/rss/1.0/modules/content/"
-  xmlns:atom="http://www.w3.org/2005/Atoms">
+  xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>${podcast.title}</title>
     <link>${podcast.link}</link>
@@ -225,4 +264,48 @@ async function getR2File(accountId, accessKeyId, secretKey, bucket, key) {
   const res = await r2Request('GET', accountId, accessKeyId, secretKey, bucket, key, null, {});
   if (res.status !== 200) return null;
   return res.body;
+}
+
+
+/* ════════════════════════════════════════════════
+   AUDIO FACTS FOR EPISODES MISSING FROM THE METADATA
+════════════════════════════════════════════════ */
+function isRealDuration(d) {
+  return typeof d === 'string' && /^\d+(:\d{2}){1,2}$/.test(d) && !/^0+(:0+)+$/.test(d);
+}
+
+function httpRequest(url, options, timeoutMs) {
+  return new Promise((resolve, reject) => {
+    const req = https.request(url, options, (res) => {
+      const chunks = [];
+      res.on('data', c => chunks.push(c));
+      res.on('end', () => resolve({ status: res.statusCode, headers: res.headers, body: Buffer.concat(chunks) }));
+    });
+    req.setTimeout(timeoutMs, () => req.destroy(new Error('timeout')));
+    req.on('error', reject);
+    req.end();
+  });
+}
+
+/* Duration from the first MPEG frame header and the file size (the
+   episodes are constant bit rate speech). Returns null if it cannot be read. */
+async function probeDuration(url, size) {
+  const part = await httpRequest(url, { method: 'GET', headers: { Range: 'bytes=0-65535' } }, 4000);
+  const buf = part.body;
+  let offset = 0;
+  if (buf[0] === 0x49 && buf[1] === 0x44 && buf[2] === 0x33) {
+    offset = 10 + (((buf[6] & 0x7f) << 21) | ((buf[7] & 0x7f) << 14) | ((buf[8] & 0x7f) << 7) | (buf[9] & 0x7f));
+  }
+  const bitrates = [0, 32, 40, 48, 56, 64, 80, 96, 112, 128, 160, 192, 224, 256, 320, 0];
+  for (let i = offset; i + 4 < buf.length; i++) {
+    if (buf[i] !== 0xff || (buf[i + 1] & 0xe0) !== 0xe0) continue;
+    const version = (buf[i + 1] >> 3) & 3, layer = (buf[i + 1] >> 1) & 3, br = (buf[i + 2] >> 4) & 15;
+    if (version !== 3 || layer !== 1 || br === 0 || br === 15) continue;   // MPEG-1 Layer III only
+    const seconds = Math.round((size - i) / (bitrates[br] * 125));
+    if (!(seconds > 0)) return null;
+    const h = Math.floor(seconds / 3600), m = Math.floor((seconds % 3600) / 60), sec = seconds % 60;
+    return h > 0 ? `${h}:${String(m).padStart(2, '0')}:${String(sec).padStart(2, '0')}`
+                 : `${m}:${String(sec).padStart(2, '0')}`;
+  }
+  return null;
 }
