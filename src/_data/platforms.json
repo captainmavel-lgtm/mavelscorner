@@ -60,6 +60,6 @@
   "badge": "/images/brand/platforms/deezer.png",
   "order": 7,
   "label": "Listen on Deezer (opens in a new tab)",
-  "available": true
+  "available": false
  }
 ]
