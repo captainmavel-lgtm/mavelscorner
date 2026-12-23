@@ -72,6 +72,7 @@
     this.mode = el.dataset.mode;
     this.title = el.dataset.title;
     this.page = el.dataset.page;
+    this.art = el.dataset.art || '';
     this.src = null;
     this.q = function (n) { return el.querySelector('[data-el="' + n + '"]'); };
     this.playBtn = el.querySelector('[data-act="play"]');
@@ -166,7 +167,7 @@
 
   function mediaSession() {
     if (!('mediaSession' in navigator) || !cur || !window.MediaMetadata) return;
-    navigator.mediaSession.metadata = new MediaMetadata({ title: cur.title, artist: "Mavel's Corner", artwork: [{ src: '/images/brand/podcast-cover-480.jpg', sizes: '480x480', type: 'image/jpeg' }] });
+    navigator.mediaSession.metadata = new MediaMetadata({ title: cur.title, artist: "Mavel's Corner", artwork: cur.art ? [{ src: cur.art, sizes: '512x512', type: 'image/webp' }] : [{ src: '/images/brand/podcast-cover-480.jpg', sizes: '480x480', type: 'image/jpeg' }] });
     try {
       navigator.mediaSession.setActionHandler('play', function () { audio.play(); });
       navigator.mediaSession.setActionHandler('pause', function () { audio.pause(); });

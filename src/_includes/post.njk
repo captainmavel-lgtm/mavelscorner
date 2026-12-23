@@ -47,7 +47,7 @@ permalink: false
 
 <article class="ed-article-col" aria-label="{{ title }}">
   <div class="ed-audio-slot" id="listen">
-    {{ player(page.url, "article", title, page.url, "Listen to this message") }}
+    {{ player(page.url, "article", title, page.url, "Listen to this message", false, false, featured_image if hasPhoto else "") }}
   </div>
 
   {% if scripture and scripture_text %}

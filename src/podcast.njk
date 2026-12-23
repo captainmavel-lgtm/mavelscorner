@@ -43,8 +43,9 @@ permalink: /podcast/index.html
     <p class="mc-eyebrow">Latest episode</p>
     <h2 class="mc-section-heading" id="latest-title"><a href="{{ newest.url }}" data-feed-link data-feed-title>{{ newest.data.title }}</a></h2>
     <p class="ed-meta"><span data-feed-date>{{ newest.data.date | readableDate }}</span><span class="needs-feed" hidden data-feed-dur></span></p>
+    {% if newest.data.featured_image | imageOk %}<a class="pg-latest-art" href="{{ newest.url }}" data-feed-link tabindex="-1" aria-hidden="true"><img src="{{ newest.data.featured_image | imgw(800) }}" srcset="{{ newest.data.featured_image | imgw(480) }} 480w, {{ newest.data.featured_image | imgw(800) }} 800w, {{ newest.data.featured_image | imgw(1200) }} 1200w" sizes="(min-width: 800px) 720px, 100vw" width="1600" height="1000" alt="" loading="lazy" decoding="async"></a>{% endif %}
     <div class="pg-player">
-      {{ player("podcast-latest", "feed", newest.data.title, newest.url, "Listen now", false) }}
+      {{ player("podcast-latest", "feed", newest.data.title, newest.url, "Listen now", false, false, newest.data.featured_image if (newest.data.featured_image | imageOk) else "") }}
       <p class="feed-fallback pg-note">The player is not available right now. <a class="mc-link" href="{{ newest.url }}#listen">Listen on the article page</a> instead.</p>
     </div>
     <p class="pg-more"><a class="mc-link" href="{{ newest.url }}" data-feed-link>Read the article</a></p>
@@ -68,6 +69,7 @@ permalink: /podcast/index.html
     <ol class="pg-archive">
       {%- for p in all %}
       <li class="pg-ep">
+        {% if p.data.featured_image | imageOk %}<a class="pg-ep-art" href="{{ p.url }}" tabindex="-1" aria-hidden="true"><img src="{{ p.data.featured_image | imgsq(160) }}" srcset="{{ p.data.featured_image | imgsq(160) }} 1x, {{ p.data.featured_image | imgsq(240) }} 2x" width="80" height="80" alt="" loading="lazy" decoding="async"></a>{% endif %}
         <div class="pg-ep-main">
           <p class="mc-category">{{ p.data.category }}</p>
           <h3 class="pg-ep-title"><a href="{{ p.url }}">{{ p.data.title }}</a></h3>
