@@ -6,8 +6,9 @@ permalink: false
 {%- set all = collections.post | newestFirst -%}
 {%- set me = all | findPost(page.fileSlug) -%}
 {%- set hasPhoto = featured_image | imageOk -%}
-{%- set pageTitle = title + " | Mavel's Corner" -%}
-{%- set pageDesc = excerpt -%}
+{%- set seo = seoOverrides[page.fileSlug] or {} -%}
+{%- set pageTitle = (seo.title or title) + " | Mavel's Corner" -%}
+{%- set pageDesc = seo.description or excerpt -%}
 {%- set pageUrl = page.url -%}
 {%- set ogType = "article" -%}
 {%- set ogImage = (featured_image | ogimg) if hasPhoto else "https://mavelscorner.blog/og-image.png" -%}
@@ -19,7 +20,7 @@ permalink: false
 <meta property="article:published_time" content="{{ date.toISOString() }}">
 <meta property="article:section" content="{{ category }}">
 <script type="application/ld+json">
-{{ { "@context": "https://schema.org", "@type": "BlogPosting", "headline": title, "description": excerpt, "datePublished": date.toISOString(), "image": ogImage, "mainEntityOfPage": "https://mavelscorner.blog" + page.url, "author": { "@type": "Person", "name": "Emmanuel Avleshie" }, "publisher": { "@type": "Organization", "name": "Mavel's Corner", "logo": { "@type": "ImageObject", "url": "https://mavelscorner.blog/android-chrome-512x512.png" } } } | jsonSafe | safe }}
+{{ { "@context": "https://schema.org", "@type": "BlogPosting", "headline": title, "description": pageDesc, "datePublished": date.toISOString(), "image": ogImage, "mainEntityOfPage": "https://mavelscorner.blog" + page.url, "author": { "@type": "Person", "name": "Emmanuel Avleshie" }, "publisher": { "@type": "Organization", "name": "Mavel's Corner", "logo": { "@type": "ImageObject", "url": "https://mavelscorner.blog/android-chrome-512x512.png" } } } | jsonSafe | safe }}
 </script>
 </head>
 <body class="ed">
