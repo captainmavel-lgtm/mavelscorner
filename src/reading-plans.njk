@@ -24,6 +24,7 @@ permalink: /reading-plans/index.html
   <ul class="rp-grid">
   {%- for plan in readingPlans %}
     <li class="rp-card">
+      {%- if plan.cover %}<div class="rp-cover"><img src="{{ plan.cover.image }}" alt="{{ plan.cover.alt }}" width="1672" height="941" decoding="async"{% if loop.first %} fetchpriority="high"{% else %} loading="lazy"{% endif %}></div>{% endif %}
       <p class="rp-days"><span>{{ plan.lengthDays }}</span> days</p>
       <h2><a href="/reading-plans/{{ plan.slug }}/">{{ plan.title | replace(": A " + plan.lengthDays + "-Day Journey", "") }}</a></h2>
       <p class="rp-desc">{{ plan.description }}</p>

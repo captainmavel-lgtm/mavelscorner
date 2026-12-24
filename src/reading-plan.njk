@@ -20,6 +20,7 @@ eleventyExcludeFromCollections: true
 <main id="mc-content" class="ed-main">
 <header class="ed-page-head">
   <div class="ed-wrap">
+    {%- if plan.cover %}<div class="rp-hero-cover"><img src="{{ plan.cover.image }}" alt="{{ plan.cover.alt }}" width="1672" height="941" decoding="async" fetchpriority="high"></div>{% endif %}
     <p class="mc-eyebrow"><a class="rp-back" href="/reading-plans/">Reading plans</a></p>
     <h1>{{ plan.title | replace(": A " + plan.lengthDays + "-Day Journey", "") }}</h1>
     <p>{{ plan.description }}</p>
