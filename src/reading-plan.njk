@@ -1,0 +1,51 @@
+---
+pagination:
+  data: readingPlans
+  size: 1
+  alias: plan
+permalink: "/reading-plans/{{ plan.slug }}/index.html"
+eleventyExcludeFromCollections: true
+---
+{%- set navActive = "plans" -%}
+{%- set pageTitle = plan.title + " | Mavel's Corner" -%}
+{%- set pageDesc = plan.description | truncate(155) -%}
+{%- set pageUrl = "/reading-plans/" + plan.slug + "/" -%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{% include "ed-head.njk" %}
+</head>
+<body class="ed">
+{% include "site-header.njk" %}
+<main id="mc-content" class="ed-main">
+<header class="ed-page-head">
+  <div class="ed-wrap">
+    <p class="mc-eyebrow"><a class="rp-back" href="/reading-plans/">Reading plans</a></p>
+    <h1>{{ plan.title | replace(": A " + plan.lengthDays + "-Day Journey", "") }}</h1>
+    <p>{{ plan.description }}</p>
+  </div>
+</header>
+<div class="ed-wrap pg-narrow" style="padding-bottom:clamp(56px,8vw,112px)">
+  <nav class="rp-jump" aria-label="Jump to a day">
+    <p class="rp-jump-h">{{ plan.lengthDays }} days. Jump to a day:</p>
+    <ol>
+    {%- for d in plan.days %}<li><a href="#day-{{ d.day }}" aria-label="Day {{ d.day }}: {{ d.title }}">{{ d.day }}</a></li>{%- endfor %}
+    </ol>
+  </nav>
+  {%- for d in plan.days %}
+  <article class="rs-story rp-day" id="day-{{ d.day }}" aria-labelledby="day-{{ d.day }}-t">
+    <p class="rs-date">Day {{ d.day }} of {{ plan.lengthDays }}</p>
+    <h2 class="mc-section-heading" id="day-{{ d.day }}-t">{{ d.title }}</h2>
+    <figure class="ed-article-verse"><p>{{ d.scriptureText | curlyQuotes }}</p><cite>{{ d.scriptureReference | ref }} ({{ plan.translation }})</cite></figure>
+    {%- for para in d.reflection.split("\n\n") %}<p>{{ para }}</p>{%- endfor %}
+    <div class="rp-q"><p class="rp-label">Reflect</p><p>{{ d.reflectionQuestion }}</p></div>
+    <div class="rp-prayer"><p class="rp-label">Prayer</p><p>{{ d.closingPrayer }}</p></div>
+  </article>
+  {%- endfor %}
+  <p class="rp-next">{% set i = readingPlans | length %}<a class="ed-more" href="/reading-plans/">Back to all reading plans</a></p>
+</div>
+</main>
+{% include "site-footer.njk" %}
+<script src="/assets/js/site-nav.js" defer></script>
+</body>
+</html>

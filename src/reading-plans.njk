@@ -1,0 +1,40 @@
+---
+permalink: /reading-plans/index.html
+---
+{%- set navActive = "plans" -%}
+{%- set pageTitle = "Devotional Reading Plans | Mavel's Corner: Faith. Hope. Second Chances." -%}
+{%- set pageDesc = "Four free devotional reading plans from Mavel's Corner, from 7 to 30 days. One Scripture, one reflection, one question and one prayer each day." -%}
+{%- set pageUrl = "/reading-plans/" -%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{% include "ed-head.njk" %}
+</head>
+<body class="ed">
+{% include "site-header.njk" %}
+<main id="mc-content" class="ed-main">
+<header class="ed-page-head">
+  <div class="ed-wrap">
+    <p class="mc-eyebrow">A little each day</p>
+    <h1>Devotional reading plans</h1>
+    <p>Choose a journey and take it one day at a time. Each day gives you a Scripture, a reflection, a question to sit with and a short prayer.</p>
+  </div>
+</header>
+<div class="ed-wrap" style="padding-bottom:clamp(56px,8vw,112px)">
+  <ul class="rp-grid">
+  {%- for plan in readingPlans %}
+    <li class="rp-card">
+      <p class="rp-days"><span>{{ plan.lengthDays }}</span> days</p>
+      <h2><a href="/reading-plans/{{ plan.slug }}/">{{ plan.title | replace(": A " + plan.lengthDays + "-Day Journey", "") }}</a></h2>
+      <p class="rp-desc">{{ plan.description }}</p>
+      <a class="ed-more" href="/reading-plans/{{ plan.slug }}/">Start this plan<span class="mc-sr">: {{ plan.title }}</span></a>
+    </li>
+  {%- endfor %}
+  </ul>
+  <p class="pg-note">Scripture in these plans is from the King James Version.</p>
+</div>
+</main>
+{% include "site-footer.njk" %}
+<script src="/assets/js/site-nav.js" defer></script>
+</body>
+</html>

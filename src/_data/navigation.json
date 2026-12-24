@@ -19,6 +19,12 @@
    "url": "/podcast/"
   },
   {
+   "key": "plans",
+   "label": "Reading Plans",
+   "url": "/reading-plans/",
+   "icon": "plans"
+  },
+  {
    "key": "prayer",
    "label": "Prayer",
    "url": "/prayer-request/",
@@ -49,6 +55,10 @@
   {
    "label": "Podcast",
    "url": "/podcast/"
+  },
+  {
+   "label": "Reading Plans",
+   "url": "/reading-plans/"
   },
   {
    "label": "Prayer Request",

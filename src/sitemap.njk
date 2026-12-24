@@ -8,6 +8,10 @@ eleventyExcludeFromCollections: true
   <url><loc>https://mavelscorner.blog/</loc><lastmod>{{ all[0].date.toISOString().slice(0, 10) }}</lastmod></url>
   <url><loc>https://mavelscorner.blog/blog/</loc><lastmod>{{ all[0].date.toISOString().slice(0, 10) }}</lastmod></url>
   <url><loc>https://mavelscorner.blog/podcast/</loc></url>
+  <url><loc>https://mavelscorner.blog/reading-plans/</loc></url>
+{%- for plan in readingPlans %}
+  <url><loc>https://mavelscorner.blog/reading-plans/{{ plan.slug }}/</loc></url>
+{%- endfor %}
   <url><loc>https://mavelscorner.blog/about/</loc></url>
   <url><loc>https://mavelscorner.blog/prayer-request/</loc></url>
   <url><loc>https://mavelscorner.blog/contact/</loc></url>
