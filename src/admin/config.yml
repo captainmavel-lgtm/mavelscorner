@@ -67,10 +67,10 @@ collections:
         default: ["post"]
         hint: "Type a tag and press Enter. For example, faith, grace, prayer."
 
-      - label: "Publication date"
+      - label: "Publication date and time"
         name: "date"
         widget: "datetime"
-        time_format: false
+        hint: "To schedule a post, pick a future date and time (your own local time). The post goes live automatically within about 5 minutes of it. A date and time already passed publishes the post as soon as it is merged. Never change this on a published article."
 
   - name: "events"
     label: "Events"

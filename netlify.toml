@@ -31,3 +31,7 @@
   for = "/images/brand/*"
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
+
+# Scheduled publishing: checks every 5 minutes whether a scheduled post is due and rebuilds if so.
+[functions."publish-scheduled"]
+  schedule = "*/5 * * * *"

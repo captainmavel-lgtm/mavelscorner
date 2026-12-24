@@ -9,6 +9,9 @@ Same place. **Articles to draw from** lists the articles whose verse rotates wee
 ## New articles
 CMS, "Blog posts", New post. Give each post a Featured image (landscape, at least 1600 pixels wide, no words in it). Every article automatically becomes a podcast episode and shows its image on the website only. Never change the date of a published article.
 
+## Scheduling a post
+In the post, set **Publication date and time** to the moment it should go live (your local time), then move the post to Ready and publish it in the CMS as usual. The site holds it back and puts it live automatically within about 5 minutes of that time. It does not appear on the homepage, blog list, podcast feed or sitemap before then. A date and time that has already passed publishes it right away. One-time setup: in Netlify, create a build hook (Site configuration, Build and deploy, Build hooks) and save its address as the environment variable `BUILD_HOOK_URL`.
+
 ## Podcast links
 Edit `src/_data/platforms.json` (name, address, logo, order). The podcast feed address (`/.netlify/functions/podcast-feed`) must not change.
 

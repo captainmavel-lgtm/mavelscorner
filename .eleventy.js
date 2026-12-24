@@ -129,6 +129,18 @@ module.exports = function(eleventyConfig) {
   // The scripture for this week, rotated through the real articles (newest first).
   eleventyConfig.addFilter("weekIndex", (len) => Math.floor(Date.now() / 604800000) % Math.max(len, 1));
 
+  // Scheduled posts: future dated posts are skipped by src/_posts/_posts.11tydata.js.
+  // /scheduled.json lists only their dates, so netlify/functions/publish-scheduled.js knows when to rebuild.
+  // They are read straight from the files because skipped posts are not in any collection.
+  eleventyConfig.addGlobalData("scheduledDates", () => {
+    const matter = require("gray-matter");
+    const dir = path.join("src", "_posts");
+    return fs.readdirSync(dir).filter((f) => f.endsWith(".md")).map((f) => {
+      const d = matter(fs.readFileSync(path.join(dir, f), "utf8")).data.date;
+      return d ? new Date(d) : null;
+    }).filter((d) => d && d.getTime() > Date.now()).map((d) => d.toISOString()).sort();
+  });
+
   eleventyConfig.addCollection("event", function(collectionApi) {
     return collectionApi.getFilteredByGlob("src/_events/*.md");
   });
