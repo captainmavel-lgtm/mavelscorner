@@ -49,6 +49,13 @@ collections:
         pattern: ['.{0,200}', "Keep to 200 characters or fewer"]
         hint: "Write a short introduction of up to 200 characters."
 
+      - label: "Search description"
+        name: "seo_description"
+        widget: "string"
+        required: false
+        pattern: ['.{0,160}', "Keep to 160 characters or fewer"]
+        hint: "Optional. The text Google shows under the title and that appears when the post is shared. About 120 to 155 characters. Leave empty to use the Post excerpt instead."
+
       - label: "Post body"
         name: "body"
         widget: "markdown"

@@ -8,7 +8,7 @@ permalink: false
 {%- set hasPhoto = featured_image | imageOk -%}
 {%- set seo = seoOverrides[page.fileSlug] or {} -%}
 {%- set pageTitle = (seo.title or title) + " | Mavel's Corner" -%}
-{%- set pageDesc = seo.description or excerpt -%}
+{%- set pageDesc = seo.description or seo_description or excerpt -%}
 {%- set pageUrl = page.url -%}
 {%- set ogType = "article" -%}
 {%- set ogImage = (featured_image | ogimg) if hasPhoto else "https://mavelscorner.blog/og-image.png" -%}
