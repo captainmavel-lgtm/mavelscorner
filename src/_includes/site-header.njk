@@ -17,11 +17,6 @@
           <a class="mc-nav-link" data-nav="{{ item.key }}" href="{{ item.url }}"{% if navActive == item.key %} aria-current="page"{% endif %}>{{ item.label }}</a>
           {%- endif %}
         </li>
-        {%- if item.key == "podcast" and resources.devotionals.live %}
-        <li>
-          <a class="mc-nav-link" data-nav="devotionals" href="/devotionals/"{% if navActive == "devotionals" %} aria-current="page"{% endif %}>Devotionals</a>
-        </li>
-        {%- endif %}
         {%- endfor %}
       </ul>
     </nav>
@@ -58,13 +53,6 @@
           </a>
           {%- endif %}
         </li>
-        {%- if item.key == "podcast" and resources.devotionals.live %}
-        <li style="--i:{{ loop.index0 }}">
-          <a class="mc-menu-link" data-nav="devotionals" href="/devotionals/"{% if navActive == "devotionals" %} aria-current="page"{% endif %}>
-            <span class="mc-menu-label">Devotionals</span><span class="mc-menu-go" aria-hidden="true"></span>
-          </a>
-        </li>
-        {%- endif %}
         {%- endfor %}
       </ul>
     </nav>
