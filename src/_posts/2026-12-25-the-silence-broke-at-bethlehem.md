@@ -4,7 +4,7 @@ scripture: Luke 2:10
 scripture_text: Do not be afraid, for behold, I bring you good tidings of great
   joy which will be to all people.
 featured_image: /images/uploads/silence-breaks-over-bethlehem.png
-season: god
+season: waiting
 excerpt: "Why was Jesus born? Discover the true meaning of Christmas: God broke
   centuries of silence at Bethlehem, and He has not given up on you."
 seo_description: "Why was Jesus born? Discover the true meaning of Christmas:
@@ -30,7 +30,7 @@ Turn from the last page of Malachi to the opening chapters of Matthew and Luke, 
 
 The quiet was never empty of promise, and long before it began, the prophet Micah had written, “But you, Bethlehem Ephrathah, Though you are little among the thousands of Judah, Yet out of you shall come forth to Me The One to be Ruler in Israel, Whose goings forth are from of old, From everlasting” (Micah 5:2 NKJV). God had named the town in advance, and He had named its smallness too. When the shepherds hurried toward Bethlehem, they walked into a sentence that God had written and kept for generations.
 
-Paul later looked back on the whole stretch and described it in a phrase worth holding onto: “But when the fullness of the time had come, God sent forth His Son, born of a woman, born under the law” (Galatians 4:4 NKJV). Notice the word fullness. Paul does not describe a gap that God forgot to fill. He describes a vessel that was being filled until the moment it was ready. What looked like absence from the ground was preparation from heaven’s side, and the silence ended exactly when the fullness of the time arrived.
+Paul later looked back on the whole stretch and described it in a phrase worth holding onto: “But when the fullness of the time had come, God sent forth His Son, born of a woman, born under the law” (Galatians 4:4 NKJV). Notice the word fullness? Paul does not describe a gap that God forgot to fill. He describes a vessel that was being filled until the moment it was ready. What looked like absence from the ground was preparation from heaven’s side, and the silence ended exactly when the fullness of the time arrived.
 
 Most of us would have scheduled the answer sooner. We tend to measure God’s care by how quickly He speaks, so a long quiet starts to feel like a verdict. Bethlehem corrects that reading. The longest silence in the story ended with the loudest announcement, and the announcement was never an apology for the delay. It was the delivery of what the delay had been carrying.
 
@@ -42,14 +42,12 @@ They also teach us to move. Hearing the word, they said to one another, “Let u
 
 God has not given up on you. If the one who timed the fullness of the time for the whole world, down to the town and the night, was paying that much attention, He has not misplaced your story either. Your quiet season has a purpose in His hands that you have not yet seen, and your story is not over.
 
-If tonight feels like the longest watch you have ever kept, and the thought of giving up keeps returning, please tell someone near you today, and in Canada you can call or text 988 at any hour to reach someone who will listen. Second chances are always available, and the God of Bethlehem is the God of them.
-
 ## Heaven Is Not Silent Over Your Life Tonight.
 
-The first word the angel spoke to those shepherds was a word about fear, and heaven has not changed its opening line. Whatever has made your own heart go quiet, whether grief, failure, loneliness or a prayer that has outlasted your strength, the gospel begins with the same sentence: do not be afraid. The Savior who was born in Bethlehem was born for ordinary people on ordinary nights, and Scripture has never taken that back.
+The first word the angel spoke to those shepherds was a word about fear, and heaven has not changed its opening line. Whatever has made your own heart go quiet, whether grief, failure, loneliness or a prayer that has outlasted your strength, the gospel begins with the same sentence: do not be afraid. The Saviour who was born in Bethlehem was born for ordinary people, and Scripture has never taken that back.
 
 Hear this over your life as a settled declaration. The Word became flesh and stepped into the world on purpose, and everything He did afterward flowed from a God who refused to leave His people in the dark. A silence that ends in a manger was never abandonment. It was anticipation, and the same hands that held the promise for generations are holding yours.
 
-As you read this at Christmas, or whenever the words find you, let the story of the shepherds settle in. They kept their watch, they heard the good news, and they went to see for themselves. May you do the same, trusting that the God who broke the silence at Bethlehem is not finished speaking into your life, and that the best of what He has promised still lies ahead of you.
+As you read this on Christmas, or whenever the words find you, let the story of the shepherds settle in. They kept their watch, they heard the good news, and they went to see for themselves. May you do the same, trusting that the God who broke the silence at Bethlehem is not finished speaking into your life, and that the best of what He has promised still lies ahead of you.
 
 Today’s post was titled The Silence Broke At Bethlehem. Share it with someone close to you now. God bless you!
