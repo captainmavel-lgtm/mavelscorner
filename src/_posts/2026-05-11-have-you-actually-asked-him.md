@@ -11,6 +11,7 @@ excerpt: There is a particular kind of exhaustion that comes from carrying
   something heavy for a long time without telling anyone.
 tags: []
 featured_image: /images/uploads/005-have-you-actually-asked-him.webp
+season: healing
 ---
 There is a particular kind of exhaustion that comes from carrying something heavy for a long time without telling anyone. You have been managing it, you have been keeping the pieces together from the outside while quietly falling apart on the inside and if someone asked you how you were doing, you would probably say fine because fine is easier than explaining everything that fine is covering up.
 

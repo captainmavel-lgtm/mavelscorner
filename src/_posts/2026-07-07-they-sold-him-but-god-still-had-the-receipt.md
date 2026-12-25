@@ -12,6 +12,7 @@ excerpt: Twenty pieces of silver was what Joseph's brothers decided he was worth
   settles into a different part of you entirely
 tags: []
 featured_image: /images/uploads/021-they-sold-him-but-god-still-had-the-receipt.webp
+season: healing
 ---
 Twenty pieces of silver was what Joseph's brothers decided he was worth to them. He was not a stranger, neither was he an enemy to them. His own blood, the ones who grew up beside him, who knew his name before the world did, who sat at the same table and heard the same father's voice, and yet, they counted out the coins and handed him over without looking back.
 

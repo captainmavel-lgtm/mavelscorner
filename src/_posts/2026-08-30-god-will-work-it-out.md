@@ -10,6 +10,7 @@ excerpt: Paul wrote Philippians from a prison cell. It was not a quiet season of
   circumstances were manageable.
 tags: []
 featured_image: /images/uploads/034-god-will-work-it-out.webp
+season: waiting
 ---
 Paul wrote Philippians from a prison cell. It was not a quiet season of waiting or a period of uncertainty where the outcome was unclear but the circumstances were manageable. He was imprisoned, his future was uncertain, and and knew he may not make it out alive. Yet from that place, with no guarantee of how any of it would resolve, Paul wrote some of the most grounded and settled words in all of Scripture about peace, prayer, and a God who was working in the middle of what looked, by every visible measure, like a disaster.
 

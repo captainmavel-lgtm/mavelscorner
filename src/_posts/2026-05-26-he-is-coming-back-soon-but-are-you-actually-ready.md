@@ -10,6 +10,7 @@ excerpt: 'You know that feeling when your phone buzzes and it is a message that
   a mess, and you thought you had more time? '
 tags: []
 featured_image: /images/uploads/009-he-is-coming-back-soon-but-are-you-actually-ready.webp
+season: god
 ---
 You know that feeling when your phone buzzes and it is a message that says "I am five minutes away," but you are still in your pyjamas, the place is a mess, and you thought you had more time? That quiet panic sets in so you start rushing, trying to look like you had it together all along. Now imagine that same feeling but a thousand times deeper not for a guest coming over, rather for a King who is returning again in His full glory and majesty.
 

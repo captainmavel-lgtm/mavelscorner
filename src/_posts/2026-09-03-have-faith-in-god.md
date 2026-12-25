@@ -10,6 +10,7 @@ excerpt: There is a difference between a question and a doubt. A question seeks
   override what you believe God has said.
 tags: []
 featured_image: /images/uploads/035-have-faith-in-god.webp
+season: faith
 ---
 The morning after Jesus cursed the fig tree, the disciples noticed that the tree had withered from its roots overnight. Peter, remembering what Jesus had said the day before, pointed it out. Teacher, look, the fig tree which You cursed has withered away, that was the observation. Then, He turned to His disciples and gave them a command in three words: “Have faith in God.”
 

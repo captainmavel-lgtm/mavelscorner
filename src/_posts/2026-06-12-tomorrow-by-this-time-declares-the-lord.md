@@ -14,6 +14,7 @@ excerpt: "Do you know there is something about waiting that does something to
   yourself to say it again. "
 tags: []
 featured_image: /images/uploads/014-tomorrow-by-this-time-declares-the-lord.webp
+season: waiting
 ---
 Do you know there is something about waiting that does something to you? It is not the brief kind of waiting, like a few minutes for a reply or a few days for a result. The deep kind, that kind where months turn into years, where you have prayed the same prayer so many times that you can barely bring yourself to say it again. The kind where you have watched people around you receive what you have been believing for, and you smiled for them but something inside you quietly whispered, why not me. If you have been living in that kind of wait, this word is for you today.
 

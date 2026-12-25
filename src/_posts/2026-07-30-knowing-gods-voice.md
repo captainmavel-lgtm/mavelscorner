@@ -17,6 +17,7 @@ excerpt: There is a young boy in the Bible who teaches us more about learning
   confused their own thoughts with God's voice.
 tags: []
 featured_image: /images/uploads/027-knowing-gods-voice.webp
+season: faith
 ---
 There is a moment that those who have walked with God for so many years will recognise. You are standing at a crossroads, and you genuinely do not know which way to go. It may be a job offer, a relationship, the city or country you should move to, what you should say yes or no to, and what you should quietly let go. You have prayed and fasted, asked people you trust but yet no response, and your spirit stays unsettled, and this has left you wondering whether God is actually speaking to you at all, or whether you have simply forgotten how to listen.
 
