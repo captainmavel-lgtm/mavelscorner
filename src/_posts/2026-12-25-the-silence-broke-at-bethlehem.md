@@ -3,6 +3,7 @@ title: The Silence Broke At Bethlehem
 scripture: Luke 2:10
 scripture_text: Do not be afraid, for behold, I bring you good tidings of great
   joy which will be to all people.
+featured_image: /images/uploads/silence-breaks-over-bethlehem.png
 excerpt: "Why was Jesus born? Discover the true meaning of Christmas: God broke
   centuries of silence at Bethlehem, and He has not given up on you."
 seo_description: "Why was Jesus born? Discover the true meaning of Christmas:
@@ -17,17 +18,17 @@ tags:
   - Bethlehem
   - Savior born
   - God has not given up on you
-date: 2026-12-25T08:00:00.000-05:00
+date: 2026-12-25T00:00:00.000-05:00
 ---
 Luke records that shepherds were living out in the fields near Bethlehem, keeping watch over their flock by night. It was ordinary work in ordinary darkness, a watch kept over sheep until morning. Then an angel of the Lord stood before them, the glory of the Lord shone around them, and Luke says plainly that they were greatly afraid.
 
-The first words heaven spoke into that fear were gentle ones. “Do not be afraid, for behold, I bring you good tidings of great joy which will be to all people” (Luke 2:10 NKJV). Comfort arrived before explanation, and the assurance that the news was good arrived before the news itself.
+The first words heaven spoke into that fear were gentle ones. “Do not be afraid, for behold, I bring you good tidings of great joy which will be to all people” (Luke 2:10 NKJV). 
 
-The angel went on to name the Child as a Savior, who is Christ the Lord, born that day in the city of David, and then gave the shepherds a sign to look for: “You will find a Babe wrapped in swaddling cloths, lying in a manger” (Luke 2:12 NKJV). Suddenly a multitude of the heavenly host appeared with the angel, praising God and saying, “Glory to God in the highest, And on earth peace, goodwill toward men!” (Luke 2:14 NKJV). When the angels had gone away into heaven, the shepherds said to one another, “Let us now go to Bethlehem and see this thing that has come to pass, which the Lord has made known to us” (Luke 2:15 NKJV). Luke tells us they came with haste and found Mary and Joseph, and the Babe lying in a manger.
+The angel went on to name the Child as a Saviour, who is Christ The Lord, born that day in the city of David, and then gave the shepherds a sign to look for: “You will find a Babe wrapped in swaddling cloths, lying in a manger” (Luke 2:12 NKJV). Suddenly a multitude of the heavenly host appeared with the angel, praising God and saying, “Glory to God in the highest, and on earth peace, goodwill toward men!” (Luke 2:14 NKJV). When the angels had gone away into heaven, the shepherds said to one another, “Let us now go to Bethlehem and see this thing that has come to pass, which The Lord has made known to us” (Luke 2:15 NKJV). Luke tells us they came with haste and found Mary and Joseph, and the Babe lying in a manger.
 
 Turn from the last page of Malachi to the opening chapters of Matthew and Luke, and you cross a gap that Scripture itself does not narrate. Centuries of Israel’s history lie between those pages, and across that stretch no new prophet’s word was added to the Bible you hold. If you have ever prayed into a long quiet and heard nothing back, you would have recognized that stretch of the calendar. This blog has sat with that kind of waiting before, in the post on what to do when God goes completely quiet, and Christmas gives that question its fullest answer.
 
-The quiet was never empty of promise, though. Long before it began, the prophet Micah had written, “But you, Bethlehem Ephrathah, Though you are little among the thousands of Judah, Yet out of you shall come forth to Me The One to be Ruler in Israel, Whose goings forth are from of old, From everlasting” (Micah 5:2 NKJV). God had named the town in advance, and He had named its smallness too. When the shepherds hurried toward Bethlehem, they walked into a sentence that God had written and kept for generations.
+The quiet was never empty of promise, and long before it began, the prophet Micah had written, “But you, Bethlehem Ephrathah, Though you are little among the thousands of Judah, Yet out of you shall come forth to Me The One to be Ruler in Israel, Whose goings forth are from of old, From everlasting” (Micah 5:2 NKJV). God had named the town in advance, and He had named its smallness too. When the shepherds hurried toward Bethlehem, they walked into a sentence that God had written and kept for generations.
 
 Paul later looked back on the whole stretch and described it in a phrase worth holding onto: “But when the fullness of the time had come, God sent forth His Son, born of a woman, born under the law” (Galatians 4:4 NKJV). Notice the word fullness. Paul does not describe a gap that God forgot to fill. He describes a vessel that was being filled until the moment it was ready. What looked like absence from the ground was preparation from heaven’s side, and the silence ended exactly when the fullness of the time arrived.
 
