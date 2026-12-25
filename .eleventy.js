@@ -80,6 +80,7 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.addFilter("related", (post, arr, journeys, count) => {
     const mine = new Set();
     (journeys || []).forEach((j) => { if ((j.posts || []).some((v) => matches(post, v))) (j.posts || []).forEach((v) => mine.add(v)); });
+    if (post.data.season) arr.forEach((p) => { if (p.data.season === post.data.season) mine.add(p.fileSlug); });
     const out = [];
     arr.forEach((p) => { if (p.inputPath !== post.inputPath && [...mine].some((v) => matches(p, v))) out.push(p); });
     if (out.length < count) {
@@ -90,12 +91,21 @@ module.exports = function(eleventyConfig) {
     return out.sort((a, b) => b.date - a.date).slice(0, count);
   });
 
-  // Journeys that have at least one real article.
-  eleventyConfig.addFilter("liveJourneys", (journeys, arr) =>
-    (journeys || [])
-      .map((j) => ({ ...j, items: (j.posts || []).map((v) => arr.find((p) => matches(p, v))).filter(Boolean) }))
-      .filter((j) => j.items.length > 0)
-  );
+  // Seasons ("journeys") that have at least one real article. An article joins a season when it is
+  // listed in journeys.json or when its CMS "Season" field names that season.
+  eleventyConfig.addFilter("liveJourneys", (journeys, arr) => {
+    const list = (journeys || []).map((j) => {
+      const items = (j.posts || []).map((v) => arr.find((p) => matches(p, v))).filter(Boolean);
+      arr.forEach((p) => { if (p.data.season === j.key && !items.includes(p)) items.push(p); });
+      return { ...j, items };
+    });
+    const placed = new Set();
+    list.forEach((j) => j.items.forEach((p) => placed.add(p.inputPath)));
+    const rest = arr.filter((p) => !placed.has(p.inputPath));
+    // A message with no season shows in no season, so say so loudly in the build log.
+    rest.forEach((p) => console.warn("[seasons] NO SEASON SET: " + p.inputPath + " (choose a Season in the CMS)"));
+    return list.filter((j) => j.items.length > 0);
+  });
 
   // Netlify Image CDN address for smaller copies of uploaded photographs.
   eleventyConfig.addFilter("imgw", (p, w) => "/.netlify/images?url=" + encodeURIComponent(p) + "&w=" + w + "&fm=webp&q=80");
