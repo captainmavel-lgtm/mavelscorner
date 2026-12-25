@@ -9,6 +9,7 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/robots.txt");
   eleventyConfig.addPassthroughCopy("src/assets/css");
   eleventyConfig.addPassthroughCopy("src/assets/js");
+  eleventyConfig.addPassthroughCopy("src/seasonal");
   eleventyConfig.addPassthroughCopy({ "src/*.ico": "/" });
   eleventyConfig.addPassthroughCopy({ "src/*.png": "/" });
   eleventyConfig.addPassthroughCopy({ "src/*.webmanifest": "/" });
@@ -33,6 +34,17 @@ module.exports = function(eleventyConfig) {
       const h = fileHash(p);
       return h ? p + "?v=" + h : m;
     });
+  });
+
+  /* Seasonal experience (Christmas 2026, New Year 2027): two small scripts on every public page.
+     They do nothing unless a season is active. Not added to the CMS or other admin pages. */
+  eleventyConfig.addTransform("seasonalScripts", function (content, outputPath) {
+    if (!outputPath || !outputPath.endsWith(".html") || /[\\/]admin[\\/]/.test(outputPath)) return content;
+    if (!content.includes("</body>")) return content;
+    const v = (f) => fileHash("/seasonal/" + f) || "0";
+    const tags = '<script src="/seasonal/season-config.js?v=' + v("season-config.js") + '" defer></script>' +
+                 '<script src="/seasonal/seasonal.js?v=' + v("seasonal.js") + '" defer></script>';
+    return content.replace("</body>", tags + "</body>");
   });
 
   eleventyConfig.addFilter("readableDate", (dateObj) => {
