@@ -114,3 +114,6 @@ body.mcp-has-compact .mcs-dock { bottom: calc(var(--mcs-off) + 68px + env(safe-a
   .mcs-btn { transition: none; }
   .mcs-fx { display: none; }
 }
+
+/* Tablets: leave room beside the footer's last lines so the ornament never covers the Scripture line. Only exists while a season is active. */
+@media (min-width: 768px) and (max-width: 1279px) { html[data-mcs] .mc-footer-bottom { padding-right: 112px; } }

@@ -416,14 +416,14 @@ header.mc-header nav.mc-nav { display: none; margin-inline: auto; }
   .mc-footer-platforms li:last-child:nth-child(3n + 1) { grid-column: 2; }
   .mc-fp { display: flex; align-items: center; justify-content: center; width: 100%; height: 52px; padding: 0 2px; box-sizing: border-box; background: #fff; border: 1px solid rgba(255,255,255,.9); border-radius: 14px; transition: transform 200ms var(--mc-ease), box-shadow 200ms var(--mc-ease); }
   /* The logo files are already trimmed to their artwork. Logos fill the tile width, capped so they stay the same optical size in every tile */
-  .mc-fp img { display: block; width: 100%; max-width: var(--lw, 104px); height: auto; max-height: 38px; object-fit: contain; }
+  .mc-fp img { display: block; width: 100%; max-width: min(var(--lw, 104px), calc(100% - 20px)); height: auto; max-height: 38px; object-fit: contain; }
   .mc-fp:hover, .mc-fp:focus-visible { transform: translateY(-2px); box-shadow: 0 0 0 2px var(--mc-gold), 0 10px 20px -10px rgba(0,0,0,.6); }
   .mc-fp[data-platform="spotify"], .mc-fp[data-platform="audible"], .mc-fp[data-platform="deezer"] { --lw: 94px; }
   .mc-footer-platforms { display: block; }
   .mc-footer-bottom { padding-top: var(--mc-space-5); }
 }
 @media (min-width: 1024px) {
-  .mc-footer-inner { grid-template-columns: minmax(0, 36fr) minmax(0, 26fr) minmax(0, 38fr); column-gap: clamp(28px, 3vw, 44px); row-gap: 0; }
+  .mc-footer-inner { grid-template-columns: minmax(0, 32fr) minmax(0, 22fr) minmax(0, 46fr); column-gap: clamp(28px, 3vw, 44px); row-gap: 0; }
   .mc-footer-c1 { grid-column: 1; grid-row: 1; }
   .mc-footer-c2 { grid-column: 2; grid-row: 1; }
   .mc-footer-c3 { grid-column: 3; grid-row: 1; }
