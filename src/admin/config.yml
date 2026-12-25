@@ -43,10 +43,10 @@ collections:
         required: false
         hint: "Optional. Each post has its own image. Use a landscape or square photograph at least 1600 pixels wide (1600 by 1000 is ideal) with no words in it. Keep the important subject in the upper two thirds, because the Scripture sits over the lower part on the homepage."
 
-      - label: "Season (choose one for every new post)"
+      - label: "Season"
         name: "season"
         widget: "select"
-        required: false
+        required: true
         options:
           - { label: "Waiting on God", value: "waiting" }
           - { label: "Feeling forgotten", value: "forgotten" }
@@ -55,7 +55,7 @@ collections:
           - { label: "Growing in faith", value: "faith" }
           - { label: "Starting again", value: "again" }
           - { label: "Knowing who God is", value: "god" }
-        hint: "IMPORTANT: choose a season for every new post. A post with no season does not appear under Find a message for your season on the homepage."
+        hint: "Required. Choose where this message appears under Find a message for your season on the homepage."
 
       - label: "Post excerpt"
         name: "excerpt"

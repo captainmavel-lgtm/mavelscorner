@@ -14,6 +14,7 @@ excerpt: "God never told you the sea would not be in your way, rather He told
   lose their faith. "
 tags: []
 featured_image: /images/uploads/030-your-red-sea-will-part-into-two.webp
+season: waiting
 ---
 God never told you the sea would not be in your way, rather He told you it would part into two. That distinction matters more because the problem with standing at your Red Sea is that all you can see is the sea in front of you, the army right behind you, and the people around you who have started to lose their faith. You came this far following what you believed was God's direction, and now you are standing at a dead end.
 

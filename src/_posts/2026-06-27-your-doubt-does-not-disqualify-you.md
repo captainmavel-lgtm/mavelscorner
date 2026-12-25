@@ -10,6 +10,7 @@ excerpt: There is a father in Mark 9 who brought his son to Jesus after years of
   confident declaration. It was something far more honest.
 tags: []
 featured_image: /images/uploads/018-your-doubt-does-not-disqualify-you.webp
+season: faith
 ---
 There are some guilts that shows up right after a wave of doubt passes through your mind. You catch yourself wondering if God is really there, if any of this is actually working, if He is even paying heed to your prayers at all, and almost immediately a second feeling follows the first, which is shame. As if doubting proves you were never a real believer to begin with.
 

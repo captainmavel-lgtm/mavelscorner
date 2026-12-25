@@ -10,6 +10,7 @@ excerpt: "You have been praying, reading your Bible, going to church, doing all
   your dreams stopped feeling alive. "
 tags: []
 featured_image: /images/uploads/015-what-to-do-when-god-goes-completely-quiet.webp
+season: waiting
 ---
 You have been praying, reading your Bible, going to church, doing all the things you were told to do as a believer, and yet somewhere along the way, your dreams stopped feeling alive. To you, the prayers started bouncing off the ceiling, and the voice of God you once heard so clearly has gone completely still.
 

@@ -12,6 +12,7 @@ excerpt: Why have you been treating God like a person who might change his mind?
   underneath all the praying and the waiting, there is an assumption that if
   enough time passes, He might reconsider your prayer requests and answer them.
 tags: []
+season: god
 ---
 Why have you been treating God like a person who might change his mind? Perhaps, you did not do this consciously nor deliberately, but somewhere underneath all the praying and the waiting, there is an assumption that if enough time passes, He might reconsider your prayer requests and answer them. That perhaps you disappointed Him on several occasions in the past, He has also eventually changed His mind about His promises over your life. That what He said concerning your life is subject to the same conditions that govern every other relationship you have ever been in. That is a lie and you have been measuring an unchanging God against the scale of people who changed, and it has made your faith feel a lot more fragile than it was supposed to be.
 

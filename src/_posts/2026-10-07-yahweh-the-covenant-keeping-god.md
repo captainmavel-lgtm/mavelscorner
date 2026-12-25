@@ -11,6 +11,7 @@ excerpt: "Moses stood on holy ground with his sandals off and his heart
   He had just heard a voice from a burning bush that consumed nothing. "
 tags: []
 featured_image: /images/uploads/039-yahweh-the-covenant-keeping-god.webp
+season: god
 ---
 Moses stood on holy ground with his sandals off and his heart hammering when he asked the question that had no precedent in human history. He had just heard a voice from a burning bush that consumed nothing. The fire burned and the bush was never consumed and then God said: go back to Egypt. Go back to the place you fled as a wanted man. Go back and tell Pharaoh to let my people go. And Moses asked: who shall I say sent me?
 

@@ -9,6 +9,7 @@ excerpt: "Angel Gabriel spoke those words to a teenage girl who had just been
   She had not petitioned heaven with such a bold prayer. "
 tags: []
 featured_image: /images/uploads/025-nothing-is-impossible-with-god.webp
+season: faith
 ---
 There is a version of a prayer you stopped praying and neither did you announce that you were done praying. You simply stopped. The request got smaller, quieter, until one day you noticed you were not really saying it anymore. You were going through the motions. Filling in the shape of faith while quietly deciding that this particular thing you are believing God for was beyond reach.
 

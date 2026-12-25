@@ -12,6 +12,7 @@ excerpt: Starting over has a particular kind of weight to it. It does not just
   along.
 tags: []
 featured_image: /images/uploads/016-starting-over-is-not-a-failure-it-is-a-calling-part-1.webp
+season: again
 ---
 Starting over has a particular kind of weight to it. It does not just feel like a loss but an evidence. Evidence that you made the wrong choices, that you missed something, that the people who doubted you were right all along. So instead of stepping into what is next, you stay stuck at the edge of it, paralysed by a story you have told yourself about what starting over means. But what if I tell you that story is wrong?
 

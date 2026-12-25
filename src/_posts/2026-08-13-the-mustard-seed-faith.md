@@ -12,6 +12,7 @@ excerpt: God never said you need to have an impressive faith but that little
   their mountains stay standing.
 tags: []
 featured_image: /images/uploads/031-the-mustard-seed-faith.webp
+season: faith
 ---
 God never said you need to have an impressive faith but that little faith of yours needs to be backed by action.
 

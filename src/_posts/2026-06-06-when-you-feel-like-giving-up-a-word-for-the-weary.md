@@ -11,6 +11,7 @@ excerpt: You stopped answering your phone a few weeks ago not because anything
   actually they were not.
 tags: []
 featured_image: /images/uploads/012-when-you-feel-like-giving-up-a-word-for-the-weary.webp
+season: healing
 ---
 You stopped answering your phone a few weeks ago not because anything dramatic happened neither was it because there was one big moment you could point to. You just got tired. Tired of pretending things were fine when actually they were not. Tired of showing up to rooms full of people and still feeling completely alone. You went quiet and told yourself it was just a season. But deep down within you, part of you wondered what it would feel like if you just disappeared. Not dramatically or in the way people might imagine, just quietly, like you had never been there at all.
 

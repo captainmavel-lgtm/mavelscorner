@@ -10,6 +10,7 @@ scripture: Matthew 17:20
 scripture_text: Nothing will be impossible for you.
 tags: []
 featured_image: /images/uploads/002-he-is-a-mountain-moving-god.webp
+season: faith
 ---
 You know that thing you have been praying about for longer than you want to admit? The situation that was supposed to have changed by now. The door that was supposed to have opened. The relationship that was supposed to have been restored, the debt that was supposed to have been cleared, the healing that was supposed to have come. You have watched other people get their breakthrough. You have sat in rooms where people testified about what God did for them, and you clapped and you celebrated — but somewhere quietly on the inside, a small voice whispered, *"What about me?"*
 
