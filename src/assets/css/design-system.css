@@ -381,24 +381,58 @@ header.mc-header nav.mc-nav { display: none; margin-inline: auto; }
 .mc-footer .mavelog-credit:focus-visible { outline: 2px solid var(--mc-gold-soft); outline-offset: 4px; border-radius: 4px; }
 @keyframes mavelog-sweep { from { background-position: 0% center; } to { background-position: 300% center; } }
 @media (prefers-reduced-motion: reduce) { .mc-footer .mavelog-brand { animation: none; background-position: 0% center; } }
+/* Footer structure: below 768px the wrappers dissolve, so the mobile footer flows exactly as before */
+.mc-footer-c1, .mc-footer-c3 { display: contents; }
+.mc-footer-brand { order: 1; } .mc-footer-listen { order: 2; } .mc-footer-c2 { order: 3; } .mc-footer-connect { order: 4; } .mc-footer-follow { order: 5; }
+.mc-footer-platforms { display: none; }
+
+/* Tablet and desktop: compact two- and three-column footer */
 @media (min-width: 768px) {
-  .mc-footer { padding-top: var(--mc-space-20); }
-  .mc-footer-brand { grid-column: 1; grid-row: 1; }
-  .mc-footer-listen { grid-column: 2; grid-row: 1; align-self: center; }
-  .mc-footer-inner { grid-template-columns: 1fr 1fr; gap: var(--mc-space-12) var(--mc-space-10); }
+  .mc-footer { padding-top: var(--mc-space-10); padding-bottom: var(--mc-space-6); }
+  .mc-footer-inner { grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: var(--mc-space-8); padding-bottom: 28px; align-items: start; }
+  .mc-footer-c1, .mc-footer-c3 { display: flex; flex-direction: column; min-width: 0; }
+  .mc-footer-c2, .mc-footer-c3 { align-self: start; }
+  .mc-footer-brand, .mc-footer-follow, .mc-footer-c2, .mc-footer-connect { order: 0; grid-column: auto; grid-row: auto; }
+  .mc-footer-listen { display: none; }
+  .mc-footer-logo img { height: 56px; }
+  .mc-footer-statement { margin: var(--mc-space-5) 0 var(--mc-space-2); }
+  .mc-footer-note { line-height: 1.65; }
+  .mc-footer-h { margin-bottom: var(--mc-space-4); }
+  .mc-footer-follow { margin-top: var(--mc-space-6); }
+  .mc-footer-follow .mc-social { margin-top: 0; gap: 10px; }
+  .mc-footer-follow .mc-social a { border-color: rgba(200,151,58,.38); background: rgba(255,255,255,.05); color: #F3EFE7; }
+  .mc-footer-follow .mc-social a:hover, .mc-footer-follow .mc-social a:focus-visible { border-color: var(--mc-gold); color: var(--mc-gold-soft); background: rgba(200,151,58,.14); }
+  .mc-footer-follow .mc-social a { transition-duration: 200ms; }
+  .mc-footer-follow .mc-social svg { width: 21px; height: 21px; }
+  /* Explore: two compact sub-columns on tablets, one column on desktop */
+  .mc-footer-c2 ul, .mc-footer-connect ul { display: grid; grid-template-columns: 1fr 1fr; column-gap: var(--mc-space-6); }
+  .mc-footer-c2 { grid-column: 2; grid-row: 1; }
+  .mc-footer-c3 { grid-column: 2; grid-row: 2; }
+  .mc-footer-c1 { grid-column: 1; grid-row: 1 / span 2; }
+  .mc-footer-col a { min-height: 44px; }
+  .mc-footer-connect { margin-bottom: var(--mc-space-6); }
+  .mc-footer-platforms ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(76px, 1fr)); gap: 10px; }
+  .mc-fp { display: flex; align-items: center; justify-content: center; width: 100%; height: 44px; padding: 0 10px; box-sizing: border-box; background: #fff; border: 1px solid rgba(255,255,255,.9); border-radius: 14px; transition: transform 200ms var(--mc-ease), box-shadow 200ms var(--mc-ease); }
+  .mc-fp img { display: block; width: var(--lw, 100%); height: var(--lh, 22px); object-fit: contain; }
+  .mc-fp:hover, .mc-fp:focus-visible { transform: translateY(-2px); box-shadow: 0 0 0 2px var(--mc-gold), 0 10px 20px -10px rgba(0,0,0,.6); }
+  .mc-fp[data-platform="apple-podcasts"] { --lh: 28px; }
+  .mc-fp[data-platform="youtube-music"] { --lh: 26px; }
+  .mc-fp[data-platform="audible"] { --lh: 24px; --lw: 84%; }
+  .mc-fp[data-platform="spotify"] { --lh: 24px; --lw: 88%; }
+  .mc-fp[data-platform="deezer"] { --lh: 24px; --lw: 86%; }
+  .mc-fp[data-platform="amazon-music"] { --lh: 20px; }
+  .mc-fp[data-platform="iheartradio"] { --lh: 16px; }
+  .mc-footer-platforms { display: block; }
+  .mc-footer-bottom { padding-top: var(--mc-space-5); }
 }
 @media (min-width: 1024px) {
-  .mc-footer { padding-top: var(--mc-space-24); }
-  .mc-footer-inner { grid-template-columns: 1.5fr 1fr 1fr; gap: var(--mc-space-12) var(--mc-space-16); }
-  .mc-footer-brand { grid-column: 1; grid-row: 1 / span 2; }
-  .mc-footer-listen { grid-column: 2 / span 2; grid-row: 1; align-self: start; padding: 18px; }
-  .mc-footer-listen img { width: 104px; height: 104px; }
-  .mc-footer-col { grid-row: 2; }
-  .mc-footer-follow { grid-column: 2 / span 2; grid-row: 3; }
-  .mc-footer-logo img { height: 64px; }
+  .mc-footer-inner { grid-template-columns: minmax(0, 42fr) minmax(0, 28fr) minmax(0, 30fr); column-gap: clamp(32px, 3.5vw, 48px); row-gap: 0; }
+  .mc-footer-c1 { grid-column: 1; grid-row: 1; }
+  .mc-footer-c2 { grid-column: 2; grid-row: 1; }
+  .mc-footer-c3 { grid-column: 3; grid-row: 1; }
+  .mc-footer-c2 ul, .mc-footer-connect ul { display: block; }
+  .mc-footer-logo img { height: 60px; }
 }
-
-/* Android: no grey flash on tap for custom controls */
 .mc-chip-btn, .mc-tile, .mc-menu-link, .mc-menu-listen, .mc-footer-listen, .mc-nav-link, .mc-social a { -webkit-tap-highlight-color: transparent; }
 
 /* ── Listening menu pills (Phase 2) ───────────────────
