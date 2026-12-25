@@ -412,16 +412,12 @@ header.mc-header nav.mc-nav { display: none; margin-inline: auto; }
   .mc-footer-col a { min-height: 44px; }
   .mc-footer-connect { margin-bottom: var(--mc-space-6); }
   .mc-footer-platforms ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(76px, 1fr)); gap: 10px; }
-  .mc-fp { display: flex; align-items: center; justify-content: center; width: 100%; height: 44px; padding: 0 10px; box-sizing: border-box; background: #fff; border: 1px solid rgba(255,255,255,.9); border-radius: 14px; transition: transform 200ms var(--mc-ease), box-shadow 200ms var(--mc-ease); }
-  .mc-fp img { display: block; width: var(--lw, 100%); height: var(--lh, 22px); object-fit: contain; }
+  .mc-fp { display: flex; align-items: center; justify-content: center; width: 100%; height: 44px; padding: 0 4px; box-sizing: border-box; background: #fff; border: 1px solid rgba(255,255,255,.9); border-radius: 14px; transition: transform 200ms var(--mc-ease), box-shadow 200ms var(--mc-ease); }
+  /* The logo files are already trimmed to their artwork, so size comes from the box: logos fill the tile width and keep their own aspect ratio */
+  .mc-fp img { display: block; width: var(--lw, 100%); height: auto; max-height: 32px; object-fit: contain; }
   .mc-fp:hover, .mc-fp:focus-visible { transform: translateY(-2px); box-shadow: 0 0 0 2px var(--mc-gold), 0 10px 20px -10px rgba(0,0,0,.6); }
-  .mc-fp[data-platform="apple-podcasts"] { --lh: 28px; }
-  .mc-fp[data-platform="youtube-music"] { --lh: 26px; }
-  .mc-fp[data-platform="audible"] { --lh: 24px; --lw: 84%; }
-  .mc-fp[data-platform="spotify"] { --lh: 24px; --lw: 88%; }
-  .mc-fp[data-platform="deezer"] { --lh: 24px; --lw: 86%; }
-  .mc-fp[data-platform="amazon-music"] { --lh: 20px; }
-  .mc-fp[data-platform="iheartradio"] { --lh: 16px; }
+  .mc-fp[data-platform="spotify"], .mc-fp[data-platform="audible"], .mc-fp[data-platform="deezer"] { --lw: 94%; }
+  .mc-footer-copyright-nkjv { opacity: .9; }
   .mc-footer-platforms { display: block; }
   .mc-footer-bottom { padding-top: var(--mc-space-5); }
 }
