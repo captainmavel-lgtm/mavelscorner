@@ -4,6 +4,7 @@ scripture: Luke 2:10
 scripture_text: Do not be afraid, for behold, I bring you good tidings of great
   joy which will be to all people.
 featured_image: /images/uploads/silence-breaks-over-bethlehem.png
+season: god
 excerpt: "Why was Jesus born? Discover the true meaning of Christmas: God broke
   centuries of silence at Bethlehem, and He has not given up on you."
 seo_description: "Why was Jesus born? Discover the true meaning of Christmas:
@@ -43,7 +44,7 @@ God has not given up on you. If the one who timed the fullness of the time for t
 
 If tonight feels like the longest watch you have ever kept, and the thought of giving up keeps returning, please tell someone near you today, and in Canada you can call or text 988 at any hour to reach someone who will listen. Second chances are always available, and the God of Bethlehem is the God of them.
 
-## Heaven Is Not Silent Over Your Life Tonight
+## Heaven Is Not Silent Over Your Life Tonight.
 
 The first word the angel spoke to those shepherds was a word about fear, and heaven has not changed its opening line. Whatever has made your own heart go quiet, whether grief, failure, loneliness or a prayer that has outlasted your strength, the gospel begins with the same sentence: do not be afraid. The Savior who was born in Bethlehem was born for ordinary people on ordinary nights, and Scripture has never taken that back.
 
