@@ -55,7 +55,7 @@ collections:
           - { label: "Growing in faith", value: "faith" }
           - { label: "Starting again", value: "again" }
           - { label: "Knowing who God is", value: "god" }
-        hint: "Optional. Choose where this message appears under Find a message for your season on the homepage. If you leave it empty, it appears under More messages."
+        hint: "Optional. Leave this empty and the website chooses the best season for the message automatically. Pick one here only if you want to override the choice."
 
       - label: "Post excerpt"
         name: "excerpt"

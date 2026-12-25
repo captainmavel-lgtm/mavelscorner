@@ -1,5 +1,6 @@
 const fs = require("fs");
 const path = require("path");
+const autoSeason = require("./lib/autoSeason");
 
 module.exports = function(eleventyConfig) {
 
@@ -92,8 +93,9 @@ module.exports = function(eleventyConfig) {
   });
 
   // Seasons ("journeys") that have at least one real article. An article joins a season when it is
-  // listed in journeys.json or when its CMS "Season" field names that season. Any article that ends up
-  // in no season is collected automatically into a final "More messages" season, so none is left out.
+  // listed in journeys.json or when its CMS "Season" field names that season. An article with neither
+  // is placed automatically in the season whose articles it most resembles (see lib/autoSeason.js),
+  // so every article always appears in exactly one season.
   eleventyConfig.addFilter("liveJourneys", (journeys, arr) => {
     const list = (journeys || []).map((j) => {
       const items = (j.posts || []).map((v) => arr.find((p) => matches(p, v))).filter(Boolean);
@@ -103,7 +105,13 @@ module.exports = function(eleventyConfig) {
     const placed = new Set();
     list.forEach((j) => j.items.forEach((p) => placed.add(p.inputPath)));
     const rest = arr.filter((p) => !placed.has(p.inputPath));
-    if (rest.length) list.push({ key: "more", name: "More messages", items: rest });
+    if (rest.length) {
+      const seasons = list.filter((j) => j.items.length && j.cues);
+      if (seasons.length) rest.forEach((p) => {
+        const key = autoSeason.choose(seasons, autoSeason.readPost(p));
+        list.find((j) => j.key === key).items.push(p);
+      });
+    }
     return list.filter((j) => j.items.length > 0);
   });
 
