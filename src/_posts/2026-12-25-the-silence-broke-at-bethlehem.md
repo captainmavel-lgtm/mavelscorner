@@ -10,7 +10,6 @@ seo_description: "Why was Jesus born? Discover the true meaning of Christmas:
   God broke centuries of silence at Bethlehem, and He has not given up on you."
 category: Christian Living and Lifestyle
 tags:
-  - post
   - why was Jesus born
   - meaning of Christmas
   - Christmas Bible story
