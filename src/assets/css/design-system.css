@@ -368,7 +368,7 @@ header.mc-header nav.mc-nav { display: none; margin-inline: auto; }
 .mc-social { flex-wrap: nowrap; }
 .mc-footer-follow .mc-social { margin-top: var(--mc-space-2); }
 .mc-footer-bottom { padding-top: var(--mc-space-6); display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--mc-space-2) var(--mc-space-6); }
-.mc-footer-copyright-nkjv { flex: 1 0 100%; margin: 0; font-size: .8125rem; opacity: .75; line-height: 1.5; }
+.mc-footer-copyright-nkjv { flex: 1 0 100%; margin: 0; font-size: .8125rem; opacity: .9; line-height: 1.5; }
 .mc-footer .mavelog-credit { color: var(--mc-on-navy-muted); opacity: 1; text-decoration: none; }
 .mc-footer .mavelog-brand {
   /* Same animated colour sweep as the credit on the agency's other client sites, with the purple and coral lifted slightly so they stay readable on navy */
@@ -389,7 +389,7 @@ header.mc-header nav.mc-nav { display: none; margin-inline: auto; }
 /* Tablet and desktop: compact two- and three-column footer */
 @media (min-width: 768px) {
   .mc-footer { padding-top: var(--mc-space-10); padding-bottom: var(--mc-space-6); }
-  .mc-footer-inner { grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: var(--mc-space-8); padding-bottom: 28px; align-items: start; }
+  .mc-footer-inner { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.2fr); gap: var(--mc-space-8); padding-bottom: 28px; align-items: start; }
   .mc-footer-c1, .mc-footer-c3 { display: flex; flex-direction: column; min-width: 0; }
   .mc-footer-c2, .mc-footer-c3 { align-self: start; }
   .mc-footer-brand, .mc-footer-follow, .mc-footer-c2, .mc-footer-connect { order: 0; grid-column: auto; grid-row: auto; }
@@ -411,23 +411,30 @@ header.mc-header nav.mc-nav { display: none; margin-inline: auto; }
   .mc-footer-c1 { grid-column: 1; grid-row: 1 / span 2; }
   .mc-footer-col a { min-height: 44px; }
   .mc-footer-connect { margin-bottom: var(--mc-space-6); }
-  .mc-footer-platforms ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(76px, 1fr)); gap: 10px; }
-  .mc-fp { display: flex; align-items: center; justify-content: center; width: 100%; height: 44px; padding: 0 4px; box-sizing: border-box; background: #fff; border: 1px solid rgba(255,255,255,.9); border-radius: 14px; transition: transform 200ms var(--mc-ease), box-shadow 200ms var(--mc-ease); }
-  /* The logo files are already trimmed to their artwork, so size comes from the box: logos fill the tile width and keep their own aspect ratio */
-  .mc-fp img { display: block; width: var(--lw, 100%); height: auto; max-height: 32px; object-fit: contain; }
+  /* Three columns everywhere from 768px: 3 + 3 + 1, with the last logo centred under the middle column */
+  .mc-footer-platforms ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  .mc-footer-platforms li:last-child:nth-child(3n + 1) { grid-column: 2; }
+  .mc-fp { display: flex; align-items: center; justify-content: center; width: 100%; height: 52px; padding: 0 2px; box-sizing: border-box; background: #fff; border: 1px solid rgba(255,255,255,.9); border-radius: 14px; transition: transform 200ms var(--mc-ease), box-shadow 200ms var(--mc-ease); }
+  /* The logo files are already trimmed to their artwork. Logos fill the tile width, capped so they stay the same optical size in every tile */
+  .mc-fp img { display: block; width: 100%; max-width: min(var(--lw, 104px), calc(100% - 20px)); height: auto; max-height: 38px; object-fit: contain; }
   .mc-fp:hover, .mc-fp:focus-visible { transform: translateY(-2px); box-shadow: 0 0 0 2px var(--mc-gold), 0 10px 20px -10px rgba(0,0,0,.6); }
-  .mc-fp[data-platform="spotify"], .mc-fp[data-platform="audible"], .mc-fp[data-platform="deezer"] { --lw: 94%; }
-  .mc-footer-copyright-nkjv { opacity: .9; }
+  .mc-fp[data-platform="spotify"], .mc-fp[data-platform="audible"], .mc-fp[data-platform="deezer"] { --lw: 94px; }
   .mc-footer-platforms { display: block; }
   .mc-footer-bottom { padding-top: var(--mc-space-5); }
 }
 @media (min-width: 1024px) {
-  .mc-footer-inner { grid-template-columns: minmax(0, 42fr) minmax(0, 28fr) minmax(0, 30fr); column-gap: clamp(32px, 3.5vw, 48px); row-gap: 0; }
+  .mc-footer-inner { grid-template-columns: minmax(0, 32fr) minmax(0, 22fr) minmax(0, 46fr); column-gap: clamp(28px, 3vw, 44px); row-gap: 0; }
   .mc-footer-c1 { grid-column: 1; grid-row: 1; }
   .mc-footer-c2 { grid-column: 2; grid-row: 1; }
   .mc-footer-c3 { grid-column: 3; grid-row: 1; }
   .mc-footer-c2 ul, .mc-footer-connect ul { display: block; }
   .mc-footer-logo img { height: 60px; }
+/* Desktop (1280px and up) keeps the original 42/28/30 columns and logo sizes */
+@media (min-width: 1280px) {
+  .mc-footer-inner { grid-template-columns: minmax(0, 42fr) minmax(0, 28fr) minmax(0, 30fr); column-gap: clamp(32px, 3.5vw, 48px); }
+  .mc-fp img { max-width: var(--lw, 94px); }
+  .mc-fp[data-platform="spotify"], .mc-fp[data-platform="audible"], .mc-fp[data-platform="deezer"] { --lw: 86px; }
+}
 }
 .mc-chip-btn, .mc-tile, .mc-menu-link, .mc-menu-listen, .mc-footer-listen, .mc-nav-link, .mc-social a { -webkit-tap-highlight-color: transparent; }
 

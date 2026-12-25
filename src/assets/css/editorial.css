@@ -173,6 +173,7 @@ a.ed-card-art:hover img, a.ed-feat-art:hover img { transform: scale(1.03); }
 .ed-invite-block h2 { margin: 0; font: 700 var(--mc-fs-section)/1.15 var(--mc-font); letter-spacing: -.015em; }
 .ed-invite-block p { margin: 0; font-size: 1.0625rem; line-height: 1.75; max-width: 34rem; }
 .ed-prayer { padding-block: clamp(64px, 9vw, 128px); text-align: center; }
+@media (min-width: 768px) and (max-width: 1199px) { .ed-prayer { padding-bottom: calc(clamp(64px, 9vw, 128px) * .6); } } /* tablets: less empty space above the footer */
 .ed-prayer-inner { position: relative; z-index: 1; max-width: 46rem; margin-inline: auto; display: grid; justify-items: center; gap: var(--mc-space-5); }
 .ed-prayer h2 { margin: 0; font: italic 500 clamp(2rem, 1.2rem + 3.4vw, 3.75rem)/1.12 var(--mc-font-serif); color: #fff; text-wrap: balance; }
 .ed-prayer p { margin: 0; font-size: 1.125rem; max-width: 34rem; }
