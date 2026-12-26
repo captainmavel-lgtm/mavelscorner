@@ -54,7 +54,7 @@ permalink: /blog/index.html
         <label class="mc-sr" for="ed-q">Search articles</label>
         <input id="ed-q" type="search" placeholder="Search articles" autocomplete="off" enterkeyhint="search">
       </div>
-      <p class="ed-count" id="ed-count" aria-live="polite">{{ rest.length }} more articles</p>
+      <p class="ed-count" id="ed-count" aria-live="polite">{{ rest.length }} articles</p>
     </div>
   </div>
 </div>
@@ -97,7 +97,7 @@ permalink: /blog/index.html
     var filtering = !!(term || cat);
     more.hidden = filtering || match <= shown;
     empty.hidden = match !== 0;
-    count.textContent = match === 0 ? 'No articles found' : (filtering ? match + (match === 1 ? ' article' : ' articles') : Math.min(visible, match) + ' of ' + match + ' more articles shown');
+    count.textContent = match === 0 ? 'No articles found' : (filtering ? match + (match === 1 ? ' article' : ' articles') : 'Showing ' + Math.min(visible, match) + ' of ' + match + ' articles');
   }
   chips.forEach(function (c) {
     c.addEventListener('click', function () {
