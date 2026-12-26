@@ -3,6 +3,9 @@ const path = require("path");
 
 module.exports = function(eleventyConfig) {
 
+  // The Support page (src/donate.njk) is built on previews and branch deploys only. Live site: not built, so /donate/ shows the 404 page.
+  if (process.env.CONTEXT === "production") eleventyConfig.ignores.add("src/donate.njk");
+
   eleventyConfig.addPassthroughCopy("src/admin");
   eleventyConfig.addPassthroughCopy("src/images");
   eleventyConfig.addPassthroughCopy("src/_redirects");

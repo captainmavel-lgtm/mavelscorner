@@ -1,0 +1,51 @@
+---
+permalink: /donate/index.html
+eleventyExcludeFromCollections: true
+---
+{# Support page, built but hidden. .eleventy.js skips this file when Netlify CONTEXT is "production", so /donate/ shows the normal 404. It is not in the menus, footer or sitemap, and is marked noindex. To publish later: remove the ignore line in .eleventy.js, add real details in src/_data/support.json, and add the page to the sitemap. #}
+{%- set robots = "noindex, nofollow" -%}
+{%- set pageTitle = "Support the Ministry | Mavel's Corner" -%}
+{%- set pageDesc = "Help keep Mavel's Corner going with a gift by PayPal or Interac e-Transfer." -%}
+{%- set pageUrl = "/donate/" -%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{% include "ed-head.njk" %}
+</head>
+<body class="ed">
+{% include "site-header.njk" %}
+<main id="mc-content" class="ed-main">
+<header class="ed-page-head">
+  <div class="ed-wrap">
+    <p class="mc-eyebrow">Support the ministry</p>
+    <h1>Help keep Mavel's Corner going</h1>
+    <p>Everything here is free to read and listen to. If it has encouraged you and you would like to help it continue, you can give in either of the ways below. Giving is never expected.</p>
+  </div>
+</header>
+<div class="ed-wrap ct-grid">
+  <ul class="ct-options">
+    <li>
+      <h2>PayPal</h2>
+      {% if support.paypalUrl %}<a href="{{ support.paypalUrl }}" target="_blank" rel="noopener noreferrer">Give with PayPal<span class="mc-sr"> (opens in a new tab)</span></a>{% else %}<p><strong>PayPal link coming soon.</strong></p>{% endif %}
+      <p>Gifts in any amount are welcome.</p>
+    </li>
+    <li>
+      <h2>Interac e-Transfer</h2>
+      <a href="mailto:{{ support.etransferEmail }}">{{ support.etransferEmail }}</a>
+      <p>From a Canadian bank, send an e-Transfer to this email address.{% if support.placeholder %} This is a placeholder address while the page is being prepared. Please do not send money to it.{% endif %}</p>
+    </li>
+    <li>
+      <h2>Please note</h2>
+      <p>Mavel's Corner is not a registered charity, so gifts are not tax deductible and no tax receipts can be issued. Thank you for supporting this work.</p>
+    </li>
+  </ul>
+  <figure class="ed-article-verse" style="margin:0">
+    <p>So let each one give as he purposes in his heart, not grudgingly or of necessity; for God loves a cheerful giver.</p>
+    <cite>2 Corinthians 9:7 NKJV</cite>
+  </figure>
+</div>
+</main>
+{% include "site-footer.njk" %}
+<script src="/assets/js/site-nav.js" defer></script>
+</body>
+</html>
