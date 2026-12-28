@@ -187,3 +187,6 @@ body.feed-ready .ed-meta .needs-feed { display: inline; }
 .rp-cover img { width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; }
 .rp-hero-cover { margin: 0 0 var(--mc-space-6); aspect-ratio: 16 / 9; max-width: 920px; background: var(--mc-cream); border-radius: var(--mc-radius-m); overflow: hidden; box-shadow: var(--mc-shadow-m); }
 .rp-hero-cover img { width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; }
+.ab-support { margin-top: var(--mc-space-10); padding-top: var(--mc-space-8); border-top: 1px solid var(--mc-border); }
+.ab-support .ab-invite-h { margin: 0 0 var(--mc-space-3); font: 700 var(--mc-fs-section)/1.15 var(--mc-font); letter-spacing: -.015em; }
+.ab-support p { margin: 0 0 var(--mc-space-5); color: var(--mc-text-secondary); max-width: 40rem; }
