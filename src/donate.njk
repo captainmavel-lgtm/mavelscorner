@@ -2,8 +2,6 @@
 permalink: /donate/index.html
 eleventyExcludeFromCollections: true
 ---
-{# Support page, built but hidden. .eleventy.js skips this file when Netlify CONTEXT is "production", so /donate/ shows the normal 404. It is not in the menus, footer or sitemap, and is marked noindex. To publish later: remove the ignore line in .eleventy.js, add real details in src/_data/support.json, and add the page to the sitemap. #}
-{%- set robots = "noindex, nofollow" -%}
 {%- set pageTitle = "Support the Ministry | Mavel's Corner" -%}
 {%- set pageDesc = "Help keep Mavel's Corner going with a gift by PayPal or Interac e-Transfer." -%}
 {%- set pageUrl = "/donate/" -%}
@@ -26,13 +24,13 @@ eleventyExcludeFromCollections: true
   <ul class="ct-options">
     <li>
       <h2>PayPal</h2>
-      {% if support.paypalUrl %}<a href="{{ support.paypalUrl }}" target="_blank" rel="noopener noreferrer">Give with PayPal<span class="mc-sr"> (opens in a new tab)</span></a>{% else %}<p><strong>PayPal link coming soon.</strong></p>{% endif %}
-      <p>Gifts in any amount are welcome.</p>
+      <a href="{{ support.paypalUrl }}" target="_blank" rel="noopener noreferrer">Give with PayPal<span class="mc-sr"> (opens in a new tab)</span></a>
+      <p>PayPal opens in a new tab, where you choose the amount.</p>
     </li>
     <li>
       <h2>Interac e-Transfer</h2>
       <a href="mailto:{{ support.etransferEmail }}">{{ support.etransferEmail }}</a>
-      <p>From a Canadian bank, send an e-Transfer to this email address.{% if support.placeholder %} This is a placeholder address while the page is being prepared. Please do not send money to it.{% endif %}</p>
+      <p>From a Canadian bank, send an e-Transfer to this email address.</p>
     </li>
     <li>
       <h2>Please note</h2>
