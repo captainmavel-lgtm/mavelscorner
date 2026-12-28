@@ -1,0 +1,9 @@
+---
+permalink: /seasons.json
+eleventyExcludeFromCollections: true
+---
+[
+  {%- for j in journeys %}
+  { "key": {{ j.key | dump | safe }}, "name": {{ j.name | dump | safe }} }{% if not loop.last %},{% endif %}
+  {%- endfor %}
+]

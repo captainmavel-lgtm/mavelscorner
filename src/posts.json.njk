@@ -13,6 +13,7 @@ eleventyExcludeFromCollections: true
     "scripture": {{ post.data.scripture | default("") | dump | safe }},
     "scripture_text": {{ post.data.scripture_text | default("") | dump | safe }},
     "featured_image": {{ post.data.featured_image | default("") | dump | safe }},
+    "season": {{ post.data.season | default("") | dump | safe }},
     "tags": {{ post.data.tags | default([]) | dump | safe }},
     "date": {{ post.date | dump | safe }},
     "date_display": {{ post.date | readableDate | dump | safe }},
