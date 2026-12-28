@@ -1,0 +1,49 @@
+---
+permalink: /donate/index.html
+eleventyExcludeFromCollections: true
+---
+{%- set pageTitle = "Support the Ministry | Mavel's Corner" -%}
+{%- set pageDesc = "Help keep Mavel's Corner going with a gift by PayPal or Interac e-Transfer." -%}
+{%- set pageUrl = "/donate/" -%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{% include "ed-head.njk" %}
+</head>
+<body class="ed">
+{% include "site-header.njk" %}
+<main id="mc-content" class="ed-main">
+<header class="ed-page-head">
+  <div class="ed-wrap">
+    <p class="mc-eyebrow">Support the ministry</p>
+    <h1>Help keep Mavel's Corner going</h1>
+    <p>If a message here has ever met you on a hard day, you can help it reach someone else. Your gift helps keep Mavel's Corner free to read and listen to. Give only as your heart leads. If you can't give, you are just as welcome, and your prayers mean a great deal.</p>
+  </div>
+</header>
+<div class="ed-wrap ct-grid">
+  <ul class="ct-options">
+    <li>
+      <h2>PayPal</h2>
+      <a href="{{ support.paypalUrl }}" target="_blank" rel="noopener noreferrer">Give with PayPal<span class="mc-sr"> (opens in a new tab)</span></a>
+      <p>PayPal opens in a new tab, where you choose the amount.</p>
+    </li>
+    <li>
+      <h2>Interac e-Transfer</h2>
+      <a href="mailto:{{ support.etransferEmail }}">{{ support.etransferEmail }}</a>
+      <p>From a Canadian bank, send an e-Transfer to this email address.</p>
+    </li>
+    <li>
+      <h2>Please note</h2>
+      <p>Mavel's Corner is not a registered charity, so gifts are not tax deductible and no tax receipts can be issued. Thank you for supporting this work.</p>
+    </li>
+  </ul>
+  <figure class="ed-article-verse" style="margin:0">
+    <p>So let each one give as he purposes in his heart, not grudgingly or of necessity; for God loves a cheerful giver.</p>
+    <cite>2 Corinthians 9:7 NKJV</cite>
+  </figure>
+</div>
+</main>
+{% include "site-footer.njk" %}
+<script src="/assets/js/site-nav.js" defer></script>
+</body>
+</html>
