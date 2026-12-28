@@ -34,6 +34,7 @@
         <h2 class="mc-footer-h" id="mcFootConnect">Connect</h2>
         <ul aria-labelledby="mcFootConnect">
           {%- for l in navigation.connect %}<li><a href="{{ l.url }}"{% if l.url.indexOf('http') == 0 %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ l.label }}{% if l.url.indexOf('http') == 0 %}<span class="mc-sr"> (opens in a new tab)</span>{% endif %}</a></li>{%- endfor %}
+          {%- if support.live %}<li><a href="/donate/">Support the Ministry</a></li>{% endif %}
         </ul>
       </div>
 

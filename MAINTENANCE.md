@@ -20,3 +20,6 @@ Upload through the CMS. The site resizes them automatically. Do not delete files
 
 ## Rollback
 Each phase is a merged pull request on GitHub. To undo one, open it on GitHub and press Revert, then merge the revert.
+
+## Support page switch
+The Support page (/donate/), its footer link, About block and sitemap entry all follow `"live"` in `src/_data/support.json`. `false` hides everything (/donate/ shows the 404 page); `true` shows it. `/support-status.json` reports the same value for the mobile app.
