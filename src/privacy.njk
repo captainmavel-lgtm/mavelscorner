@@ -1,0 +1,146 @@
+---
+eleventyExcludeFromCollections: true
+permalink: /privacy/index.html
+---
+{%- set pageTitle = "Privacy Policy | Mavel's Corner" -%}
+{%- set pageDesc = "What the Mavel's Corner website and app collect, why, who else sees it, how long it is kept, and how to ask for your information to be deleted." -%}
+{%- set pageUrl = "/privacy/" -%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{% include "ed-head.njk" %}
+<meta name="robots" content="noindex">{# DRAFT: remove this line, and the draft notice below, once Emmanuel approves the final wording #}
+</head>
+<body class="ed">
+{% include "site-header.njk" %}
+<main id="mc-content" class="ed-main">
+<header class="ed-page-head">
+  <div class="ed-wrap">
+    <p class="mc-eyebrow">Your privacy</p>
+    <h1>Privacy Policy</h1>
+    <p>This page explains, in plain words, what the Mavel's Corner website and mobile app collect about you, why, who else sees it, how long it is kept, and how to ask us to delete it.</p>
+    <p><strong>Last updated: [date to be added when this goes live]</strong></p>
+  </div>
+</header>
+
+<div class="ed-wrap">
+<article class="ed-prose" style="max-width: var(--mc-read); padding-bottom: clamp(56px, 8vw, 112px);">
+
+<aside style="background: var(--mc-gold-light); border-left: 3px solid var(--mc-gold); padding: 16px 20px; border-radius: 6px;"><p><strong>Draft for approval.</strong> Items in square brackets still need an answer from Emmanuel. This notice and the brackets are removed before the page goes live.</p></aside>
+
+<h2>Who we are</h2>
+<p>Mavel's Corner is a Christian blog, podcast and mobile app for young adults, run from Toronto, Canada. [Legal name and mailing address of the person or business responsible: to be confirmed.] You can reach us about anything on this page at <a href="mailto:mavelscorner@outlook.com">mavelscorner@outlook.com</a>.</p>
+
+<h2>The short version</h2>
+<ul>
+  <li>You do not need an account to read, listen or use the website.</li>
+  <li>If you create an account in the app, we hold your email address, your full name and your password (the password is handled by Google's Firebase sign-in service, and we never see it).</li>
+  <li>Your prayers, notes, saved items, reading progress and milestones in the app stay on your own phone. They are not sent to us.</li>
+  <li>If you send a prayer request on the website, we receive what you type in the form.</li>
+  <li>We do not run advertising, we do not sell your information, and we do not use analytics or tracking tools on the website or in the app.</li>
+</ul>
+
+<h2>The Mavel's Corner app</h2>
+
+<h3>Your account</h3>
+<p>If you choose to create an account, the app collects your <strong>email address</strong>, a <strong>password</strong> and your <strong>full name</strong>. These are stored by <strong>Google Firebase Authentication</strong> on our behalf. We use them to sign you in, to send you a confirmation email, and to send a password reset email if you ask for one. The confirmation and reset emails are sent by Firebase.</p>
+<p>The app can also keep a <strong>preferred name</strong>, used to greet you on the Home and Me screens. It is stored on your phone only.</p>
+
+<h3>What stays on your phone</h3>
+<p>The following are saved only on your device, and we cannot see them:</p>
+<ul>
+  <li>Prayer journal entries and personal notes (kept in your phone's secure storage).</li>
+  <li>Faith milestones, reading streaks, reading plan and devotional progress, Bible reading progress, and the place you last read in the Bible.</li>
+  <li>Saved items, favourite verse collections and recently viewed pages.</li>
+  <li>Downloads (articles, episodes and e-books you save for offline use), podcast played marks and a saved copy of the podcast list.</li>
+  <li>Your reminder settings, your display choices such as night mode, and a reminder token (explained below).</li>
+</ul>
+<p>When you delete your account in the app, you can choose to keep or to erase this information on the phone. You can also remove it by clearing the app's storage in your phone settings or by uninstalling the app.</p>
+
+<h3>Things the app asks your phone for</h3>
+<ul>
+  <li><strong>Notifications.</strong> Only if you switch reminders on. Daily reminders are created on your phone. To allow notifications about new articles and episodes, the app asks Expo's push service for a device token. The token is saved on your phone and is not sent to us by the app. [To confirm before launch: whether new article and episode notifications will be switched on, because that would mean we store tokens.]</li>
+  <li><strong>Photos.</strong> Only when you tap to save a Scripture card, the app asks permission to add the picture to your phone's gallery. It does not read your other photos.</li>
+  <li><strong>Audio in the background.</strong> So that the podcast keeps playing with the screen locked. No microphone is used.</li>
+</ul>
+
+<h3>Information the app fetches from the internet</h3>
+<ul>
+  <li><strong>Articles, devotionals, quotes, testimonies, events, e-books, reading plans and podcast episodes</strong> are loaded from mavelscorner.blog, which is hosted by Netlify. Podcast audio files are served from our own storage.</li>
+  <li><strong>Bible text</strong> is requested through a Mavel's Corner service, which asks <strong>API.Bible</strong> for the chapter. The request contains the translation, book and chapter, not your name or email.</li>
+  <li><strong>E-books</strong> open in a viewer provided by <strong>Google</strong> (Google Docs viewer), so Google receives the address of the PDF and your device's internet address while you read.</li>
+  <li><strong>Links to podcast apps</strong> (Apple Podcasts, Spotify and others) go through short links on tinyurl.com, then to the app you choose. Those companies have their own privacy policies.</li>
+  <li>Like every internet service, the companies that deliver this content can see your device's internet (IP) address when your phone connects to them.</li>
+</ul>
+
+<h3>What we do not do in the app</h3>
+<p>We have not added advertising, analytics, crash reporting or tracking tools, and the app does not use your location, contacts or camera. The Support the Ministry card does not take payments inside the app. [If the Support page goes live, this section will say that giving happens outside the app, on our website, through PayPal or Interac e-Transfer.]</p>
+
+<h2>The Mavel's Corner website</h2>
+
+<h3>Reading and listening</h3>
+<p>You can use the website without giving us any personal information. We do not use analytics, advertising or tracking cookies, and we have no newsletter or sign-up forms. Two small items are saved in your own browser: your preferred podcast playback speed, and a note that you have seen a seasonal greeting. They never leave your device.</p>
+<p>The website is hosted by <strong>Netlify</strong>, and podcast audio is stored with <strong>Cloudflare</strong>. These companies receive your internet (IP) address and browser details in order to deliver pages and audio. Pages also load our fonts from <strong>Google Fonts</strong> and a sign-in script from <strong>Netlify Identity</strong> (used by our team to manage the site), so Google and Netlify can see that a page was requested from your address. [To decide: whether to host the fonts ourselves so Google Fonts is no longer contacted. Recommended.]</p>
+
+<h3>Prayer requests</h3>
+<p>If you use the prayer request form, we receive your <strong>first name</strong>, your <strong>email address</strong> (optional), the <strong>category</strong> you pick, your <strong>prayer request</strong>, and your <strong>privacy preference</strong>. Some requests may mention health, including mental health. Please share only what you are comfortable sharing.</p>
+<p>The form is processed by <strong>Formspree</strong>, a form service, which passes your message to us by email. We use it only to pray for you and, if you gave an email address and wish it, to reply. Requests marked private are never shared. If you choose the anonymous option, we may mention the request for group prayer without your name or email.</p>
+
+<h3>Contact, WhatsApp and social links</h3>
+<p>If you email us, we receive your email address and what you write, and we use it only to reply. Links to WhatsApp, social media accounts and podcast apps open those services, which have their own privacy policies. Share buttons only open the service you pick, with the page link filled in.</p>
+
+<h2>How we use information</h2>
+<ul>
+  <li>To run your account, sign you in and send the emails you ask for.</li>
+  <li>To pray for you and reply, when you send a prayer request or email.</li>
+  <li>To keep the website, app and podcast working and secure.</li>
+</ul>
+<p>We do not sell your information, we do not use it for advertising, and we do not share it except with the service providers named on this page, which only handle it so we can run the website and app.</p>
+
+<h2>Who else handles information for us</h2>
+<ul>
+  <li><strong>Google Firebase Authentication:</strong> account email, password, full name, confirmation and reset emails.</li>
+  <li><strong>Netlify:</strong> website and app content hosting.</li>
+  <li><strong>Cloudflare:</strong> podcast audio storage.</li>
+  <li><strong>API.Bible:</strong> Bible text (no personal details sent).</li>
+  <li><strong>Formspree:</strong> prayer request form.</li>
+  <li><strong>Google:</strong> fonts on the website and the e-book viewer in the app.</li>
+  <li><strong>Expo:</strong> builds the app and provides the notification token service.</li>
+  <li><strong>Microsoft Outlook:</strong> receives the emails you send to us.</li>
+</ul>
+
+<h2>How long we keep it</h2>
+<ul>
+  <li><strong>Account details:</strong> until you delete your account. [Confirm: whether anything is kept after deletion, for example in backups, and for how long.]</li>
+  <li><strong>Prayer requests and emails:</strong> [Retention period to be decided. Recommended: delete prayer requests within 12 months, or earlier if you ask.]</li>
+  <li><strong>On your phone:</strong> until you erase it, clear the app's storage or uninstall.</li>
+</ul>
+
+<h2>Your choices and rights</h2>
+<p>You can ask to see, correct or delete the information we hold about you, or to withdraw your consent for how we use it, by emailing <a href="mailto:mavelscorner@outlook.com">mavelscorner@outlook.com</a>. We will reply within 30 days. Depending on where you live, you may have further rights under laws such as Canada's PIPEDA, the UK or EU GDPR, or US state laws, and you may complain to your local privacy regulator.</p>
+
+<h3>Deleting your account</h3>
+<p>In the app, open the Me tab and tap <strong>Delete my account</strong>. If you no longer have the app, follow the steps on our <a href="/delete-account/">Delete your account</a> page. To remove a prayer request you sent through the website, email us and we will delete it.</p>
+
+<h2>Children</h2>
+<p>Mavel's Corner is written for young adults. [Minimum age to be decided. Recommended: 13 and over, or the age of digital consent where you live, and 18 and over for prayer requests that include personal details.] We do not knowingly collect information from children below that age. If you think a child has given us information, email us and we will delete it.</p>
+
+<h2>Where information is kept</h2>
+<p>Our service providers may store information outside your country, including in the United States. [Confirm the region of the Firebase project.]</p>
+
+<h2>Security</h2>
+<p>Passwords are handled by Firebase and never seen by us. Prayers, notes and milestones on your phone are saved in the phone's secure storage. No system is perfectly secure, so please choose a strong password and keep your phone locked.</p>
+
+<h2>Changes to this page</h2>
+<p>If we change what we collect, we will update this page and its date, and tell app users in the app where the change matters.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy or your information: <a href="mailto:mavelscorner@outlook.com">mavelscorner@outlook.com</a>.</p>
+
+</article>
+</div>
+</main>
+{% include "site-footer.njk" %}
+<script src="/assets/js/site-nav.js" defer></script>
+</body>
+</html>
