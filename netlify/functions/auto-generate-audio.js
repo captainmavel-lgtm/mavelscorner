@@ -26,6 +26,11 @@
  *   R2_PUBLIC_URL          — https://pub-xxx.r2.dev
  *   SITE_URL               — https://mavelscorner.blog
  *   AUTO_GENERATE_SECRET   — secret string to secure the webhook endpoint
+ *
+ * How the secret is checked: the Netlify deploy notification address must end in
+ *   ?key=<the secret>
+ * (a Netlify webhook "JWS secret token" set to the same secret also works). Anything else
+ * is refused before Azure is called. If AUTO_GENERATE_SECRET is not set, every request is refused.
  */
 
 const https  = require('https');
@@ -35,9 +40,46 @@ const DEFAULT_VOICE      = 'en-CA-ClaraNeural';
 const METADATA_FILE_NAME = 'podcast-metadata.json';
 const VOICE_SUFFIX       = DEFAULT_VOICE.toLowerCase().replace(/[^a-z0-9]/g, '-');
 
+function safeEqual(a, b) {
+  const x = Buffer.from(String(a)), y = Buffer.from(String(b));
+  return x.length === y.length && crypto.timingSafeEqual(x, y);
+}
+
+function b64url(buf) {
+  return buf.toString('base64').replace(/=+$/, '').replace(/\+/g, '-').replace(/\//g, '_');
+}
+
+// 'ok', 'not-configured' or 'denied'
+function checkSecret(event) {
+  const secret = process.env.AUTO_GENERATE_SECRET;
+  if (!secret) return 'not-configured';
+  const q = event.queryStringParameters && event.queryStringParameters.key;
+  if (q && safeEqual(q, secret)) return 'ok';
+  const headers = event.headers || {};
+  const sig = headers['x-webhook-signature'] || headers['X-Webhook-Signature'];
+  if (sig) {
+    const parts = String(sig).split('.');
+    if (parts.length === 3) {
+      const expected = b64url(crypto.createHmac('sha256', secret).update(parts[0] + '.' + parts[1]).digest());
+      if (safeEqual(parts[2], expected)) return 'ok';
+    }
+  }
+  return 'denied';
+}
+exports._checkSecret = checkSecret;
+
 exports.handler = async function (event) {
   if (event.httpMethod !== 'POST') {
     return { statusCode: 405, body: 'Method not allowed' };
+  }
+
+  const auth = checkSecret(event);
+  if (auth === 'not-configured') {
+    console.error('AUTO_GENERATE_SECRET is not set in Netlify. Refusing to run.');
+    return { statusCode: 503, body: 'Not configured' };
+  }
+  if (auth !== 'ok') {
+    return { statusCode: 401, body: 'Unauthorised' };
   }
 
   const {

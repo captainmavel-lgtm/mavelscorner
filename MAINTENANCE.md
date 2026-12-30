@@ -23,3 +23,8 @@ Each phase is a merged pull request on GitHub. To undo one, open it on GitHub an
 
 ## Support page switch
 The Support page (/donate/), its footer link, About block and sitemap entry all follow `"live"` in `src/_data/support.json`. `false` hides everything (/donate/ shows the 404 page); `true` shows it. `/support-status.json` reports the same value for the mobile app.
+
+## Audio functions and who may call them
+
+- `generate-audio` is public on purpose (the article player calls it from every visitor's browser, so it cannot hold a password). It only accepts a real article, the voice en-CA-ClaraNeural, and text that matches that article's body. Anything else is refused before Azure is called. If the player's text changes (see `articleText` in `src/assets/js/mc-player.js`), check the match rules in `validateRequest`.
+- `auto-generate-audio` is called by the Netlify deploy notification and needs `AUTO_GENERATE_SECRET`. The notification address must end in `?key=<the secret>`. With no secret set, it refuses every request. To run it by hand: `curl -X POST "https://mavelscorner.blog/.netlify/functions/auto-generate-audio?key=<the secret>"`.
