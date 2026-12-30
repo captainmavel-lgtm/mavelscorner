@@ -47,8 +47,28 @@ exports.handler = async function (event) {
 
   const { text, postSlug, voice } = body;
 
-  if (!text || !postSlug) {
+  if (!text || !postSlug || typeof text !== 'string' || typeof postSlug !== 'string') {
     return { statusCode: 400, headers: CORS, body: 'Missing text or postSlug' };
+  }
+
+  /* ── GUARD ── This address is public (the article player calls it from every
+     visitor's browser), so it cannot hold a password. Instead it only does the
+     work the site itself needs: one real article, in the one real voice, with
+     text that matches that article. Anything else is refused before Azure is
+     called, so nobody can spend the speech credit with their own text. */
+  if (voice && voice !== ALLOWED_VOICE) {
+    return { statusCode: 400, headers: CORS, body: 'Voice not allowed' };
+  }
+  let check;
+  try {
+    check = await validateRequest(text, postSlug);
+  } catch (e) {
+    console.error('Could not check the request:', e.message);
+    return { statusCode: 503, headers: CORS, body: 'Could not check the request' };
+  }
+  if (!check.ok) {
+    console.warn('Refused audio request:', check.reason, postSlug);
+    return { statusCode: 400, headers: CORS, body: 'Request refused' };
   }
 
   const {
@@ -119,6 +139,67 @@ exports.handler = async function (event) {
     body: JSON.stringify({ url: publicUrl, cached: false })
   };
 };
+
+
+/* ════════════════════════════════════════════════
+   REQUEST CHECK (stops misuse of the public address)
+════════════════════════════════════════════════ */
+const ALLOWED_VOICE = 'en-CA-ClaraNeural';
+const SITE   = (process.env.SITE_URL || 'https://mavelscorner.blog').replace(/\/$/, '');
+let postsCache = { at: 0, posts: null };
+
+function normSlug(x) {
+  return String(x).replace(/[^a-z0-9-]/g, '-').replace(/-+/g, '-').substring(0, 80);
+}
+
+function plain(html) {
+  return String(html)
+    .replace(/<script[\s\S]*?<\/script>/gi, ' ').replace(/<style[\s\S]*?<\/style>/gi, ' ')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&#(\d+);/g, (m, n) => String.fromCharCode(+n))
+    .replace(/&#x([0-9a-f]+);/gi, (m, n) => String.fromCharCode(parseInt(n, 16)))
+    .replace(/&[a-z]+;/gi, ' ');
+}
+
+// Words only, lower case, so quote marks and dashes cannot cause a mismatch.
+function words(x) {
+  return plain(x).toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+}
+
+async function loadPosts() {
+  if (postsCache.posts && Date.now() - postsCache.at < 10 * 60 * 1000) return postsCache.posts;
+  const res = await fetch(SITE + '/posts.json');
+  if (!res.ok) throw new Error('posts.json ' + res.status);
+  const posts = await res.json();
+  postsCache = { at: Date.now(), posts };
+  return posts;
+}
+
+async function validateRequest(text, postSlug, postsOverride) {
+  if (!/^blog-[a-z0-9-]+$/.test(postSlug)) return { ok: false, reason: 'slug shape' };
+  const posts = postsOverride || await loadPosts();
+  const post  = posts.find(p => p.slug && normSlug('blog-' + p.slug) === normSlug(postSlug));
+  if (!post) return { ok: false, reason: 'unknown article' };
+
+  const real = words(post.body_html || '');
+  const got  = words(text);
+  if (real.length < 40) return { ok: false, reason: 'article has no body' };
+
+  // The player adds a short opening (title, date, scripture) and a closing line.
+  if (got.length > real.length * 1.1 + 800) return { ok: false, reason: 'too long' };
+  if (got.length < real.length * 0.5)       return { ok: false, reason: 'too short' };
+
+  // Six sample phrases from across the real article must appear in the text.
+  const w = real.split(' ');
+  let hits = 0;
+  for (let i = 0; i < 6; i++) {
+    const start = Math.floor(((w.length - 6) * (i + 0.5)) / 6);
+    if (got.includes(w.slice(start, start + 6).join(' '))) hits++;
+  }
+  if (hits < 4) return { ok: false, reason: 'text does not match the article' };
+  return { ok: true };
+}
+exports._validateRequest = validateRequest;
 
 /* ════════════════════════════════════════════════
    AZURE TTS
