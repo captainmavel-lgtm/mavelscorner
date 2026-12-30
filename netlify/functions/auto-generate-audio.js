@@ -179,16 +179,12 @@ exports.handler = async function (event) {
 
     /* ── FILE DOES NOT EXIST: generate new audio ── */
 
-    // Fetch post content
-    let postText = '';
-    try {
-      postText = await fetchPostText(siteUrl + '/blog/' + post.slug + '/');
-    } catch (e) {
-      console.warn('Could not fetch post text for', post.slug, e.message);
-      postText = post.excerpt || post.title;
-    }
-
-    if (!postText || postText.length < 10) {
+    // Build the spoken text from the post itself (posts.json already holds the full body).
+    // The old approach scraped a page container that the redesigned pages no longer have,
+    // which silently fell back to the short excerpt.
+    let postText = buildPostText(post);
+    if (!postText || postText.length < 200) {
+      console.warn('Post body too short for', post.slug, '- using excerpt');
       postText = post.excerpt || post.title;
     }
 
@@ -316,6 +312,36 @@ function calculateMp3Duration(buffer) {
   } catch (e) {
     return '0:00';
   }
+}
+
+/* ════════════════════════════════════════════════
+   BUILD SPOKEN TEXT FROM A POST (same shape as the website player)
+════════════════════════════════════════════════ */
+function buildPostText(post) {
+  const clean = (x) => x
+    .replace(/&#(\d+);/g, (m, n) => String.fromCharCode(+n))
+    .replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+    .replace(/&quot;/g, '"').replace(/&nbsp;/g, ' ').replace(/&[a-z]+;/gi, ' ')
+    .replace(/[\u2018\u2019]/g, "'").replace(/[\u201C\u201D]/g, '"').replace(/[\u2013\u2014]/g, ', ')
+    .replace(/[ \t]+/g, ' ').trim();
+  const html = String(post.body_html || '')
+    .replace(/<script[\s\S]*?<\/script>/gi, '').replace(/<style[\s\S]*?<\/style>/gi, '');
+  const parts = [];
+  if (post.title) parts.push(clean(post.title) + '.');
+  parts.push("Written by Emmanuel, on Mavel's Corner." + (post.date_display ? ' ' + post.date_display + '.' : ''));
+  const blocks = html.match(/<(h[2-4]|p|blockquote|li)\b[\s\S]*?<\/\1>/gi) || [];
+  for (const b of blocks) {
+    const tag = b.match(/^<(\w+)/)[1].toLowerCase();
+    if (tag === 'p' && /<blockquote/i.test(b)) continue;
+    const x = clean(b.replace(/<[^>]+>/g, ' '));
+    if (!x || /^(#[A-Za-z]+\s*){3,}/.test(x)) continue;
+    if (tag === 'blockquote') parts.push('Scripture: ' + x);
+    else if (/^h[2-4]$/.test(tag)) parts.push('', x + '.', '');
+    else if (tag === 'li') parts.push(x + '.');
+    else parts.push(x);
+  }
+  parts.push('', "That is the end of this post. Thank you for reading along with Mavel's Corner. God bless you.");
+  return parts.join('\n').substring(0, 50000);
 }
 
 /* ════════════════════════════════════════════════
@@ -519,3 +545,5 @@ async function uploadToR2(accountId, accessKeyId, secretKey, bucket, key, buffer
     throw new Error(`R2 PUT returned ${res.status}: ${res.body.toString()}`);
   }
 }
+
+exports._buildPostText = buildPostText;
