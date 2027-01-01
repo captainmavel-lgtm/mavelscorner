@@ -26,6 +26,11 @@
  *   R2_PUBLIC_URL          — https://pub-xxx.r2.dev
  *   SITE_URL               — https://mavelscorner.blog
  *   AUTO_GENERATE_SECRET   — secret string to secure the webhook endpoint
+ *
+ * How the secret is checked: the Netlify deploy notification address must end in
+ *   ?key=<the secret>
+ * (a Netlify webhook "JWS secret token" set to the same secret also works). Anything else
+ * is refused before Azure is called. If AUTO_GENERATE_SECRET is not set, every request is refused.
  */
 
 const https  = require('https');
@@ -35,9 +40,46 @@ const DEFAULT_VOICE      = 'en-CA-ClaraNeural';
 const METADATA_FILE_NAME = 'podcast-metadata.json';
 const VOICE_SUFFIX       = DEFAULT_VOICE.toLowerCase().replace(/[^a-z0-9]/g, '-');
 
+function safeEqual(a, b) {
+  const x = Buffer.from(String(a)), y = Buffer.from(String(b));
+  return x.length === y.length && crypto.timingSafeEqual(x, y);
+}
+
+function b64url(buf) {
+  return buf.toString('base64').replace(/=+$/, '').replace(/\+/g, '-').replace(/\//g, '_');
+}
+
+// 'ok', 'not-configured' or 'denied'
+function checkSecret(event) {
+  const secret = process.env.AUTO_GENERATE_SECRET;
+  if (!secret) return 'not-configured';
+  const q = event.queryStringParameters && event.queryStringParameters.key;
+  if (q && safeEqual(q, secret)) return 'ok';
+  const headers = event.headers || {};
+  const sig = headers['x-webhook-signature'] || headers['X-Webhook-Signature'];
+  if (sig) {
+    const parts = String(sig).split('.');
+    if (parts.length === 3) {
+      const expected = b64url(crypto.createHmac('sha256', secret).update(parts[0] + '.' + parts[1]).digest());
+      if (safeEqual(parts[2], expected)) return 'ok';
+    }
+  }
+  return 'denied';
+}
+exports._checkSecret = checkSecret;
+
 exports.handler = async function (event) {
   if (event.httpMethod !== 'POST') {
     return { statusCode: 405, body: 'Method not allowed' };
+  }
+
+  const auth = checkSecret(event);
+  if (auth === 'not-configured') {
+    console.error('AUTO_GENERATE_SECRET is not set in Netlify. Refusing to run.');
+    return { statusCode: 503, body: 'Not configured' };
+  }
+  if (auth !== 'ok') {
+    return { statusCode: 401, body: 'Unauthorised' };
   }
 
   const {
@@ -137,16 +179,12 @@ exports.handler = async function (event) {
 
     /* ── FILE DOES NOT EXIST: generate new audio ── */
 
-    // Fetch post content
-    let postText = '';
-    try {
-      postText = await fetchPostText(siteUrl + '/blog/' + post.slug + '/');
-    } catch (e) {
-      console.warn('Could not fetch post text for', post.slug, e.message);
-      postText = post.excerpt || post.title;
-    }
-
-    if (!postText || postText.length < 10) {
+    // Build the spoken text from the post itself (posts.json already holds the full body).
+    // The old approach scraped a page container that the redesigned pages no longer have,
+    // which silently fell back to the short excerpt.
+    let postText = buildPostText(post);
+    if (!postText || postText.length < 200) {
+      console.warn('Post body too short for', post.slug, '- using excerpt');
       postText = post.excerpt || post.title;
     }
 
@@ -274,6 +312,36 @@ function calculateMp3Duration(buffer) {
   } catch (e) {
     return '0:00';
   }
+}
+
+/* ════════════════════════════════════════════════
+   BUILD SPOKEN TEXT FROM A POST (same shape as the website player)
+════════════════════════════════════════════════ */
+function buildPostText(post) {
+  const clean = (x) => x
+    .replace(/&#(\d+);/g, (m, n) => String.fromCharCode(+n))
+    .replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+    .replace(/&quot;/g, '"').replace(/&nbsp;/g, ' ').replace(/&[a-z]+;/gi, ' ')
+    .replace(/[\u2018\u2019]/g, "'").replace(/[\u201C\u201D]/g, '"').replace(/[\u2013\u2014]/g, ', ')
+    .replace(/[ \t]+/g, ' ').trim();
+  const html = String(post.body_html || '')
+    .replace(/<script[\s\S]*?<\/script>/gi, '').replace(/<style[\s\S]*?<\/style>/gi, '');
+  const parts = [];
+  if (post.title) parts.push(clean(post.title) + '.');
+  parts.push("Written by Emmanuel, on Mavel's Corner." + (post.date_display ? ' ' + post.date_display + '.' : ''));
+  const blocks = html.match(/<(h[2-4]|p|blockquote|li)\b[\s\S]*?<\/\1>/gi) || [];
+  for (const b of blocks) {
+    const tag = b.match(/^<(\w+)/)[1].toLowerCase();
+    if (tag === 'p' && /<blockquote/i.test(b)) continue;
+    const x = clean(b.replace(/<[^>]+>/g, ' '));
+    if (!x || /^(#[A-Za-z]+\s*){3,}/.test(x)) continue;
+    if (tag === 'blockquote') parts.push('Scripture: ' + x);
+    else if (/^h[2-4]$/.test(tag)) parts.push('', x + '.', '');
+    else if (tag === 'li') parts.push(x + '.');
+    else parts.push(x);
+  }
+  parts.push('', "That is the end of this post. Thank you for reading along with Mavel's Corner. God bless you.");
+  return parts.join('\n').substring(0, 50000);
 }
 
 /* ════════════════════════════════════════════════
@@ -477,3 +545,5 @@ async function uploadToR2(accountId, accessKeyId, secretKey, bucket, key, buffer
     throw new Error(`R2 PUT returned ${res.status}: ${res.body.toString()}`);
   }
 }
+
+exports._buildPostText = buildPostText;
