@@ -36,7 +36,7 @@ You may be reading this from a place that looks nothing like abundance. Who know
 
 But God is not measured by your current circumstances. He was not shaken by the famine in Samaria, and He is not shaken by yours. The famine was real, the siege was real, the suffering they were experiencing was real and God still said tomorrow.
 
-> *"For I know the plans I have for you, declares the Lord, plans to prosper you and not to harm you, plans to give you hope and a future." Jeremiah 29:11 NKJV*
+> *"For I know the thoughts that I think toward you, says the Lord, thoughts of peace and not of evil, to give you a future and a hope." Jeremiah 29:11 NKJV*
 
 This word in Jeremiah was spoken to people in captivity and not to people who had everything figured out, nor to people living in seasons of comfort and ease. God looked at people who were sitting in the middle of their worst chapter and said, I already know how this ends, and it ends with you having a future.
 

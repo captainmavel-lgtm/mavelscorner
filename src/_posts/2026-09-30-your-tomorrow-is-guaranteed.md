@@ -3,7 +3,7 @@ title: Your Tomorrow Is Guaranteed
 date: 2026-09-26T03:55:41.850Z
 category: Christian Living and Lifestyle
 scripture: 2 Kings 4:2 (NKJV)
-scripture_text: '"And Elisha said to her, What shall I do for you? Tell me, what
+scripture_text: '"So Elisha said to her, What shall I do for you? Tell me, what
   do you have in the house? And she said, Your maidservant has nothing in the
   house but a jar of oil."'
 excerpt: "There is a widow in the Bible who had nothing left. Her husband was
@@ -22,7 +22,7 @@ If you are reading this today and something in your life feels like it has alrea
 
 ### The Oil That Would Not Stop.
 
-> *"And Elisha said to her, What shall I do for you? Tell me, what do you have in the house? And she said, Your maidservant has nothing in the house but a jar of oil." 2 Kings 4:2 (NKJV).*
+> *"So Elisha said to her, What shall I do for you? Tell me, what do you have in the house? And she said, Your maidservant has nothing in the house but a jar of oil." 2 Kings 4:2 (NKJV).*
 
 Elisha's instructions were strange. Go borrow vessels as many as you can find. Not just a few but many. Then shut the door behind you and your sons, and pour what you have into all of them. She had one jar of oil, one, and she was being told to fill vessels she did not yet have a use for.
 
@@ -61,7 +61,7 @@ Whatever season you are in right now, whatever the creditor standing at your doo
 
 Jeremiah 29:11 is one of the most quoted verses and it carries this same truth:
 
-> *"For I know the plans I have for you, says the Lord, plans to prosper you and not to harm you, plans to give you hope and a future." Jeremiah 29:11 (NKJV).*
+> *"For I know the thoughts that I think toward you, says the Lord, thoughts of peace and not of evil, to give you a future and a hope." Jeremiah 29:11 (NKJV).*
 
 He said plans, not a plan for the moment but a full architecture of your life with a future built into it. Your tomorrow is not a blank wall. It is already accounted for in the mind of God.
 

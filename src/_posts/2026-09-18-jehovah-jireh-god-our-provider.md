@@ -42,7 +42,7 @@ Your assignment is what determines His supply. If God has called you to somethin
 
 ### He Provides Through The Work Of Your Own Hands.
 
-The manna stopped the day Israel entered Canaan. Joshua 5:12 records it plainly: "And the manna ceased on the day after they had eaten the produce of the land." The wilderness season of supernatural daily supply gave way to something different: a land flowing with milk and honey, where they would plant and harvest, build and inhabit.
+The manna stopped the day Israel entered Canaan. Joshua 5:12 records it plainly: "Then the manna ceased on the day after they had eaten the produce of the land." The wilderness season of supernatural daily supply gave way to something different: a land flowing with milk and honey, where they would plant and harvest, build and inhabit.
 
 God was not withdrawing His provision. He was upgrading the form of it.
 
@@ -54,7 +54,7 @@ Move, work, build and trust that Jehovah Jireh blesses the hands that are willin
 
 ### He Provides Even Through The Opposition Of Your Enemies.
 
-Numbers 14:9 carries a remarkable instruction from Caleb and Joshua to a fearful Israel staring at the giants of Canaan: "Do not fear them. Their protection has departed from them, and the Lord is with us. Do not fear them."
+Numbers 14:9 carries a remarkable instruction from Caleb and Joshua to a fearful Israel staring at the giants of Canaan: "Their protection has departed from them, and the Lord is with us. Do not fear them."
 
 The giants and opposition was real, but Caleb and Joshua saw something the others could not: the very scale of the resistance was evidence of the scale of the assignment.
 

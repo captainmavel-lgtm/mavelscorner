@@ -5,7 +5,7 @@ category: Faith and Discipleship
 scripture: Genesis 37:28 NKJV
 scripture_text: '"Then Midianite traders passed by; so the brothers pulled
   Joseph up and lifted him out of the pit, and sold him to the Ishmaelites for
-  twenty shekels of silver. And they brought Joseph to Egypt."'
+  twenty shekels of silver. And they took Joseph to Egypt."'
 excerpt: Twenty pieces of silver was what Joseph's brothers decided he was worth
   to them. He was not a stranger, neither was he an enemy to them. Betrayal from
   an enemy is painful, but betrayal from someone who knows you is something that
@@ -22,7 +22,7 @@ There is a wound you can never explain. It may come wrapped in familiarity, in s
 
 Genesis 37:28 records the moment without softening a single detail. The traders were passing and the brothers of Joseph pulled him up from the pit they put him in, a price was agreed, and Joseph was delivered to strangers heading toward a land he had never seen. The text does not dress it up or offer an immediate comfort. It simply tells you what happened, because what happened was real.
 
-> *"Then Midianite traders passed by; so the brothers pulled Joseph up and lifted him out of the pit, and sold him to the Ishmaelites for twenty shekels of silver. And they brought Joseph to Egypt." Genesis 37:28 NKJV*
+> *"Then Midianite traders passed by; so the brothers pulled Joseph up and lifted him out of the pit, and sold him to the Ishmaelites for twenty shekels of silver. And they took Joseph to Egypt." Genesis 37:28 NKJV*
 
 What strikes you when you sit with that verse long enough is how ordinary the transaction sounds. Traders passing, price agreed, a boy delivered, but behind that ordinary language is an act of cruelty carried out by people who were supposed to be family. Joseph did not end up in Egypt because of strangers. He ended up there because of the people who knew him best and chose to discard him anyway.
 

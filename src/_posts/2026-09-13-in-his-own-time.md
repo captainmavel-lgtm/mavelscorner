@@ -3,9 +3,7 @@ title: In His Own Time
 date: 2026-09-12T01:59:24.814Z
 category: Christian Living and Lifestyle
 scripture: Ecclesiastes 3:11 NKJV
-scripture_text: '"He has made everything beautiful in its time. He has also set
-  eternity in the human heart; yet no one can fathom what God has done from
-  beginning to end.'
+scripture_text: '"He has made everything beautiful in its time. Also He has put eternity in their hearts, except that no one can find out the work that God does from beginning to end."'
 excerpt: "When Mary and Martha sent word to Jesus that Lazarus was sick, the
   message they sent carried an urgency that is hard to miss. Lord, behold, he
   whom You love is sick. "
@@ -23,7 +21,7 @@ John 11:5 states Jesus loved Martha and her sister and Lazarus not because He ha
 
 Ecclesiastes 3 opens with one of the most recognised passages in Scripture. A time for everything, a season for every activity under heaven. What often gets quoted is the poetry of that list. What often gets missed is what Solomon says at the end of the reflection.
 
-> *"He has made everything beautiful in its time. He has also set eternity in the human heart; yet no one can fathom what God has done from beginning to end." Ecclesiastes 3:11 NKJV*
+> *"He has made everything beautiful in its time. Also He has put eternity in their hearts, except that no one can find out the work that God does from beginning to end." Ecclesiastes 3:11 NKJV*
 
 Beautiful in its time, not beautiful in spite of the delay, but beautiful specifically because of when it arrives. The word Solomon uses points to a completeness, a rightness, a fitness of the moment that could not have been achieved earlier. The thing that God is building in your life has a moment appointed for it, and that moment is not late. It is the exact point at which what He is doing becomes fully what He intended it to be.
 

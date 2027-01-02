@@ -3,7 +3,7 @@ title: The Pit Did Not End Joseph's Story
 date: 2026-07-03T04:01:07.737Z
 category: Christian Living and Lifestyle
 scripture: Genesis 50:20 (NKJV)
-scripture_text: '"But as for you, you thought evil against me; but God meant it
+scripture_text: '"But as for you, you meant evil against me; but God meant it
   for good, in order to bring it about as it is this day, to save many people
   alive."'
 excerpt: Some stories are too painful to have made sense while they were
@@ -19,7 +19,7 @@ That is often how betrayal feels while you are inside it. Not like a setup for s
 
 Joseph went from that pit into Potiphar's house, then from a position of trust into a prison cell over a crime he did not commit. An entire decade of his life moved through betrayal, false accusation, and forgotten promises before anything changed, and yet, when the moment finally came for Joseph to speak to the brothers who started it all, his words were not bitter.
 
-> *"But as for you, you thought evil against me; but God meant it for good, in order to bring it about as it is this day, to save many people alive." Genesis 50:20 (NKJV)*
+> *"But as for you, you meant evil against me; but God meant it for good, in order to bring it about as it is this day, to save many people alive." Genesis 50:20 (NKJV)*
 
 Notice Joseph did not deny what happened to him. He did not pretend the pit was not real or that the betrayal did not hurt. He held both truths at once, what they did was evil, but what God did with it was good. Those two things were never in competition with each other.
 

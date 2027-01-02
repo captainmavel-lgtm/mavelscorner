@@ -2,7 +2,7 @@
 title: You Are Not Rotting, You Are Being Prepared.
 date: 2026-07-10T05:04:47.669Z
 category: Christian Living and Lifestyle
-scripture: Genesis 39:20 NKJV
+scripture: Genesis 39:19-20 NKJV
 scripture_text: "\"So it was, when his master heard the words which his wife
   spoke to him, saying, \"Your servant did to me after this manner,\" that his
   anger was aroused. Then Joseph's master took him and put him into the prison,
@@ -25,7 +25,7 @@ Joseph had a season exactly like that and what was happening inside it would hav
 
 After surviving the pit and his brothers' cruelty, Joseph built something real in Potiphar's house. He worked with integrity until Potiphar trusted him with everything. Then Potiphar's wife lied, and Joseph went to prison for something he did not do. He lost his freedom, his reputation, his position, and any visible evidence that God's promises were still in motion.
 
-> *"So it was, when his master heard the words which his wife spoke to him, saying, "Your servant did to me after this manner," that his anger was aroused. Then Joseph's master took him and put him into the prison, a place where the king's prisoners were confined. And he was there in the prison." Genesis 39:20 NKJV*
+> *"So it was, when his master heard the words which his wife spoke to him, saying, "Your servant did to me after this manner," that his anger was aroused. Then Joseph's master took him and put him into the prison, a place where the king's prisoners were confined. And he was there in the prison." Genesis 39:19-20 NKJV*
 
 And he was there in the prison. This sentence lands with a particular weight that there was no immediate rescue, no dramatic reversal of the lies against him, just the hard, plain reality of an unjust situation being allowed to continue. But what the next verse reveals changes the entire picture.
 

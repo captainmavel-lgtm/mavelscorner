@@ -44,7 +44,7 @@ That verse is not a promise that nothing hard will happen. It is a promise that 
 
 When Joseph finally stood before Pharaoh, thirteen years had passed since the dream. Thirteen years of waiting, of being wrongly accused, of being forgotten in a prison cell but not one of those years was outside of God's sight and when the moment came, Joseph was ready. The pit had built character. The prison had built patience. God had been building the man who could carry the weight of the promise.
 
-> *"For I know the plans I have for you, declares the Lord. Plans to prosper you and not to harm you, plans to give you hope and a future." (Jeremiah 29:11, NKJV)*
+> *"For I know the thoughts that I think toward you, says the Lord, thoughts of peace and not of evil, to give you a future and a hope." (Jeremiah 29:11, NKJV)*
 
 God has not changed His mind about what He placed inside you. The delay is not a denial. The detour is not a dead end. He who began a good work in you is still at work, even when you cannot feel it, even when the evidence looks like failure. Your dream did not die in the pit. It is being prepared for the palace.
 
