@@ -36,7 +36,7 @@ God then told Moses to stretch out his hand over the sea and divide it. Moses st
 
 Verses 21 and 22 record it plainly: 
 
-> *"And Moses stretched out his hand over the sea; and the Lord caused the sea to go back by a strong east wind all that night, and made the sea into dry land, and the waters were divided. So the children of Israel went into the midst of the sea on the dry ground, and the waters were a wall to them on their right hand and on their left." (Exodus 14:21-22, NKJV)*
+> *"Then Moses stretched out his hand over the sea; and the Lord caused the sea to go back by a strong east wind all that night, and made the sea into dry land, and the waters were divided. So the children of Israel went into the midst of the sea on the dry ground, and the waters were a wall to them on their right hand and on their left." (Exodus 14:21-22, NKJV)*
 
 Walls of water standing on their right and on their left, dry ground beneath their feet and the entire nation of Israel walked through what should have been the end of their story.
 

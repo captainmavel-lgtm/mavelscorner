@@ -20,7 +20,7 @@ Throughout Scripture, some of the most faithful people God ever used walked thro
 
 You are not the first person to feel this, and you are not abandoned. But understanding what the silence actually is may be what changes how you carry it.
 
-> *"Truly You are a God who hides Yourself, O God of Israel, the Savior."  Isaiah 45:15 (NKJV)*
+> *"Truly You are God, who hide Yourself, O God of Israel, the Savior!"  Isaiah 45:15 (NKJV)*
 
 This verse is startling the first time you really sit with it. Isaiah was not speaking in despair, he was speaking in awe. He had just witnessed God doing something extraordinary in an unlikely way, through a foreign king named Cyrus, and his response was to recognise something profound about how God operates. God sometimes works and moves behind the curtain, in the unseen places, in ways that are invisible to us until the moment He wants to reveal comes.
 

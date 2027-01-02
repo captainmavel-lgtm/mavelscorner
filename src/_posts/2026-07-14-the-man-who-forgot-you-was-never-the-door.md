@@ -26,7 +26,7 @@ While Joseph was in prison, Pharaoh's chief cupbearer and chief baker were throw
 
 It was a reasonable ask. Joseph had served him faithfully, spoken a true word over his life, and watched it come to pass exactly as he said. The cupbearer owed him nothing legally, but kindness is its own kind of debt, and this particular debt was left unpaid for two full years.
 
-> *"Yet the chief cupbearer did not remember Joseph, but forgot him." Genesis 40:23 NKJV*
+> *"Yet the chief butler did not remember Joseph, but forgot him." Genesis 40:23 NKJV*
 
 He forgot him, and that is one of the most quietly devastating sentences in the whole of Joseph's story. This is followed by one of the longest silences in the narrative, two years in which nothing visible changed and no one came. It was only when Pharaoh himself had a dream that no one in Egypt could interpret that the cupbearer's memory was finally stirred. Even then it was not loyalty that brought Joseph to Pharaoh's attention, it was necessity.
 

@@ -33,7 +33,7 @@ The second thing it requires is small, deliberate action rather than a dramatic 
 
 Think about Ruth, she was a widow from Moab with every reason to stay where life was familiar, even in her grief. Instead, she made a decision that did not erase her past but built a future out of it.
 
-> *"And Ruth said, do not urge me to leave you, or to turn back from following after you, for where you go, I will go, and where you lodge, I will lodge, your people shall be my people, and your God, my God." Ruth 1:16 (NKJV)*
+> *"But Ruth said, Entreat me not to leave you, or to turn back from following after you; for wherever you go, I will go; and wherever you lodge, I will lodge; your people shall be my people, and your God, my God." Ruth 1:16 (NKJV)*
 
 Ruth's calling was not loud or spectacular. It was a quiet, costly decision to keep moving toward something unfamiliar instead of retreating to what was comfortable but closed. That same quiet decision is available to you right now, in whatever situation has you starting over.
 
